@@ -6,11 +6,6 @@ name: autofix.ci
 # accepts diffs produced by this workflow.
 on:
   pull_request:
-    paths:
-      - "dataset/**"
-      - "package.json"
-      - "package-lock.json"
-      - ".github/workflows/autofix.yml"
   push:
     branches: ["main"]
     paths:
