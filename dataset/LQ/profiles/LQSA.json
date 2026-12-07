@@ -1,0 +1,30 @@
+{
+  "id": "LQSA",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LQSA"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SARAJEVO", "GROUND"],
+            "station_id": "LQSA_GND"
+          },
+          {
+            "label": ["SARAJEVO", "TOWER"],
+            "station_id": "LQSA_TWR"
+          },
+          {
+            "label": ["SARAJEVO", "APPROACH"],
+            "station_id": "LQSA_APP"
+          },
+          {
+            "label": ["SARAJEVO", "CONTROL"],
+            "station_id": "LQSB-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -47,35 +47,35 @@
       "prefixes": ["LQBK"],
       "frequency": "133.075",
       "facility_type": "TWR",
-      "profile_id": "LQSB"
+      "profile_id": "LQBK"
     },
     {
       "id": "LQMO_TWR",
       "prefixes": ["LQMO"],
       "frequency": "125.550",
       "facility_type": "TWR",
-      "profile_id": "LQSB"
+      "profile_id": "LQMO"
     },
     {
       "id": "LQSA_TWR",
       "prefixes": ["LQSA"],
       "frequency": "118.250",
       "facility_type": "TWR",
-      "profile_id": "LQSB"
+      "profile_id": "LQSA"
     },
     {
       "id": "LQTZ_TWR",
       "prefixes": ["LQTZ"],
       "frequency": "132.925",
       "facility_type": "TWR",
-      "profile_id": "LQSB"
+      "profile_id": "LQTZ"
     },
     {
       "id": "LQSA_GND",
       "prefixes": ["LQSA"],
       "frequency": "121.900",
       "facility_type": "GND",
-      "profile_id": "LQSB"
+      "profile_id": "LQSA"
     }
   ]
 }

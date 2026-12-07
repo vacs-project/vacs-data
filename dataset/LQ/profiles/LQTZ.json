@@ -1,0 +1,26 @@
+{
+  "id": "LQTZ",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LQTZ"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["TUZLA", "TOWER"],
+            "station_id": "LQTZ_TWR"
+          },
+          {
+            "label": ["TUZLA", "APPROACH"],
+            "station_id": "LQTZ_APP"
+          },
+          {
+            "label": ["SARAJEVO", "CONTROL"],
+            "station_id": "LQSB-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

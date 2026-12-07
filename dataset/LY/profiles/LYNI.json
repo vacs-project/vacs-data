@@ -1,0 +1,26 @@
+{
+  "id": "LYNI",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LYNI"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["NIS", "TOWER"],
+            "station_id": "LYNI_TWR"
+          },
+          {
+            "label": ["NIS", "APPROACH"],
+            "station_id": "LYNI_APP"
+          },
+          {
+            "label": ["BEOGRAD", "EAST"],
+            "station_id": "LYBA-EAST"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "LAKU",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LAKU"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["KUKES", "INFO"],
+            "station_id": "LAKU_I_TWR"
+          },
+          {
+            "label": ["TIRANA", "APPROACH"],
+            "station_id": "LATI_APP"
+          },
+          {
+            "label": ["TIRANA", "CONTROL"],
+            "station_id": "LATI-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

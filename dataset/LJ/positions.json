@@ -47,35 +47,35 @@
       "prefixes": ["LJCE"],
       "frequency": "127.230",
       "facility_type": "TWR",
-      "profile_id": "LJLA"
+      "profile_id": "LJCE"
     },
     {
       "id": "LJLJ_TWR",
       "prefixes": ["LJLJ"],
       "frequency": "118.005",
       "facility_type": "TWR",
-      "profile_id": "LJLA"
+      "profile_id": "LJLJ"
     },
     {
       "id": "LJMB_TWR",
       "prefixes": ["LJMB"],
       "frequency": "134.305",
       "facility_type": "TWR",
-      "profile_id": "LJLA"
+      "profile_id": "LJMB"
     },
     {
       "id": "LJPZ_TWR",
       "prefixes": ["LJPZ"],
       "frequency": "129.805",
       "facility_type": "TWR",
-      "profile_id": "LJLA"
+      "profile_id": "LJPZ"
     },
     {
       "id": "LJLJ_GND",
       "prefixes": ["LJLJ"],
       "frequency": "121.930",
       "facility_type": "GND",
-      "profile_id": "LJLA"
+      "profile_id": "LJLJ"
     }
   ]
 }

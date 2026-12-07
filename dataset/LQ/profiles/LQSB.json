@@ -178,13 +178,16 @@
             "station_id": "LQSA_GND"
           },
           {
-            "label": []
+            "label": ["BLUKA", "TOWER"],
+            "station_id": "LQBK_TWR"
           },
           {
-            "label": []
+            "label": ["TUZLA", "TOWER"],
+            "station_id": "LQTZ_TWR"
           },
           {
-            "label": []
+            "label": ["MOSTAR", "TOWER"],
+            "station_id": "LQMO_TWR"
           }
         ]
       }

@@ -1,0 +1,34 @@
+{
+  "id": "LDRI",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LDRI"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["RIJEKA", "TOWER"],
+            "station_id": "LDRI_TWR"
+          },
+          {
+            "label": ["PULA", "APPROACH"],
+            "station_id": "LDPL_APP"
+          },
+          {
+            "label": ["LOSINJ", "TOWER"],
+            "station_id": "LDLO_TWR"
+          },
+          {
+            "label": ["PULA", "TOWER"],
+            "station_id": "LDPL_TWR"
+          },
+          {
+            "label": ["ZAGREB", "WEST"],
+            "station_id": "LDZO-WEST"
+          }
+        ]
+      }
+    }
+  ]
+}

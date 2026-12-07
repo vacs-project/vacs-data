@@ -1,0 +1,30 @@
+{
+  "id": "LDZD",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LDZD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZADAR", "DELIVERY"],
+            "station_id": "LDZD_DEL"
+          },
+          {
+            "label": ["ZADAR", "TOWER"],
+            "station_id": "LDZD_TWR"
+          },
+          {
+            "label": ["ZADAR", "APPROACH"],
+            "station_id": "LDZD_APP"
+          },
+          {
+            "label": ["ZAGREB", "WEST"],
+            "station_id": "LDZO-WEST"
+          }
+        ]
+      }
+    }
+  ]
+}

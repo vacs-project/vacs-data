@@ -26,14 +26,14 @@
       "prefixes": ["LWSK"],
       "frequency": "118.500",
       "facility_type": "TWR",
-      "profile_id": "LWSS"
+      "profile_id": "LWSK"
     },
     {
       "id": "LWOH_TWR",
       "prefixes": ["LWOH"],
       "frequency": "119.200",
       "facility_type": "TWR",
-      "profile_id": "LWSS"
+      "profile_id": "LWOH"
     }
   ]
 }

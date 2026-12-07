@@ -20,7 +20,8 @@
             "station_id": "LOWK_APP"
           },
           {
-            "label": []
+            "label": ["BUDAPEST", "HC"],
+            "station_id": "LHCC_CTR"
           },
           {
             "label": ["WIEN", "S1"],
@@ -35,7 +36,8 @@
             "station_id": "LOWG_APP"
           },
           {
-            "label": []
+            "label": ["BUDAPEST", "W LOW", "LHCW"],
+            "station_id": "LHCC_WL"
           },
           {
             "label": ["PADOVA", "CE0"],
@@ -78,7 +80,8 @@
             "station_id": "LIPP-NE8"
           },
           {
-            "label": []
+            "label": ["BUDAPEST", "W UP", "LHU"],
+            "station_id": "LHCC_WU"
           },
           {
             "label": []
@@ -134,10 +137,12 @@
             "station_id": "LDZO-SOUTH-UPPER"
           },
           {
-            "label": []
+            "label": ["ZAGREB", "WEST", "ZGW"],
+            "station_id": "LDZO-WEST"
           },
           {
-            "label": []
+            "label": ["ZAGREB", "WEST UP", "ZGUW"],
+            "station_id": "LDZO-WEST-UPPER"
           },
           {
             "label": ["ZAGREB", "APP", "ZGR"],
@@ -253,7 +258,7 @@
           },
           {
             "label": ["MARIBOR", "TWR"],
-            "station_id": "LJMB_APP"
+            "station_id": "LJMB_TWR"
           },
           {
             "label": [""]

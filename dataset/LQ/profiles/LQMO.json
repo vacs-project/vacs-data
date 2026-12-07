@@ -1,0 +1,26 @@
+{
+  "id": "LQMO",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LQMO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["MOSTAR", "TOWER"],
+            "station_id": "LQMO_TWR"
+          },
+          {
+            "label": ["MOSTAR", "APPROACH"],
+            "station_id": "LQMO_APP"
+          },
+          {
+            "label": ["SARAJEVO", "CONTROL"],
+            "station_id": "LQSB-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

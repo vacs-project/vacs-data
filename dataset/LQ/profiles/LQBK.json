@@ -1,0 +1,26 @@
+{
+  "id": "LQBK",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LQBK"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BLUKA", "TOWER"],
+            "station_id": "LQBK_TWR"
+          },
+          {
+            "label": ["BLUKA", "APPROACH"],
+            "station_id": "LQBK_APP"
+          },
+          {
+            "label": ["SARAJEVO", "CONTROL"],
+            "station_id": "LQSB-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

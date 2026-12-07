@@ -1,0 +1,26 @@
+{
+  "id": "LWSK",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LWSK"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SKOPJE", "TOWER"],
+            "station_id": "LWSK_TWR"
+          },
+          {
+            "label": ["SKOPJE", "APPROACH"],
+            "station_id": "LWSK_APP"
+          },
+          {
+            "label": ["SKOPJE", "CONTROL"],
+            "station_id": "LWSS-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

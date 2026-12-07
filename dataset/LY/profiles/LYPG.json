@@ -1,0 +1,30 @@
+{
+  "id": "LYPG",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LYPG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PODGORICA", "TOWER"],
+            "station_id": "LYPG_TWR"
+          },
+          {
+            "label": ["PODGORICA", "APPROACH"],
+            "station_id": "LYPG_APP"
+          },
+          {
+            "label": ["TIVAT", "APPROACH"],
+            "station_id": "LYTV_APP"
+          },
+          {
+            "label": ["BEOGRAD", "WEST"],
+            "station_id": "LYBA-WEST"
+          }
+        ]
+      }
+    }
+  ]
+}

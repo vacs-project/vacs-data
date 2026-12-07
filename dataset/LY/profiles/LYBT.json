@@ -1,0 +1,30 @@
+{
+  "id": "LYBT",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LYBT"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BATAJNICA", "TOWER"],
+            "station_id": "LYBT_TWR"
+          },
+          {
+            "label": ["BATAJNICA", "APPROACH"],
+            "station_id": "LYBT_APP"
+          },
+          {
+            "label": ["BEOGRAD", "APPROACH"],
+            "station_id": "LYBE_APP"
+          },
+          {
+            "label": ["BEOGRAD", "NORTH"],
+            "station_id": "LYBA-NORTH"
+          }
+        ]
+      }
+    }
+  ]
+}

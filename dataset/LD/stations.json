@@ -24,6 +24,7 @@
       "controlled_by": [
         "LDZO_UN_CTR",
         "LDZO_U_CTR",
+        "LDZO_N_CTR",
         "LDZO_CTR",
         "ADR_UW_CTR",
         "ADR_U_CTR",
@@ -39,6 +40,7 @@
       "id": "LDZO-WEST-UPPER",
       "controlled_by": [
         "LDZO_UW_CTR",
+        "LDZO_U_CTR",
         "LDZO_W_CTR",
         "LDZO_CTR",
         "ADR_UW_CTR",
@@ -55,6 +57,7 @@
       "id": "LDZO-CENTRAL-UPPER",
       "controlled_by": [
         "LDZO_UC_CTR",
+        "LDZO_U_CTR",
         "LDZO_C_CTR",
         "LDZO_CTR",
         "ADR_UW_CTR",
@@ -71,6 +74,7 @@
       "id": "LDZO-SOUTH-UPPER",
       "controlled_by": [
         "LDZO_US_CTR",
+        "LDZO_U_CTR",
         "LDZO_S_CTR",
         "LDZO_CTR",
         "ADR_UW_CTR",
@@ -101,12 +105,12 @@
     },
     {
       "id": "LDPL_APP",
-      "parent_id": "LDZO-WEST",
-      "controlled_by": ["LDPL_APP"]
+      "parent_id": "LDZO",
+      "controlled_by": ["LDPL_APP", "LDZO_W_CTR", "LDZO_S_CTR"]
     },
     {
       "id": "LDSP_APP",
-      "parent_id": "LDZO",
+      "parent_id": "LDZO-SOUTH",
       "controlled_by": ["LDSP_APP"]
     },
     {
@@ -117,7 +121,7 @@
     {
       "id": "LDZD_APP",
       "parent_id": "LDZO",
-      "controlled_by": ["LDZD_APP"]
+      "controlled_by": ["LDZD_APP", "LDZO_W_CTR", "LDZO_S_CTR"]
     },
     {
       "id": "LDDU_TWR",
@@ -137,7 +141,7 @@
     {
       "id": "LDRI_TWR",
       "parent_id": "LDPL_APP",
-      "controlled_by": ["LDPL_TWR"]
+      "controlled_by": ["LDRI_TWR"]
     },
     {
       "id": "LDSB_TWR",
@@ -147,7 +151,7 @@
     {
       "id": "LDSP_TWR",
       "parent_id": "LDSP_APP",
-      "controlled_by": ["LDSP_APP"]
+      "controlled_by": ["LDSP_TWR"]
     },
     {
       "id": "LDZA_TWR",

@@ -1,0 +1,30 @@
+{
+  "id": "LATI",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LATI"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["TIRANA", "GROUND"],
+            "station_id": "LATI_GND"
+          },
+          {
+            "label": ["TIRANA", "TOWER"],
+            "station_id": "LATI_TWR"
+          },
+          {
+            "label": ["TIRANA", "APPROACH"],
+            "station_id": "LATI_APP"
+          },
+          {
+            "label": ["TIRANA", "CONTROL"],
+            "station_id": "LATI-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

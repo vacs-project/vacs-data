@@ -1,0 +1,34 @@
+{
+  "id": "LDDU",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LDDU"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["DUBROVNIK", "DELIVERY"],
+            "station_id": "LDDU_DEL"
+          },
+          {
+            "label": ["DUBROVNIK", "TOWER"],
+            "station_id": "LDDU_TWR"
+          },
+          {
+            "label": ["DUBROVNIK", "APPROACH"],
+            "station_id": "LDDU_APP"
+          },
+          {
+            "label": ["DUBROVNIK", "FINAL"],
+            "station_id": "LDDU_F_APP"
+          },
+          {
+            "label": ["ZAGREB", "SOUTH"],
+            "station_id": "LDZO-SOUTH"
+          }
+        ]
+      }
+    }
+  ]
+}

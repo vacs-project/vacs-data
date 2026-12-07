@@ -1,0 +1,26 @@
+{
+  "id": "LJPZ",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LJPZ"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PORTOROZ", "TOWER"],
+            "station_id": "LJPZ_TWR"
+          },
+          {
+            "label": ["PORTOROZ", "APPROACH"],
+            "station_id": "LJPZ_APP"
+          },
+          {
+            "label": ["LJUBLJANA", "CONTROL"],
+            "station_id": "LJLA"
+          }
+        ]
+      }
+    }
+  ]
+}

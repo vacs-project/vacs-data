@@ -1,0 +1,30 @@
+{
+  "id": "LYKV",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LYKV"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["KRALJEVO", "TOWER"],
+            "station_id": "LYKV_TWR"
+          },
+          {
+            "label": ["KRALJEVO", "APPROACH"],
+            "station_id": "LYKV_APP"
+          },
+          {
+            "label": ["UZICE", "TOWER"],
+            "station_id": "LYUZ_TWR"
+          },
+          {
+            "label": ["BEOGRAD", "WEST"],
+            "station_id": "LYBA-WEST"
+          }
+        ]
+      }
+    }
+  ]
+}

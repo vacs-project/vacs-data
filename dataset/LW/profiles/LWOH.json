@@ -1,0 +1,26 @@
+{
+  "id": "LWOH",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LWOH"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["OHRID", "TOWER"],
+            "station_id": "LWOH_TWR"
+          },
+          {
+            "label": ["OHRID", "APPROACH"],
+            "station_id": "LWOH_APP"
+          },
+          {
+            "label": ["SKOPJE", "CONTROL"],
+            "station_id": "LWSS-ACC"
+          }
+        ]
+      }
+    }
+  ]
+}

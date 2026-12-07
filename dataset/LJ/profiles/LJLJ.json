@@ -1,0 +1,34 @@
+{
+  "id": "LJLJ",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LJLJ"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LJUBLJANA", "GROUND"],
+            "station_id": "LJLJ_GND"
+          },
+          {
+            "label": ["LJUBLJANA", "TOWER"],
+            "station_id": "LJLJ_TWR"
+          },
+          {
+            "label": ["LJUBLJANA", "APPROACH"],
+            "station_id": "LJLJ_APP"
+          },
+          {
+            "label": ["CERKLJE", "TOWER"],
+            "station_id": "LJCE_TWR"
+          },
+          {
+            "label": ["LJUBLJANA", "CONTROL"],
+            "station_id": "LJLA"
+          }
+        ]
+      }
+    }
+  ]
+}

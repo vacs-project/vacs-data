@@ -1,0 +1,34 @@
+{
+  "id": "LDSP",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LDSP"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SPLIT", "TOWER"],
+            "station_id": "LDSP_TWR"
+          },
+          {
+            "label": ["SPLIT", "APPROACH"],
+            "station_id": "LDSP_APP"
+          },
+          {
+            "label": ["SPLIT", "FINAL"],
+            "station_id": "LDSP_F_APP"
+          },
+          {
+            "label": ["BRAC", "TOWER"],
+            "station_id": "LDSB_TWR"
+          },
+          {
+            "label": ["ZAGREB", "SOUTH"],
+            "station_id": "LDZO-SOUTH"
+          }
+        ]
+      }
+    }
+  ]
+}

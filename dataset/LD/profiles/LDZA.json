@@ -1,0 +1,30 @@
+{
+  "id": "LDZA",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LDZA"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAGREB", "GROUND"],
+            "station_id": "LDZA_GND"
+          },
+          {
+            "label": ["ZAGREB", "TOWER"],
+            "station_id": "LDZA_TWR"
+          },
+          {
+            "label": ["ZAGREB", "APPROACH"],
+            "station_id": "LDZA_APP"
+          },
+          {
+            "label": ["ZAGREB", "NORTH"],
+            "station_id": "LDZO-NORTH"
+          }
+        ]
+      }
+    }
+  ]
+}

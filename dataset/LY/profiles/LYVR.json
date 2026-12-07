@@ -1,0 +1,30 @@
+{
+  "id": "LYVR",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LYVR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["VRSAC", "TOWER"],
+            "station_id": "LYVR_TWR"
+          },
+          {
+            "label": ["VRSAC", "APPROACH"],
+            "station_id": "LYVR_APP"
+          },
+          {
+            "label": ["BEOGRAD", "APPROACH"],
+            "station_id": "LYBE_APP"
+          },
+          {
+            "label": ["BEOGRAD", "NORTH"],
+            "station_id": "LYBA-NORTH"
+          }
+        ]
+      }
+    }
+  ]
+}

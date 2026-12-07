@@ -116,11 +116,11 @@
             "station_id": "LYBA-UPPER"
           },
           {
-            "label": ["BEOGRAD", "BGUW"],
+            "label": ["BEOGRAD", "BGUN"],
             "station_id": "LYBA-UPPER-NORTH"
           },
           {
-            "label": ["BEOGRAD", "BGUN"],
+            "label": ["BEOGRAD", "BGUW"],
             "station_id": "LYBA-UPPER-WEST"
           },
           {
@@ -225,7 +225,7 @@
           },
           {
             "label": ["VRSAC", "APPROACH", "VR"],
-            "station_id": "LYVR_TWR"
+            "station_id": "LYVR_APP"
           },
           {
             "label": ["PODGORICA", "RADAR", "PG"],

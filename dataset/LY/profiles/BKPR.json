@@ -1,0 +1,30 @@
+{
+  "id": "BKPR",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["BKPR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PRISTINA", "GROUND"],
+            "station_id": "BKPR_GND"
+          },
+          {
+            "label": ["PRISTINA", "TOWER"],
+            "station_id": "BKPR_TWR"
+          },
+          {
+            "label": ["PRISTINA", "APPROACH"],
+            "station_id": "BKPR_APP"
+          },
+          {
+            "label": ["KFOR", "CONTROL"],
+            "station_id": "KFOR"
+          }
+        ]
+      }
+    }
+  ]
+}

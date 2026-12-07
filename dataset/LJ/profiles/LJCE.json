@@ -1,0 +1,30 @@
+{
+  "id": "LJCE",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LJCE"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["CERKLJE", "TOWER"],
+            "station_id": "LJCE_TWR"
+          },
+          {
+            "label": ["LJUBLJANA", "APPROACH"],
+            "station_id": "LJLJ_APP"
+          },
+          {
+            "label": ["LJUBLJANA", "TOWER"],
+            "station_id": "LJLJ_TWR"
+          },
+          {
+            "label": ["LJUBLJANA", "CONTROL"],
+            "station_id": "LJLA"
+          }
+        ]
+      }
+    }
+  ]
+}

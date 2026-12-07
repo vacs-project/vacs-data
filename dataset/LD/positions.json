@@ -131,77 +131,77 @@
       "prefixes": ["LDDU"],
       "frequency": "129.500",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDDU"
     },
     {
       "id": "LDLO_TWR",
       "prefixes": ["LDLO"],
       "frequency": "120.300",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDLO"
     },
     {
       "id": "LDPL_TWR",
       "prefixes": ["LDPL"],
       "frequency": "132.000",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDPL"
     },
     {
       "id": "LDRI_TWR",
       "prefixes": ["LDRI"],
       "frequency": "119.000",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDRI"
     },
     {
       "id": "LDSB_TWR",
       "prefixes": ["LDSB"],
       "frequency": "118.025",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDSB"
     },
     {
       "id": "LDSP_TWR",
       "prefixes": ["LDSP"],
       "frequency": "124.675",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDSP"
     },
     {
       "id": "LDZA_TWR",
       "prefixes": ["LDZA"],
       "frequency": "118.300",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDZA"
     },
     {
       "id": "LDZD_TWR",
       "prefixes": ["LDZD"],
       "frequency": "123.700",
       "facility_type": "TWR",
-      "profile_id": "LDZO"
+      "profile_id": "LDZD"
     },
     {
       "id": "LDZA_GND",
       "prefixes": ["LDZA"],
       "frequency": "121.850",
       "facility_type": "GND",
-      "profile_id": "LDZO"
+      "profile_id": "LDZA"
     },
     {
       "id": "LDDU_DEL",
       "prefixes": ["LDDU"],
       "frequency": "125.400",
       "facility_type": "DEL",
-      "profile_id": "LDZO"
+      "profile_id": "LDDU"
     },
     {
       "id": "LDZD_DEL",
       "prefixes": ["LDZD"],
       "frequency": "132.975",
       "facility_type": "DEL",
-      "profile_id": "LDZO"
+      "profile_id": "LDZD"
     }
   ]
 }

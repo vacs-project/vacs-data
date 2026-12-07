@@ -1,0 +1,26 @@
+{
+  "id": "LJMB",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": ["LJMB"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["MARIBOR", "TOWER"],
+            "station_id": "LJMB_TWR"
+          },
+          {
+            "label": ["MARIBOR", "APPROACH"],
+            "station_id": "LJMB_APP"
+          },
+          {
+            "label": ["LJUBLJANA", "CONTROL"],
+            "station_id": "LJLA"
+          }
+        ]
+      }
+    }
+  ]
+}

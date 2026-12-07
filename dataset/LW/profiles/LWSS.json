@@ -17,7 +17,7 @@
           },
           {
             "label": ["TIRANA", "CONTROL", "TI"],
-            "station_id": "LATI_APP"
+            "station_id": "LATI-ACC"
           },
           {
             "label": []
@@ -101,7 +101,8 @@
             "station_id": "LWSK_TWR"
           },
           {
-            "label": []
+            "label": ["OHRID", "TOWER"],
+            "station_id": "LWOH_TWR"
           }
         ]
       }
