@@ -389,199 +389,217 @@
       "justify_content": "start",
       "children": [
         {
-          "label": ["VIE"],
-          "size": 6.25,
-          "page": {
-            "rows": 6,
-            "keys": [
-              {
-                "label": ["LOWG", "APP", "WGR"],
-                "station_id": "LOWG_APP"
-              },
-              {
-                "label": ["VIE", "S1", "LOS1"],
-                "station_id": "LOVV_S1"
-              },
-              {
-                "label": ["VIE", "S2 (UP)", "LOVS"],
-                "station_id": "LOVV_S2"
-              },
-              {
-                "label": ["VIE", "W1"],
-                "station_id": "LOVV_W1"
-              },
-              {
-                "label": ["VIE", "W2 (UP)", "LOVW"],
-                "station_id": "LOVV_W2"
-              },
-              {
-                "label": []
+          "direction": "row",
+          "gap": 0.75,
+          "children": [
+            {
+              "label": ["VIE"],
+              "size": 6.25,
+              "page": {
+                "rows": 6,
+                "keys": [
+                  {
+                    "label": ["LOWG", "APP", "WGR"],
+                    "station_id": "LOWG_APP"
+                  },
+                  {
+                    "label": ["VIE", "S1", "LOS1"],
+                    "station_id": "LOVV_S1"
+                  },
+                  {
+                    "label": ["VIE", "S2 (UP)", "LOVS"],
+                    "station_id": "LOVV_S2"
+                  },
+                  {
+                    "label": ["VIE", "W1"],
+                    "station_id": "LOVV_W1"
+                  },
+                  {
+                    "label": ["VIE", "W2 (UP)", "LOVW"],
+                    "station_id": "LOVV_W2"
+                  },
+                  {
+                    "label": []
+                  }
+                ]
               }
-            ]
-          }
+            },
+            {
+              "label": ["BUD"],
+              "size": 6.25,
+              "page": {
+                "rows": 6,
+                "keys": [
+                  {
+                    "label": ["BUD", "HC", "LHC"],
+                    "station_id": "LHCC_CTR"
+                  },
+                  {
+                    "label": ["BUD", "S LOW", "LHCS"],
+                    "station_id": "LHCC_SL"
+                  },
+                  {
+                    "label": ["BUD", "S TOP", "LHC2"],
+                    "station_id": "LHCC_ST"
+                  },
+                  {
+                    "label": ["BUD", "S UP", "LHCU"],
+                    "station_id": "LHCC_SU"
+                  },
+                  {
+                    "label": ["BUD", "W LOW", "LHCW"],
+                    "station_id": "LHCC_WL"
+                  },
+                  {
+                    "label": ["BUD", "W TOP", "LHC2"],
+                    "station_id": "LHCC_WT"
+                  },
+                  {
+                    "label": ["BUD", "W UP", "LHCU"],
+                    "station_id": "LHCC_WU"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
-          "label": ["BUD"],
-          "size": 6.25,
-          "page": {
-            "rows": 6,
-            "keys": [
-              {
-                "label": ["BUD", "HC", "LHC"],
-                "station_id": "LHCC_CTR"
-              },
-              {
-                "label": ["BUD", "S LOW", "LHCS"],
-                "station_id": "LHCC_SL"
-              },
-              {
-                "label": ["BUD", "S TOP", "LHC2"],
-                "station_id": "LHCC_ST"
-              },
-              {
-                "label": ["BUD", "S UP", "LHCU"],
-                "station_id": "LHCC_SU"
-              },
-              {
-                "label": ["BUD", "W LOW", "LHCW"],
-                "station_id": "LHCC_WL"
-              },
-              {
-                "label": ["BUD", "W TOP", "LHC2"],
-                "station_id": "LHCC_WT"
-              },
-              {
-                "label": ["BUD", "W UP", "LHCU"],
-                "station_id": "LHCC_WU"
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
+          "direction": "row",
+          "gap": 0.75,
+          "children": [
+            {
+              "label": ["PAD"],
+              "size": 6.25,
+              "page": {
+                "rows": 6,
+                "keys": [
+                  {
+                    "label": ["PAD", "CE0", "IPC0"],
+                    "station_id": "LIPP-CE0"
+                  },
+                  {
+                    "label": ["PAD", "CE1", "IPC1"],
+                    "station_id": "LIPP-CE1"
+                  },
+                  {
+                    "label": ["PAD", "CE3", "IPN3"],
+                    "station_id": "LIPP-CE3"
+                  },
+                  {
+                    "label": ["PAD", "CE4", "IPN3"],
+                    "station_id": "LIPP-CE4"
+                  },
+                  {
+                    "label": ["PAD", "CE6", "IPN6"],
+                    "station_id": "LIPP-CE6"
+                  },
+                  {
+                    "label": ["PAD", "CE8", "IPN8"],
+                    "station_id": "LIPP-CE8"
+                  },
+                  {
+                    "label": ["PAD", "SD2", "IPS2"],
+                    "station_id": "LIPP-SD2"
+                  },
+                  {
+                    "label": ["PAD", "SD3", "IPS3"],
+                    "station_id": "LIPP-SD3"
+                  },
+                  {
+                    "label": ["PAD", "SD5", "IPS5"],
+                    "station_id": "LIPP-SD5"
+                  },
+                  {
+                    "label": ["PAD", "SD7", "IPS7"],
+                    "station_id": "LIPP-SD7"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  }
+                ]
               }
-            ]
-          }
+            },
+            {
+              "label": ["ROM"],
+              "size": 6.25,
+              "page": {
+                "rows": 6,
+                "keys": [
+                  {
+                    "label": ["ROM", "ND1", "IRND"],
+                    "station_id": "LIRR-ND1"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
-          "label": ["PAD"],
-          "size": 6.25,
-          "page": {
-            "rows": 6,
-            "keys": [
-              {
-                "label": ["PAD", "CE0", "IPC0"],
-                "station_id": "LIPP-CE0"
-              },
-              {
-                "label": ["PAD", "CE1", "IPC1"],
-                "station_id": "LIPP-CE1"
-              },
-              {
-                "label": ["PAD", "CE3", "IPN3"],
-                "station_id": "LIPP-CE3"
-              },
-              {
-                "label": ["PAD", "CE4", "IPN3"],
-                "station_id": "LIPP-CE4"
-              },
-              {
-                "label": ["PAD", "CE6", "IPN6"],
-                "station_id": "LIPP-CE6"
-              },
-              {
-                "label": ["PAD", "CE8", "IPN8"],
-                "station_id": "LIPP-CE8"
-              },
-              {
-                "label": ["PAD", "SD2", "IPS2"],
-                "station_id": "LIPP-SD2"
-              },
-              {
-                "label": ["PAD", "SD3", "IPS3"],
-                "station_id": "LIPP-SD3"
-              },
-              {
-                "label": ["PAD", "SD5", "IPS5"],
-                "station_id": "LIPP-SD5"
-              },
-              {
-                "label": ["PAD", "SD7", "IPS7"],
-                "station_id": "LIPP-SD7"
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
+          "direction": "row",
+          "gap": 0.75,
+          "children": [
+            {
+              "label": ["BRI"],
+              "size": 6.25,
+              "page": {
+                "rows": 6,
+                "keys": [
+                  {
+                    "label": ["BRI", "ES3", "ES3"],
+                    "station_id": "LIBB-ES3"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  }
+                ]
               }
-            ]
-          }
-        },
-        {
-          "label": ["ROM"],
-          "size": 6.25,
-          "page": {
-            "rows": 6,
-            "keys": [
-              {
-                "label": ["ROM", "ND1", "IRND"],
-                "station_id": "LIRR-ND1"
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              }
-            ]
-          }
-        },
-        {
-          "label": ["BRI"],
-          "size": 6.25,
-          "page": {
-            "rows": 6,
-            "keys": [
-              {
-                "label": ["BRI", "ES3", "ES3"],
-                "station_id": "LIBB-ES3"
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
-              }
-            ]
-          }
+            }
+          ]
         }
       ]
     }
