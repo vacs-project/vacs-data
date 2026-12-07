@@ -8,20 +8,44 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["ZADAR", "DELIVERY"],
+            "label": ["LDZD", "DEL", "ZDD"],
             "station_id": "LDZD_DEL"
           },
           {
-            "label": ["ZADAR", "TOWER"],
+            "label": ["LDZD", "TWR", "ZDT"],
             "station_id": "LDZD_TWR"
           },
           {
-            "label": ["ZADAR", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDZD", "APP", "ZDR"],
             "station_id": "LDZD_APP"
           },
           {
-            "label": ["ZAGREB", "WEST"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

@@ -8,24 +8,45 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["DUBROVNIK", "DELIVERY"],
+            "label": ["LDDU", "DEL", "DRD"],
             "station_id": "LDDU_DEL"
           },
           {
-            "label": ["DUBROVNIK", "TOWER"],
+            "label": ["LDDU", "TWR", "DRT"],
             "station_id": "LDDU_TWR"
           },
           {
-            "label": ["DUBROVNIK", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDDU", "APP", "DR"],
             "station_id": "LDDU_APP"
           },
           {
-            "label": ["DUBROVNIK", "FINAL"],
+            "label": ["LDDU", "DIR", "DRF"],
             "station_id": "LDDU_F_APP"
           },
           {
-            "label": ["ZAGREB", "SOUTH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
             "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["PORTOROZ", "TOWER"],
+            "label": ["LJPZ", "TWR", "PZT"],
             "station_id": "LJPZ_TWR"
           },
           {
-            "label": ["PORTOROZ", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJPZ", "APP", "PZ"],
             "station_id": "LJPZ_APP"
           },
           {
-            "label": ["LJUBLJANA", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJU", "RADAR", "LJ"],
             "station_id": "LJLA"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

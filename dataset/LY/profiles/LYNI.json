@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["NIS", "TOWER"],
+            "label": ["LYNI", "TWR", "NIT"],
             "station_id": "LYNI_TWR"
           },
           {
-            "label": ["NIS", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYNI", "APP", "NI"],
             "station_id": "LYNI_APP"
           },
           {
-            "label": ["BEOGRAD", "EAST"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "EAST", "BGE"],
             "station_id": "LYBA-EAST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

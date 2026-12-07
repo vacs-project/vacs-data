@@ -8,24 +8,57 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["BRAC", "TOWER"],
+            "label": ["LDSB", "TWR", "SBT"],
             "station_id": "LDSB_TWR"
           },
           {
-            "label": ["SPLIT", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDSP", "APP", "ST"],
             "station_id": "LDSP_APP"
           },
           {
-            "label": ["SPLIT", "FINAL"],
+            "label": ["LDSP", "DIR", "STF"],
             "station_id": "LDSP_F_APP"
           },
           {
-            "label": ["SPLIT", "TOWER"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDSP", "TWR", "STT"],
             "station_id": "LDSP_TWR"
           },
           {
-            "label": ["ZAGREB", "SOUTH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
             "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

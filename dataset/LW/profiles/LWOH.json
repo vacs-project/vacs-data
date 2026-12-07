@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["OHRID", "TOWER"],
+            "label": ["LWOH", "TWR", "OHT"],
             "station_id": "LWOH_TWR"
           },
           {
-            "label": ["OHRID", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LWOH", "APP", "OA"],
             "station_id": "LWOH_APP"
           },
           {
-            "label": ["SKOPJE", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SKP", "CONTROL", "SK"],
             "station_id": "LWSS-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

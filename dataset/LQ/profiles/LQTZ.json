@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["TUZLA", "TOWER"],
+            "label": ["LQTZ", "TWR", "TZT"],
             "station_id": "LQTZ_TWR"
           },
           {
-            "label": ["TUZLA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQTZ", "APP", "TZ"],
             "station_id": "LQTZ_APP"
           },
           {
-            "label": ["SARAJEVO", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
             "station_id": "LQSB-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

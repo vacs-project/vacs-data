@@ -1,178 +1,222 @@
 {
   "id": "KFOR",
-  "type": "Tabbed",
-  "tabs": [
+  "type": "Geo",
+  "direction": "row",
+  "gap": 1.5,
+  "padding": 0.5,
+  "justify_content": "space-between",
+  "children": [
     {
-      "label": ["ACC"],
-      "page": {
-        "rows": 4,
-        "keys": [
-          {
-            "label": ["BEOGRAD", "BG"],
-            "station_id": "LYBA"
-          },
-          {
-            "label": ["BEOGRAD", "UPPER", "BGU"],
-            "station_id": "LYBA-UPPER"
-          },
-          {
-            "label": ["BEOGRAD", "WEST", "BGW"],
-            "station_id": "LYBA-WEST"
-          },
-          {
-            "label": ["BEOGRAD", "EAST", "BGE"],
-            "station_id": "LYBA-EAST"
-          },
-          {
-            "label": ["BEOGRAD", "UPPER W", "BGUW"],
-            "station_id": "LYBA-UPPER-WEST"
-          },
-          {
-            "label": ["BEOGRAD", "UPPER E", "BGUE"],
-            "station_id": "LYBA-UPPER-EAST"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["TIRANA", "ACC"],
-            "station_id": "LATI-ACC"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["SKOPJE", "ACC"],
-            "station_id": "LWSS-ACC"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["ADRIA", "AD"],
-            "station_id": "ADRIA"
-          },
-          {
-            "label": ["ADRIA", "EAST"],
-            "station_id": "ADRIA-EAST"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["ADRIA", "UPPER", "ADU"],
-            "station_id": "ADRIA-UPPER"
-          },
-          {
-            "label": ["ADRIA", "EAST U", "ADUE"],
-            "station_id": "ADRIA-EAST-UPPER"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
+      "direction": "col",
+      "height": "100%",
+      "gap": 0.75,
+      "justify_content": "start",
+      "children": [
+        {
+          "label": ["ADR"],
+          "size": 6.25,
+          "page": {
+            "rows": 6,
+            "keys": [
+              {
+                "label": ["ADR", "RADAR", "AD"],
+                "station_id": "ADRIA"
+              },
+              {
+                "label": ["ADR", "WEST", "ADW"],
+                "station_id": "ADRIA-WEST"
+              },
+              {
+                "label": ["ADR", "EAST", "ADE"],
+                "station_id": "ADRIA-EAST"
+              },
+              {
+                "label": ["ADR", "UPPER", "ADU"],
+                "station_id": "ADRIA-UPPER"
+              },
+              {
+                "label": ["ADR", "WEST UP", "ADUW"],
+                "station_id": "ADRIA-WEST-UPPER"
+              },
+              {
+                "label": ["ADR", "EAST UP", "ADUE"],
+                "station_id": "ADRIA-EAST-UPPER"
+              }
+            ]
           }
-        ]
-      }
+        },
+        {
+          "label": ["BEO"],
+          "size": 6.25,
+          "page": {
+            "rows": 6,
+            "keys": [
+              {
+                "label": ["BEO", "RADAR", "BG"],
+                "station_id": "LYBA"
+              },
+              {
+                "label": ["BEO", "NORTH", "BGN"],
+                "station_id": "LYBA-NORTH"
+              },
+              {
+                "label": ["BEO", "WEST", "BGW"],
+                "station_id": "LYBA-WEST"
+              },
+              {
+                "label": ["BEO", "EAST", "BGE"],
+                "station_id": "LYBA-EAST"
+              },
+              {
+                "label": ["BEO", "UPPER", "BGUC"],
+                "station_id": "LYBA-UPPER"
+              },
+              {
+                "label": ["BEO", "NORTH UP", "BGUN"],
+                "station_id": "LYBA-UPPER-NORTH"
+              },
+              {
+                "label": ["BEO", "WEST UP", "BGUW"],
+                "station_id": "LYBA-UPPER-WEST"
+              },
+              {
+                "label": ["BEO", "EAST UP", "BGUE"],
+                "station_id": "LYBA-UPPER-EAST"
+              },
+              {
+                "label": ["LYNI", "APP", "NI"],
+                "station_id": "LYNI_APP"
+              },
+              {
+                "label": ["LYPG", "APP", "PG"],
+                "station_id": "LYPG_APP"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              }
+            ]
+          }
+        },
+        {
+          "label": ["SKP"],
+          "size": 6.25,
+          "page": {
+            "rows": 6,
+            "keys": [
+              {
+                "label": ["SKP", "CONTROL", "SK"],
+                "station_id": "LWSS-ACC"
+              },
+              {
+                "label": ["LWSK", "APP", "SKA"],
+                "station_id": "LWSK_APP"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              }
+            ]
+          }
+        },
+        {
+          "label": ["TIR"],
+          "size": 6.25,
+          "page": {
+            "rows": 6,
+            "keys": [
+              {
+                "label": ["TIR", "CONTROL", "TI"],
+                "station_id": "LATI-ACC"
+              },
+              {
+                "label": ["LATI", "APP", "TIR"],
+                "station_id": "LATI_APP"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "label": ["APP"],
-      "page": {
-        "rows": 4,
-        "keys": [
-          {
-            "label": ["PRISTINA", "APPROACH", "PR"],
-            "station_id": "BKPR_APP"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["TIRANA", "APPROACH", "TIR"],
-            "station_id": "LATI_APP"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["SKOPJE", "APPROACH", "SKA"],
-            "station_id": "LWSK_APP"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["PODGORICA", "RADAR", "PG"],
-            "station_id": "LYPG_APP"
-          },
-          {
-            "label": ["NIS", "APP", "NI"],
-            "station_id": "LYNI_APP"
-          },
-          {
-            "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["TWR", "GND", ""],
-      "page": {
-        "rows": 4,
-        "keys": [
-          {
-            "label": ["PRISTINA", "TOWER"],
-            "station_id": "BKPR_TWR"
-          },
-          {
-            "label": ["PRISTINA", "GROUND"],
-            "station_id": "BKPR_GND"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          }
-        ]
-      }
+      "direction": "col",
+      "height": "100%",
+      "width": "100%",
+      "gap": 0.75,
+      "justify_content": "space-between",
+      "children": [
+        {
+          "direction": "row",
+          "gap": 0.5,
+          "justify_content": "center",
+          "children": [
+            {
+              "label": ["KFR", "RADAR", "KFR"],
+              "size": 9,
+              "station_id": "KFOR"
+            }
+          ]
+        },
+        {
+          "direction": "row",
+          "gap": 0.5,
+          "justify_content": "center",
+          "children": [
+            {
+              "label": ["BKPR"],
+              "size": 9,
+              "page": {
+                "rows": 6,
+                "keys": [
+                  {
+                    "label": ["BKPR", "APP", "PR"],
+                    "station_id": "BKPR_APP"
+                  },
+                  {
+                    "label": ["BKPR", "TWR", "PRT"],
+                    "station_id": "BKPR_TWR"
+                  },
+                  {
+                    "label": ["BKPR", "GND", "PRG"],
+                    "station_id": "BKPR_GND"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["KUKES", "INFO"],
+            "label": ["LAKU", "INFO", "KUT"],
             "station_id": "LAKU_I_TWR"
           },
           {
-            "label": ["TIRANA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LATI", "APP", "TIR"],
             "station_id": "LATI_APP"
           },
           {
-            "label": ["TIRANA", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["TIR", "CONTROL", "TI"],
             "station_id": "LATI-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

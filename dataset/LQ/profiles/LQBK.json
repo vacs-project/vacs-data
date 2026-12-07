@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["BLUKA", "TOWER"],
+            "label": ["LQBK", "TWR", "BKT"],
             "station_id": "LQBK_TWR"
           },
           {
-            "label": ["BLUKA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQBK", "APP", "BK"],
             "station_id": "LQBK_APP"
           },
           {
-            "label": ["SARAJEVO", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
             "station_id": "LQSB-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

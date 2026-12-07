@@ -8,24 +8,57 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["RIJEKA", "TOWER"],
+            "label": ["LDRI", "TWR", "RIT"],
             "station_id": "LDRI_TWR"
           },
           {
-            "label": ["PULA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDPL", "APP", "PU"],
             "station_id": "LDPL_APP"
           },
           {
-            "label": ["LOSINJ", "TOWER"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDLO", "TWR", "ZOT"],
             "station_id": "LDLO_TWR"
           },
           {
-            "label": ["PULA", "TOWER"],
+            "label": ["LDPL", "TWR", "PUT"],
             "station_id": "LDPL_TWR"
           },
           {
-            "label": ["ZAGREB", "WEST"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

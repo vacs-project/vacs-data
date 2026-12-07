@@ -8,20 +8,44 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["VRSAC", "TOWER"],
+            "label": ["LYVR", "TWR", "VRT"],
             "station_id": "LYVR_TWR"
           },
           {
-            "label": ["VRSAC", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYVR", "APP", "VR"],
             "station_id": "LYVR_APP"
           },
           {
-            "label": ["BEOGRAD", "APPROACH"],
+            "label": ["LYBE", "APP", "BGR"],
             "station_id": "LYBE_APP"
           },
           {
-            "label": ["BEOGRAD", "NORTH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "NORTH", "BGN"],
             "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

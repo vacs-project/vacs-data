@@ -8,20 +8,44 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["PODGORICA", "TOWER"],
+            "label": ["LYPG", "TWR", "PGT"],
             "station_id": "LYPG_TWR"
           },
           {
-            "label": ["PODGORICA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYPG", "APP", "PG"],
             "station_id": "LYPG_APP"
           },
           {
-            "label": ["TIVAT", "APPROACH"],
+            "label": ["LYTV", "APP", "TV"],
             "station_id": "LYTV_APP"
           },
           {
-            "label": ["BEOGRAD", "WEST"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
             "station_id": "LYBA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

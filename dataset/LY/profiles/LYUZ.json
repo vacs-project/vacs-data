@@ -8,20 +8,56 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["UZICE", "TOWER"],
+            "label": ["LYUZ", "TWR", "UZ"],
             "station_id": "LYUZ_TWR"
           },
           {
-            "label": ["KRALJEVO", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYKV", "APP", "KV"],
             "station_id": "LYKV_APP"
           },
           {
-            "label": ["KRALJEVO", "TOWER"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYKV", "TWR", "KVT"],
             "station_id": "LYKV_TWR"
           },
           {
-            "label": ["BEOGRAD", "WEST"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
             "station_id": "LYBA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

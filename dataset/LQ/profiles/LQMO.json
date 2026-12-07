@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["MOSTAR", "TOWER"],
+            "label": ["LQMO", "TWR", "MOT"],
             "station_id": "LQMO_TWR"
           },
           {
-            "label": ["MOSTAR", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQMO", "APP", "MO"],
             "station_id": "LQMO_APP"
           },
           {
-            "label": ["SARAJEVO", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
             "station_id": "LQSB-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

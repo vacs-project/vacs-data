@@ -8,20 +8,44 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["TIRANA", "GROUND"],
+            "label": ["LATI", "GND", "TIG"],
             "station_id": "LATI_GND"
           },
           {
-            "label": ["TIRANA", "TOWER"],
+            "label": ["LATI", "TWR", "TIT"],
             "station_id": "LATI_TWR"
           },
           {
-            "label": ["TIRANA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LATI", "APP", "TIR"],
             "station_id": "LATI_APP"
           },
           {
-            "label": ["TIRANA", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["TIR", "CONTROL", "TI"],
             "station_id": "LATI-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

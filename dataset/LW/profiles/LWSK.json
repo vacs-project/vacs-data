@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["SKOPJE", "TOWER"],
+            "label": ["LWSK", "TWR", "SKT"],
             "station_id": "LWSK_TWR"
           },
           {
-            "label": ["SKOPJE", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LWSK", "APP", "SKA"],
             "station_id": "LWSK_APP"
           },
           {
-            "label": ["SKOPJE", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SKP", "CONTROL", "SK"],
             "station_id": "LWSS-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

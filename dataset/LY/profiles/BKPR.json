@@ -8,20 +8,44 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["PRISTINA", "GROUND"],
+            "label": ["BKPR", "GND", "PRG"],
             "station_id": "BKPR_GND"
           },
           {
-            "label": ["PRISTINA", "TOWER"],
+            "label": ["BKPR", "TWR", "PRT"],
             "station_id": "BKPR_TWR"
           },
           {
-            "label": ["PRISTINA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
             "station_id": "BKPR_APP"
           },
           {
-            "label": ["KFOR", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["KFR", "RADAR", "KFR"],
             "station_id": "KFOR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

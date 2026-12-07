@@ -8,20 +8,44 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["SARAJEVO", "GROUND"],
+            "label": ["LQSA", "GND", "SJG"],
             "station_id": "LQSA_GND"
           },
           {
-            "label": ["SARAJEVO", "TOWER"],
+            "label": ["LQSA", "TWR", "SJT"],
             "station_id": "LQSA_TWR"
           },
           {
-            "label": ["SARAJEVO", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQSA", "APP", "SJ"],
             "station_id": "LQSA_APP"
           },
           {
-            "label": ["SARAJEVO", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
             "station_id": "LQSB-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

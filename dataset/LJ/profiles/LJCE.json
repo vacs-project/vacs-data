@@ -8,20 +8,56 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["CERKLJE", "TOWER"],
+            "label": ["LJCE", "TWR", "CET"],
             "station_id": "LJCE_TWR"
           },
           {
-            "label": ["LJUBLJANA", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJLJ", "APP", "LJR"],
             "station_id": "LJLJ_APP"
           },
           {
-            "label": ["LJUBLJANA", "TOWER"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJLJ", "TWR", "LJT"],
             "station_id": "LJLJ_TWR"
           },
           {
-            "label": ["LJUBLJANA", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJU", "RADAR", "LJ"],
             "station_id": "LJLA"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }

@@ -8,16 +8,43 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["MARIBOR", "TOWER"],
+            "label": ["LJMB", "TWR", "MBT"],
             "station_id": "LJMB_TWR"
           },
           {
-            "label": ["MARIBOR", "APPROACH"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJMB", "APP", "MB"],
             "station_id": "LJMB_APP"
           },
           {
-            "label": ["LJUBLJANA", "CONTROL"],
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJU", "RADAR", "LJ"],
             "station_id": "LJLA"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }
