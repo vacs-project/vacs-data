@@ -516,11 +516,11 @@
                 "station_id": "LFRR_AS2"
               },
               {
-                "label": ["WS1", "SFC-195"],
+                "label": ["WS1", "SFC-055"],
                 "station_id": "LFRR_WS1"
               },
               {
-                "label": ["AS1", "SFC-195"],
+                "label": ["AS1", "SFC-055"],
                 "station_id": "LFRR_AS1"
               }
             ]
