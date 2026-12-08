@@ -1,0 +1,94 @@
+{
+  "id": "LQMO",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LQMO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LQMO", "TWR", "MOT"],
+            "station_id": "LQMO_TWR"
+          },
+          {
+            "label": ["LQMO", "APP", "MO"],
+            "station_id": "LQMO_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQSA", "APP", "SJ"],
+            "station_id": "LQSA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
+            "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": ["LDDU", "APP", "DR"],
+            "station_id": "LDDU_APP"
+          },
+          {
+            "label": ["LDSP", "APP", "ST"],
+            "station_id": "LDSP_APP"
+          }
+        ]
+      }
+    }
+  ]
+}

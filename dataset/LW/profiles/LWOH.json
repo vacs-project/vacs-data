@@ -1,0 +1,56 @@
+{
+  "id": "LWOH",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LWOH"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LWOH", "TWR", "OHT"],
+            "station_id": "LWOH_TWR"
+          },
+          {
+            "label": ["LWOH", "APP", "OA"],
+            "station_id": "LWOH_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SKP", "CONTROL", "SK"],
+            "station_id": "LWSS-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

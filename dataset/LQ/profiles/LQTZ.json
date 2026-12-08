@@ -1,0 +1,95 @@
+{
+  "id": "LQTZ",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LQTZ"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LQTZ", "TWR", "TZT"],
+            "station_id": "LQTZ_TWR"
+          },
+          {
+            "label": ["LQTZ", "APP", "TZ"],
+            "station_id": "LQTZ_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQBK", "APP", "BK"],
+            "station_id": "LQBK_APP"
+          },
+          {
+            "label": ["LQSA", "APP", "SJ"],
+            "station_id": "LQSA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BEO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
+            "label": ["BEO", "NORTH", "BGN"],
+            "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": ["LYBE", "APP", "BGR"],
+            "station_id": "LYBE_APP"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

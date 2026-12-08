@@ -1,0 +1,161 @@
+{
+  "id": "LYPG",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LYPG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LYPG", "TWR", "PGT"],
+            "station_id": "LYPG_TWR"
+          },
+          {
+            "label": ["LYPG", "APP", "PG"],
+            "station_id": "LYPG_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYTV", "APP", "TV"],
+            "station_id": "LYTV_APP"
+          },
+          {
+            "label": ["LYKV", "APP", "KV"],
+            "station_id": "LYKV_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG/SAR", "KFR/TIR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
+            "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": ["LDDU", "APP", "DR"],
+            "station_id": "LDDU_APP"
+          },
+          {
+            "label": ["LDDU", "TWR", "DRT"],
+            "station_id": "LDDU_TWR"
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": ["LQSA", "APP", "SJ"],
+            "station_id": "LQSA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["KFR", "RADAR", "KFR"],
+            "station_id": "KFOR"
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
+            "station_id": "BKPR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["TIR", "CONTROL", "TI"],
+            "station_id": "LATI-ACC"
+          },
+          {
+            "label": ["LATI", "APP", "TIR"],
+            "station_id": "LATI_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BRI"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BRI", "ES3", "ES3"],
+            "station_id": "LIBB-ES3"
+          },
+          {
+            "label": ["BRI", "FIC", "INI"],
+            "station_id": "LIBB-FIC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

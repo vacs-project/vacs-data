@@ -1,107 +1,208 @@
 {
   "id": "LYBE",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
-      "label": ["ACC"],
+      "label": ["LYBE"],
       "page": {
-        "rows": 2,
+        "rows": 5,
         "keys": [
           {
-            "label": ["BEOGRAD", "BG"],
-            "station_id": "LYBA"
-          },
-          {
-            "label": ["BEOGRAD", "BGN"],
-            "station_id": "LYBA-NORTH"
-          },
-          {
-            "label": ["BEOGRAD", "BGW"],
-            "station_id": "LYBA-WEST"
-          },
-          {
-            "label": ["BEOGRAD", "BGE"],
-            "station_id": "LYBA-EAST"
-          },
-          {
-            "label": ["ADRIA", "AD"],
-            "station_id": "ADRIA"
-          },
-          {
-            "label": ["ADRIA", "EAST", "ADE"],
-            "station_id": "ADRIA-EAST"
-          },
-          {
-            "label": ["ADRIA", "WEST", "ADW"],
-            "station_id": "ADRIA-WEST"
-          }
-        ]
-      }
-    },
-    {
-      "label": ["LY*"],
-      "page": {
-        "rows": 2,
-        "keys": [
-          {
-            "label": ["NIS", "APP"],
-            "station_id": "LYNI_APP"
-          },
-          {
-            "label": ["NIS", "TWR"],
-            "station_id": "LYNI_TWR"
-          },
-          {
-            "label": ["BATAJNICA", "APP"],
-            "station_id": "LYBT_APP"
-          },
-          {
-            "label": ["BATAJNICA", "TWR"],
-            "station_id": "LYBT_TWR"
-          },
-          {
-            "label": ["VRSAC", "APP"],
-            "station_id": "LYVR_APP"
-          },
-          {
-            "label": ["VRSAC", "TWR"],
-            "station_id": "LYVR_TWR"
-          },
-          {
-            "label": ["KRALJEVO", "APP"],
-            "station_id": "LYKV_APP"
-          },
-          {
-            "label": ["KRALJEVO", "TWR"],
-            "station_id": "LYKV_TWR"
-          }
-        ]
-      }
-    },
-    {
-      "label": ["BGD"],
-      "page": {
-        "rows": 2,
-        "keys": [
-          {
-            "label": ["BEOGRAD", "RADAR"],
-            "station_id": "LYBE_APP"
-          },
-          {
-            "label": ["BEOGRAD", "TOWER"],
-            "station_id": "LYBE_TWR"
-          },
-          {
-            "label": ["BEOGRAD", "GROUND"],
-            "station_id": "LYBE_GND"
-          },
-          {
-            "label": ["BEOGRAD", "DELIVERY"],
+            "label": ["LYBE", "DEL", "BGD"],
             "station_id": "LYBE_DEL"
           },
           {
-            "label": ["BEOGRAD", "FINAL"],
+            "label": ["LYBE", "GND", "BGG"],
+            "station_id": "LYBE_GND"
+          },
+          {
+            "label": ["LYBE", "TWR", "BGT"],
+            "station_id": "LYBE_TWR"
+          },
+          {
+            "label": ["LYBE", "DIR", "BGF"],
             "station_id": "LYBE_F_APP"
+          },
+          {
+            "label": ["LYBE", "APP", "BGR"],
+            "station_id": "LYBE_APP"
+          },
+          {
+            "label": ["LYBT", "APP", "BTA"],
+            "station_id": "LYBT_APP"
+          },
+          {
+            "label": ["LYVR", "APP", "VR"],
+            "station_id": "LYVR_APP"
+          },
+          {
+            "label": ["LYKV", "APP", "KV"],
+            "station_id": "LYKV_APP"
+          },
+          {
+            "label": ["LYNI", "APP", "NI"],
+            "station_id": "LYNI_APP"
+          },
+          {
+            "label": ["LYBT", "TWR", "BTT"],
+            "station_id": "LYBT_TWR"
+          },
+          {
+            "label": ["BEO", "NORTH", "BGN"],
+            "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": ["BEO", "EAST", "BGE"],
+            "station_id": "LYBA-EAST"
+          },
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG/SAR", "BUD"],
+      "page": {
+        "rows": 5,
+        "keys": [
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": ["LDOS", "APP", "OS"],
+            "station_id": "LDOS_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": ["LQTZ", "APP", "TZ"],
+            "station_id": "LQTZ_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BUD", "EFIC", "LHCZ"],
+            "station_id": "LHCC_EFIC"
+          },
+          {
+            "label": ["BUD", "EL", "LHC"],
+            "station_id": "LHCC_EL"
+          },
+          {
+            "label": ["BUD", "FIC", "LHCI"],
+            "station_id": "LHCC_FIC"
+          },
+          {
+            "label": ["BUD", "SL", "LHCS"],
+            "station_id": "LHCC_SL"
+          },
+          {
+            "label": ["BUD", "WL", "LHCW"],
+            "station_id": "LHCC_WL"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BUC/SOF"],
+      "page": {
+        "rows": 5,
+        "keys": [
+          {
+            "label": ["BUC", "FIC", "LRCI"],
+            "station_id": "LRBB_FIC"
+          },
+          {
+            "label": ["BUC", "BUMON1", "LRCW"],
+            "station_id": "LR_BUMON1"
+          },
+          {
+            "label": ["BUC", "LOKOM1", "LRCB"],
+            "station_id": "LR_LOKOM1"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LRAR", "APP", "ARA"],
+            "station_id": "LRAR_APP"
+          },
+          {
+            "label": ["SOF", "SOF", "SOF"],
+            "station_id": "LBSR-SOF"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": []

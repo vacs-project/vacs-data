@@ -1,0 +1,123 @@
+{
+  "id": "BKPR",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["BKPR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BKPR", "GND", "PRG"],
+            "station_id": "BKPR_GND"
+          },
+          {
+            "label": ["BKPR", "TWR", "PRT"],
+            "station_id": "BKPR_TWR"
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
+            "station_id": "BKPR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["KFR", "RADAR", "KFR"],
+            "station_id": "KFOR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BEO/SKP", "TIR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
+            "label": ["BEO", "EAST", "BGE"],
+            "station_id": "LYBA-EAST"
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": ["LYKV", "APP", "KV"],
+            "station_id": "LYKV_APP"
+          },
+          {
+            "label": ["LYNI", "APP", "NI"],
+            "station_id": "LYNI_APP"
+          },
+          {
+            "label": ["LYPG", "APP", "PG"],
+            "station_id": "LYPG_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SKP", "CONTROL", "SK"],
+            "station_id": "LWSS-ACC"
+          },
+          {
+            "label": ["LWSK", "APP", "SKA"],
+            "station_id": "LWSK_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["TIR", "CONTROL", "TI"],
+            "station_id": "LATI-ACC"
+          },
+          {
+            "label": ["LAKU", "INFO", "KUT"],
+            "station_id": "LAKU_I_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "LDOS",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LDOS"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LDOS", "APP", "OS"],
+            "station_id": "LDOS_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDZA", "APP", "ZGR"],
+            "station_id": "LDZA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SAR/BEO", "BUD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": ["LQBK", "APP", "BK"],
+            "station_id": "LQBK_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
+            "label": ["BEO", "NORTH", "BGN"],
+            "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": ["LYBE", "APP", "BGR"],
+            "station_id": "LYBE_APP"
+          },
+          {
+            "label": ["LYBT", "APP", "BTA"],
+            "station_id": "LYBT_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BUD", "EFIC", "LHCZ"],
+            "station_id": "LHCC_EFIC"
+          },
+          {
+            "label": ["BUD", "EL", "LHC"],
+            "station_id": "LHCC_EL"
+          },
+          {
+            "label": ["BUD", "FIC", "LHCI"],
+            "station_id": "LHCC_FIC"
+          },
+          {
+            "label": ["BUD", "SL", "LHCS"],
+            "station_id": "LHCC_SL"
+          },
+          {
+            "label": ["BUD", "WFIC", "LHCQ"],
+            "station_id": "LHCC_WFIC"
+          },
+          {
+            "label": ["BUD", "WL", "LHCW"],
+            "station_id": "LHCC_WL"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "LQSA",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LQSA"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LQSA", "GND", "SJG"],
+            "station_id": "LQSA_GND"
+          },
+          {
+            "label": ["LQSA", "TWR", "SJT"],
+            "station_id": "LQSA_TWR"
+          },
+          {
+            "label": ["LQSA", "APP", "SJ"],
+            "station_id": "LQSA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LQBK", "APP", "BK"],
+            "station_id": "LQBK_APP"
+          },
+          {
+            "label": ["LQMO", "APP", "MO"],
+            "station_id": "LQMO_APP"
+          },
+          {
+            "label": ["LQTZ", "APP", "TZ"],
+            "station_id": "LQTZ_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BEO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": ["LYPG", "APP", "PG"],
+            "station_id": "LYPG_APP"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

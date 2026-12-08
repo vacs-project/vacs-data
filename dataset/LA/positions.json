@@ -3,37 +3,37 @@
     {
       "id": "LAAA_CTR",
       "prefixes": ["LAAA"],
-      "frequency": "127.500",
+      "frequency": "127.505",
       "facility_type": "CTR",
       "profile_id": "LAAA"
     },
     {
       "id": "LATI_APP",
       "prefixes": ["LATI"],
-      "frequency": "133.150",
+      "frequency": "133.155",
       "facility_type": "APP",
-      "profile_id": "LAAA"
+      "profile_id": "LATI"
     },
     {
       "id": "LATI_TWR",
       "prefixes": ["LATI"],
-      "frequency": "122.500",
+      "frequency": "122.510",
       "facility_type": "TWR",
-      "profile_id": "LAAA"
+      "profile_id": "LATI"
     },
     {
       "id": "LATI_GND",
       "prefixes": ["LATI"],
-      "frequency": "136.250",
+      "frequency": "136.255",
       "facility_type": "GND",
-      "profile_id": "LAAA"
+      "profile_id": "LATI"
     },
     {
       "id": "LAKU_I_TWR",
       "prefixes": ["LAKU"],
       "frequency": "118.375",
       "facility_type": "TWR",
-      "profile_id": "LAAA"
+      "profile_id": "LAKU"
     }
   ]
 }

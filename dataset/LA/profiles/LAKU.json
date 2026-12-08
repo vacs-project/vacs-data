@@ -1,0 +1,90 @@
+{
+  "id": "LAKU",
+  "type": "Tabbed",
+  "view": "split",
+  "tabs": [
+    {
+      "label": ["LAKU"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LAKU", "INFO", "KUT"],
+            "station_id": "LAKU_I_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LATI", "APP", "TIR"],
+            "station_id": "LATI_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["TIR", "CONTROL", "TI"],
+            "station_id": "LATI-ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["KFR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["KFR", "RADAR", "KFR"],
+            "station_id": "KFOR"
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
+            "station_id": "BKPR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    }
+  ]
+}

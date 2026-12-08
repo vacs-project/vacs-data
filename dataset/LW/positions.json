@@ -12,28 +12,28 @@
       "prefixes": ["LWSK"],
       "frequency": "120.300",
       "facility_type": "APP",
-      "profile_id": "LWSS"
+      "profile_id": "LWSK"
     },
     {
       "id": "LWOH_APP",
       "prefixes": ["LWOH"],
       "frequency": "119.200",
       "facility_type": "APP",
-      "profile_id": "LWSS"
+      "profile_id": "LWOH"
     },
     {
       "id": "LWSK_TWR",
       "prefixes": ["LWSK"],
       "frequency": "118.500",
       "facility_type": "TWR",
-      "profile_id": "LWSS"
+      "profile_id": "LWSK"
     },
     {
       "id": "LWOH_TWR",
       "prefixes": ["LWOH"],
       "frequency": "119.200",
       "facility_type": "TWR",
-      "profile_id": "LWSS"
+      "profile_id": "LWOH"
     }
   ]
 }

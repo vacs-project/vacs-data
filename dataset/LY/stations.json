@@ -18,12 +18,20 @@
     },
     {
       "id": "LYBA-UPPER",
-      "controlled_by": ["LYBA_U_CTR", "LYBA_CTR", "ADR_E_CTR", "ADR_CTR"]
+      "controlled_by": [
+        "LYBA_U_CTR",
+        "LYBA_CTR",
+        "ADR_UE_CTR",
+        "ADR_E_CTR",
+        "ADR_U_CTR",
+        "ADR_CTR"
+      ]
     },
     {
       "id": "LYBA-UPPER-NORTH",
       "controlled_by": [
         "LYBA_UN_CTR",
+        "LYBA_U_CTR",
         "LYBA_N_CTR",
         "LYBA_CTR",
         "ADR_UE_CTR",
@@ -36,6 +44,7 @@
       "id": "LYBA-UPPER-WEST",
       "controlled_by": [
         "LYBA_UW_CTR",
+        "LYBA_U_CTR",
         "LYBA_W_CTR",
         "LYBA_CTR",
         "ADR_UE_CTR",
@@ -48,6 +57,7 @@
       "id": "LYBA-UPPER-EAST",
       "controlled_by": [
         "LYBA_UE_CTR",
+        "LYBA_U_CTR",
         "LYBA_E_CTR",
         "LYBA_CTR",
         "ADR_UE_CTR",
@@ -83,7 +93,7 @@
     {
       "id": "LYKV_APP",
       "parent_id": "LYBA-WEST",
-      "controlled_by": ["LBBG_APP"]
+      "controlled_by": ["LYKV_APP"]
     },
     {
       "id": "LYNI_APP",

@@ -2,7 +2,7 @@
   "positions": [
     {
       "id": "KFOR_CTR",
-      "prefixes": ["KFOR"],
+      "prefixes": ["KFOR", "LYBA_KFR"],
       "frequency": "133.185",
       "facility_type": "CTR",
       "profile_id": "KFOR"
@@ -66,16 +66,16 @@
     {
       "id": "BKPR_APP",
       "prefixes": ["BKPR"],
-      "frequency": "136.300",
+      "frequency": "125.980",
       "facility_type": "APP",
-      "profile_id": "KFOR"
+      "profile_id": "BKPR"
     },
     {
       "id": "LYBE_APP",
       "prefixes": ["LYBE"],
       "frequency": "133.100",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYBE"
     },
     {
       "id": "LYBE_F_APP",
@@ -89,49 +89,49 @@
       "prefixes": ["LYBT"],
       "frequency": "126.050",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYBT"
     },
     {
       "id": "LYKV_APP",
       "prefixes": ["LYKV"],
       "frequency": "124.925",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYKV"
     },
     {
       "id": "LYNI_APP",
       "prefixes": ["LYNI"],
       "frequency": "119.525",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYNI"
     },
     {
       "id": "LYPG_APP",
       "prefixes": ["LYPG"],
       "frequency": "135.150",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYPG"
     },
     {
       "id": "LYTV_APP",
       "prefixes": ["LYTV"],
       "frequency": "118.000",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYTV"
     },
     {
       "id": "LYVR_APP",
       "prefixes": ["LYVR"],
       "frequency": "127.050",
       "facility_type": "APP",
-      "profile_id": "LYBA"
+      "profile_id": "LYVR"
     },
     {
       "id": "BKPR_TWR",
       "prefixes": ["BKPR"],
       "frequency": "126.550",
       "facility_type": "TWR",
-      "profile_id": "KFOR"
+      "profile_id": "BKPR"
     },
     {
       "id": "LYBE_TWR",
@@ -145,49 +145,49 @@
       "prefixes": ["LYBT"],
       "frequency": "118.200",
       "facility_type": "TWR",
-      "profile_id": "LYBA"
+      "profile_id": "LYBT"
     },
     {
       "id": "LYKV_TWR",
       "prefixes": ["LYKV"],
       "frequency": "127.225",
       "facility_type": "TWR",
-      "profile_id": "LYBA"
+      "profile_id": "LYKV"
     },
     {
       "id": "LYNI_TWR",
       "prefixes": ["LYNI"],
       "frequency": "118.950",
       "facility_type": "TWR",
-      "profile_id": "LYBA"
+      "profile_id": "LYNI"
     },
     {
       "id": "LYPG_TWR",
       "prefixes": ["LYPG"],
       "frequency": "118.200",
       "facility_type": "TWR",
-      "profile_id": "LYBA"
+      "profile_id": "LYPG"
     },
     {
       "id": "LYUZ_TWR",
       "prefixes": ["LYUZ"],
       "frequency": "126.825",
       "facility_type": "TWR",
-      "profile_id": "LYBA"
+      "profile_id": "LYUZ"
     },
     {
       "id": "LYVR_TWR",
       "prefixes": ["LYVR"],
-      "frequency": "126.825",
+      "frequency": "128.075",
       "facility_type": "TWR",
-      "profile_id": "LYBA"
+      "profile_id": "LYVR"
     },
     {
       "id": "BKPR_GND",
       "prefixes": ["BKPR"],
       "frequency": "128.830",
       "facility_type": "GND",
-      "profile_id": "KFOR"
+      "profile_id": "BKPR"
     },
     {
       "id": "LYBE_GND",
