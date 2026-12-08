@@ -431,16 +431,15 @@
                     "station_id": "LOVV_S1"
                   },
                   {
-                    "label": ["VIE", "S2 (UP)", "LOVS"],
+                    "label": ["VIE", "S2", "LOVS"],
                     "station_id": "LOVV_S2"
                   },
                   {
-                    "label": ["VIE", "W1"],
+                    "label": ["VIE", "W1", "LOVW"],
                     "station_id": "LOVV_W1"
                   },
                   {
-                    "label": ["VIE", "W2 (UP)", "LOVW"],
-                    "station_id": "LOVV_W2"
+                    "label": []
                   },
                   {
                     "label": ["VIE", "B2", "LOVB"],
@@ -478,30 +477,31 @@
                 "rows": 6,
                 "keys": [
                   {
-                    "label": []
+                    "label": ["BUD", "CTR", "LHC"],
+                    "station_id": "LHCC_CTR"
                   },
                   {
-                    "label": ["BUD", "S LOW", "LHCS"],
+                    "label": ["BUD", "SL", "LHCS"],
                     "station_id": "LHCC_SL"
                   },
                   {
-                    "label": ["BUD", "S TOP", "LHC2"],
+                    "label": ["BUD", "ST", "LHC2"],
                     "station_id": "LHCC_ST"
                   },
                   {
-                    "label": ["BUD", "S UP", "LHCU"],
+                    "label": ["BUD", "SU", "LHCU"],
                     "station_id": "LHCC_SU"
                   },
                   {
-                    "label": ["BUD", "W LOW", "LHCW"],
+                    "label": ["BUD", "WL", "LHCW"],
                     "station_id": "LHCC_WL"
                   },
                   {
-                    "label": ["BUD", "W TOP", "LHC2"],
+                    "label": ["BUD", "WT", "LHC2"],
                     "station_id": "LHCC_WT"
                   },
                   {
-                    "label": ["BUD", "W UP", "LHCU"],
+                    "label": ["BUD", "WU", "LHCU"],
                     "station_id": "LHCC_WU"
                   },
                   {
@@ -509,8 +509,7 @@
                     "station_id": "LHCC_EFIC"
                   },
                   {
-                    "label": ["BUD", "EL", "LHC"],
-                    "station_id": "LHCC_EL"
+                    "label": []
                   },
                   {
                     "label": ["BUD", "FIC", "LHCI"],

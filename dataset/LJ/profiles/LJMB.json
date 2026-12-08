@@ -159,11 +159,11 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["BUD", "CTR", "LHC"],
+            "station_id": "LHCC_CTR"
           },
           {
-            "label": ["BUD", "EL", "LHC"],
-            "station_id": "LHCC_EL"
+            "label": []
           },
           {
             "label": ["BUD", "FIC", "LHCI"],

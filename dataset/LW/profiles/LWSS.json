@@ -268,7 +268,7 @@
                 "station_id": "LBSF_APP"
               },
               {
-                "label": ["SOF", "CONTROL", "SOF"],
+                "label": ["SOF", "SOF", "SOF"],
                 "station_id": "LBSR-SOF"
               },
               {
