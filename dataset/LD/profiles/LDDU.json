@@ -1,11 +1,12 @@
 {
   "id": "LDDU",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LDDU"],
       "page": {
-        "rows": 4,
+        "rows": 6,
         "keys": [
           {
             "label": ["LDDU", "DEL", "DRD"],
@@ -24,8 +25,20 @@
             "station_id": "LDDU_APP"
           },
           {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
             "label": ["LDSP", "APP", "ST"],
             "station_id": "LDSP_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": []
@@ -41,6 +54,34 @@
             "station_id": "LDZO-SOUTH"
           },
           {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
             "label": []
           },
           {
@@ -53,9 +94,9 @@
       }
     },
     {
-      "label": ["SAR"],
+      "label": ["SAR/BEO", "ROM/BRI"],
       "page": {
-        "rows": 4,
+        "rows": 6,
         "keys": [
           {
             "label": ["SAR", "RADAR", "SJJ"],
@@ -71,15 +112,17 @@
           },
           {
             "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["BEO"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
           {
             "label": ["BEO", "WEST", "BGW"],
             "station_id": "LYBA-WEST"
@@ -94,39 +137,44 @@
           },
           {
             "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["ROM"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ROM", "FIC", "IRI"],
+            "station_id": "LIRR-FIC"
+          },
           {
             "label": ["ROM", "ND1", "IRND"],
             "station_id": "LIRR-ND1"
           },
           {
-            "label": []
+            "label": ["ROM", "NE1", "IRNE"],
+            "station_id": "LIRR-NE1"
           },
           {
-            "label": []
+            "label": ["ROM", "NE7", "IRNE7"],
+            "station_id": "LIRR-NE7"
           },
           {
-            "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["BRI"],
-      "page": {
-        "rows": 4,
-        "keys": [
+            "label": ["ROM", "TS1", "IRTS"],
+            "station_id": "LIRR-TS1"
+          },
+          {
+            "label": ["ROM", "US2", "IRUS"],
+            "station_id": "LIRR-US2"
+          },
           {
             "label": ["BRI", "ES3", "ES3"],
             "station_id": "LIBB-ES3"
+          },
+          {
+            "label": ["BRI", "FIC", "INI"],
+            "station_id": "LIBB-FIC"
+          },
+          {
+            "label": []
           },
           {
             "label": []

@@ -1,11 +1,12 @@
 {
   "id": "LDSP",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LDSP"],
       "page": {
-        "rows": 4,
+        "rows": 6,
         "keys": [
           {
             "label": ["LDSP", "TWR", "STT"],
@@ -23,18 +24,18 @@
             "label": []
           },
           {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
             "label": ["LDDU", "APP", "DR"],
             "station_id": "LDDU_APP"
           },
           {
             "label": ["LDZD", "APP", "ZDR"],
             "station_id": "LDZD_APP"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
           },
           {
             "label": ["LDSB", "TWR", "SBT"],
@@ -58,8 +59,36 @@
             "station_id": "LDZO-CENTRAL"
           },
           {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
             "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": []
@@ -68,9 +97,9 @@
       }
     },
     {
-      "label": ["SAR"],
+      "label": ["SAR/PAD", "ROM"],
       "page": {
-        "rows": 4,
+        "rows": 6,
         "keys": [
           {
             "label": ["SAR", "RADAR", "SJJ"],
@@ -86,15 +115,41 @@
           },
           {
             "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["PAD"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["PAD", "CE1", "IPC1"],
+            "station_id": "LIPP-CE1"
+          },
+          {
+            "label": ["PAD", "CE3", "IPN3"],
+            "station_id": "LIPP-CE3"
+          },
+          {
+            "label": ["PAD", "CE4", "IPN3"],
+            "station_id": "LIPP-CE4"
+          },
+          {
+            "label": ["PAD", "CW3", "IPN3"],
+            "station_id": "LIPP-CW3"
+          },
+          {
+            "label": ["PAD", "CW4", "IPN3"],
+            "station_id": "LIPP-CW4"
+          },
+          {
+            "label": ["PAD", "FIC", "PPI"],
+            "station_id": "LIPP-FIC"
+          },
+          {
+            "label": ["PAD", "NE3", "IPN3"],
+            "station_id": "LIPP-NE3"
+          },
           {
             "label": ["PAD", "SD2", "IPS2"],
             "station_id": "LIPP-SD2"
@@ -104,31 +159,38 @@
             "station_id": "LIPP-SD3"
           },
           {
+            "label": ["PAD", "SW1", "IPS1"],
+            "station_id": "LIPP-SW1"
+          },
+          {
             "label": []
           },
           {
             "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["ROM"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": ["ROM", "FIC", "IRI"],
+            "station_id": "LIRR-FIC"
+          },
           {
             "label": ["ROM", "ND1", "IRND"],
             "station_id": "LIRR-ND1"
           },
           {
-            "label": []
+            "label": ["ROM", "NE1", "IRNE"],
+            "station_id": "LIRR-NE1"
           },
           {
-            "label": []
+            "label": ["ROM", "NE7", "IRNE7"],
+            "station_id": "LIRR-NE7"
           },
           {
-            "label": []
+            "label": ["ROM", "TS1", "IRTS"],
+            "station_id": "LIRR-TS1"
+          },
+          {
+            "label": ["ROM", "US2", "IRUS"],
+            "station_id": "LIRR-US2"
           }
         ]
       }

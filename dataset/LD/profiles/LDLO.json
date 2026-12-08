@@ -1,6 +1,7 @@
 {
   "id": "LDLO",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LDLO"],
@@ -29,28 +30,31 @@
             "station_id": "LDZD_APP"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
+            "label": ["LDPL", "TWR", "PUT"],
+            "station_id": "LDPL_TWR"
           },
           {
             "label": ["LDRI", "TWR", "RIT"],
             "station_id": "LDRI_TWR"
           },
           {
-            "label": ["LDPL", "TWR", "PUT"],
-            "station_id": "LDPL_TWR"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
+            "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
           },
           {
             "label": []

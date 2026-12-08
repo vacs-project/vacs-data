@@ -458,8 +458,7 @@
             "rows": 6,
             "keys": [
               {
-                "label": ["BUD", "HC", "LHC"],
-                "station_id": "LHCC_CTR"
+                "label": []
               },
               {
                 "label": ["BUD", "HC", "LHC"],
@@ -490,6 +489,10 @@
                 "station_id": "LHCC_EFIC"
               },
               {
+                "label": ["BUD", "FIC", "LHCI"],
+                "station_id": "LHCC_FIC"
+              },
+              {
                 "label": ["BUD", "SL", "LHCS"],
                 "station_id": "LHCC_SL"
               },
@@ -500,9 +503,6 @@
               {
                 "label": ["BUD", "SU", "LHCU"],
                 "station_id": "LHCC_SU"
-              },
-              {
-                "label": []
               }
             ]
           }
@@ -522,16 +522,14 @@
                 "station_id": "LR_LOKOM1"
               },
               {
-                "label": ["BUC", "LRCG", "LRCH"],
-                "station_id": "LR_LOKOM2"
+                "label": []
               },
               {
                 "label": ["BUC", "LRCG", "LRCG"],
                 "station_id": "LR_BUDMO2"
               },
               {
-                "label": ["BUC", "LRCV", "LRCV"],
-                "station_id": "LR_LOKOM3"
+                "label": []
               },
               {
                 "label": ["BUC", "LRCV", "LRCV"],
@@ -546,8 +544,27 @@
                 "station_id": "LRBB_FIC"
               },
               {
-                "label": ["BUC", "NERAG1", "LRCB"],
-                "station_id": "LR_NERAG1"
+                "label": ["BUC", "BANAP2", "LRCH"],
+                "station_id": "LR_BANAP2"
+              },
+              {
+                "label": ["BUC", "BANAP3", "LRCU"],
+                "station_id": "LR_BANAP3"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
               },
               {
                 "label": []
@@ -605,7 +622,8 @@
                 "station_id": "LIBB-ES8"
               },
               {
-                "label": []
+                "label": ["BRI", "FIC", "INI"],
+                "station_id": "LIBB-FIC"
               },
               {
                 "label": []

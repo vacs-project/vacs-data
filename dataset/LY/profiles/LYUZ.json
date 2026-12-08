@@ -1,6 +1,7 @@
 {
   "id": "LYUZ",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LYUZ"],
@@ -25,20 +26,8 @@
             "station_id": "LYKV_APP"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LYKV", "TWR", "KVT"],
             "station_id": "LYKV_TWR"
-          },
-          {
-            "label": []
           },
           {
             "label": []
@@ -51,7 +40,22 @@
             "station_id": "LYBA-WEST"
           },
           {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
           },
           {
             "label": []

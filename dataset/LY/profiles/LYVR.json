@@ -1,6 +1,7 @@
 {
   "id": "LYVR",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LYVR"],
@@ -40,7 +41,22 @@
             "station_id": "LYBA-NORTH"
           },
           {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
           },
           {
             "label": []
@@ -65,8 +81,21 @@
             "station_id": "LR_BUMON1"
           },
           {
+            "label": ["BUC", "LOKOM1", "LRCB"],
+            "station_id": "LR_LOKOM1"
+          },
+          {
+            "label": []
+          },
+          {
             "label": ["LRAR", "APP", "ARA"],
             "station_id": "LRAR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": []

@@ -428,8 +428,7 @@
             "rows": 6,
             "keys": [
               {
-                "label": ["BUD", "HC", "LHC"],
-                "station_id": "LHCC_CTR"
+                "label": []
               },
               {
                 "label": ["BUD", "HC", "LHC"],
@@ -496,8 +495,7 @@
                 "station_id": "LR_BUDMO2"
               },
               {
-                "label": ["BUC", "LRCV", "LRCV"],
-                "station_id": "LR_LOKOM3"
+                "label": []
               },
               {
                 "label": ["BUC", "LRCV", "LRCV"],
@@ -565,7 +563,8 @@
                 "station_id": "LIBB-ES3"
               },
               {
-                "label": []
+                "label": ["BRI", "FIC", "INI"],
+                "station_id": "LIBB-FIC"
               },
               {
                 "label": []

@@ -274,7 +274,8 @@
                 "station_id": "LIBB-ES8"
               },
               {
-                "label": []
+                "label": ["BRI", "FIC", "INI"],
+                "station_id": "LIBB-FIC"
               },
               {
                 "label": []

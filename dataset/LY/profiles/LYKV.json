@@ -1,6 +1,7 @@
 {
   "id": "LYKV",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LYKV"],
@@ -34,20 +35,8 @@
             "station_id": "LYPG_APP"
           },
           {
-            "label": []
-          },
-          {
             "label": ["LYUZ", "TWR", "UZ"],
             "station_id": "LYUZ_TWR"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
           },
           {
             "label": ["BEO", "WEST", "BGW"],
@@ -58,8 +47,24 @@
             "station_id": "LYBA-EAST"
           },
           {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
             "label": ["BEO", "NORTH", "BGN"],
             "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
           },
           {
             "label": []
@@ -68,7 +73,7 @@
       }
     },
     {
-      "label": ["SAR"],
+      "label": ["SAR/KFR"],
       "page": {
         "rows": 4,
         "keys": [
@@ -85,15 +90,7 @@
           },
           {
             "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["KFR"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
           {
             "label": ["KFR", "RADAR", "KFR"],
             "station_id": "KFOR"

@@ -1,6 +1,7 @@
 {
   "id": "LQBK",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LQBK"],
@@ -48,6 +49,20 @@
           },
           {
             "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }
@@ -57,6 +72,10 @@
       "page": {
         "rows": 4,
         "keys": [
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
           {
             "label": ["ZAG", "NORTH", "ZGRN"],
             "station_id": "LDZO-NORTH"
@@ -68,9 +87,6 @@
           {
             "label": ["LDZA", "APP", "ZGR"],
             "station_id": "LDZA_APP"
-          },
-          {
-            "label": []
           }
         ]
       }

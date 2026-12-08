@@ -1,6 +1,7 @@
 {
   "id": "LAKU",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LAKU"],
@@ -39,6 +40,20 @@
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
           },
           {
             "label": []

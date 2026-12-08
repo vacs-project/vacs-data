@@ -1,6 +1,7 @@
 {
   "id": "LJPZ",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LJPZ"],
@@ -46,15 +47,37 @@
           },
           {
             "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }
     },
     {
-      "label": ["ZAG"],
+      "label": ["ZAG/PAD"],
       "page": {
         "rows": 4,
         "keys": [
+          {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
+            "station_id": "LDZO-SOUTH"
+          },
           {
             "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
@@ -64,20 +87,6 @@
             "station_id": "LDPL_APP"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["PAD"],
-      "page": {
-        "rows": 4,
-        "keys": [
-          {
             "label": ["PAD", "CE0", "IPC0"],
             "station_id": "LIPP-CE0"
           },
@@ -86,7 +95,8 @@
             "station_id": "LIPP-CE1"
           },
           {
-            "label": []
+            "label": ["PAD", "FIC", "PPI"],
+            "station_id": "LIPP-FIC"
           },
           {
             "label": []

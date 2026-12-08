@@ -1,6 +1,7 @@
 {
   "id": "LDSB",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LDSB"],
@@ -25,20 +26,8 @@
             "station_id": "LDSP_APP"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LDSP", "TWR", "STT"],
             "station_id": "LDSP_TWR"
-          },
-          {
-            "label": []
           },
           {
             "label": []
@@ -51,7 +40,22 @@
             "station_id": "LDZO-SOUTH"
           },
           {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
           },
           {
             "label": []

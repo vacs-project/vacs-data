@@ -1,11 +1,12 @@
 {
   "id": "LDZA",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LDZA"],
       "page": {
-        "rows": 4,
+        "rows": 6,
         "keys": [
           {
             "label": ["LDZA", "GND", "ZGG"],
@@ -18,6 +19,12 @@
           {
             "label": ["LDZA", "APP", "ZGR"],
             "station_id": "LDZA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": []
@@ -37,6 +44,12 @@
             "label": []
           },
           {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
             "label": ["ZAG", "NORTH", "ZGRN"],
             "station_id": "LDZO-NORTH"
           },
@@ -45,8 +58,36 @@
             "station_id": "LDZO-CENTRAL"
           },
           {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
             "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
+            "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": []
@@ -55,9 +96,9 @@
       }
     },
     {
-      "label": ["LJU"],
+      "label": ["LJU/SAR", "VIE/BUD"],
       "page": {
-        "rows": 4,
+        "rows": 6,
         "keys": [
           {
             "label": ["LJU", "RADAR", "LJ"],
@@ -74,15 +115,13 @@
           {
             "label": ["LJCE", "TWR", "CET"],
             "station_id": "LJCE_TWR"
-          }
-        ]
-      }
-    },
-    {
-      "label": ["SAR"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
           {
             "label": ["SAR", "RADAR", "SJJ"],
             "station_id": "LQSB-ACC"
@@ -98,36 +137,47 @@
           {
             "label": ["LQBK", "TWR", "BKT"],
             "station_id": "LQBK_TWR"
-          }
-        ]
-      }
-    },
-    {
-      "label": ["VIE"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["VIE", "B2", "LOVB"],
+            "station_id": "LOVV_B2"
+          },
+          {
+            "label": ["VIE", "E2", "LOVE"],
+            "station_id": "LOVV_E2"
+          },
           {
             "label": ["VIE", "S1", "LOS1"],
             "station_id": "LOVV_S1"
           },
           {
-            "label": []
+            "label": ["VIE", "S2", "LOVS"],
+            "station_id": "LOVV_S2"
+          },
+          {
+            "label": ["VIE", "S7", "LOSU"],
+            "station_id": "LOVV_S7"
           },
           {
             "label": []
           },
           {
             "label": []
-          }
-        ]
-      }
-    },
-    {
-      "label": ["BUD"],
-      "page": {
-        "rows": 4,
-        "keys": [
+          },
+          {
+            "label": ["BUD", "EL", "LHC"],
+            "station_id": "LHCC_EL"
+          },
+          {
+            "label": ["BUD", "FIC", "LHCI"],
+            "station_id": "LHCC_FIC"
+          },
           {
             "label": ["BUD", "SL", "LHCS"],
             "station_id": "LHCC_SL"
@@ -139,9 +189,6 @@
           {
             "label": ["BUD", "WL", "LHCW"],
             "station_id": "LHCC_WL"
-          },
-          {
-            "label": []
           }
         ]
       }

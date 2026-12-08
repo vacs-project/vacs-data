@@ -1,6 +1,7 @@
 {
   "id": "LJCE",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LJCE"],
@@ -25,20 +26,8 @@
             "station_id": "LJLJ_APP"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LJLJ", "TWR", "LJT"],
             "station_id": "LJLJ_TWR"
-          },
-          {
-            "label": []
           },
           {
             "label": []
@@ -58,6 +47,20 @@
           },
           {
             "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           }
         ]
       }
@@ -68,15 +71,16 @@
         "rows": 4,
         "keys": [
           {
+            "label": ["ZAG", "RADAR", "ZG"],
+            "station_id": "LDZO"
+          },
+          {
             "label": ["ZAG", "NORTH", "ZGRN"],
             "station_id": "LDZO-NORTH"
           },
           {
             "label": ["LDZA", "APP", "ZGR"],
             "station_id": "LDZA_APP"
-          },
-          {
-            "label": []
           },
           {
             "label": []

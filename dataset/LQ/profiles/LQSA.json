@@ -1,6 +1,7 @@
 {
   "id": "LQSA",
   "type": "Tabbed",
+  "view": "split",
   "tabs": [
     {
       "label": ["LQSA"],
@@ -50,6 +51,21 @@
           },
           {
             "label": []
+          },
+          {
+            "label": ["ADR", "RADAR", "AD"],
+            "station_id": "ADRIA"
+          },
+          {
+            "label": ["ADR", "EAST", "ADE"],
+            "station_id": "ADRIA-EAST"
+          },
+          {
+            "label": ["ADR", "WEST", "ADW"],
+            "station_id": "ADRIA-WEST"
+          },
+          {
+            "label": []
           }
         ]
       }
@@ -60,15 +76,16 @@
         "rows": 4,
         "keys": [
           {
+            "label": ["BEO", "RADAR", "BG"],
+            "station_id": "LYBA"
+          },
+          {
             "label": ["BEO", "WEST", "BGW"],
             "station_id": "LYBA-WEST"
           },
           {
             "label": ["LYPG", "APP", "PG"],
             "station_id": "LYPG_APP"
-          },
-          {
-            "label": []
           },
           {
             "label": []

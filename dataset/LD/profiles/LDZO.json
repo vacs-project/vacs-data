@@ -443,8 +443,30 @@
                     "station_id": "LOVV_W2"
                   },
                   {
+                    "label": ["VIE", "B2", "LOVB"],
+                    "station_id": "LOVV_B2"
+                  },
+                  {
+                    "label": ["VIE", "B7", "LOBU"],
+                    "station_id": "LOVV_B7"
+                  },
+                  {
+                    "label": ["VIE", "E2", "LOVE"],
+                    "station_id": "LOVV_E2"
+                  },
+                  {
+                    "label": ["VIE", "E7", "LOEU"],
+                    "station_id": "LOVV_E7"
+                  },
+                  {
                     "label": ["VIE", "S7", "LOSU"],
                     "station_id": "LOVV_S7"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
                   }
                 ]
               }
@@ -456,8 +478,7 @@
                 "rows": 6,
                 "keys": [
                   {
-                    "label": ["BUD", "HC", "LHC"],
-                    "station_id": "LHCC_CTR"
+                    "label": []
                   },
                   {
                     "label": ["BUD", "S LOW", "LHCS"],
@@ -488,14 +509,16 @@
                     "station_id": "LHCC_EFIC"
                   },
                   {
+                    "label": ["BUD", "EL", "LHC"],
+                    "station_id": "LHCC_EL"
+                  },
+                  {
+                    "label": ["BUD", "FIC", "LHCI"],
+                    "station_id": "LHCC_FIC"
+                  },
+                  {
                     "label": ["BUD", "WFIC", "LHCQ"],
                     "station_id": "LHCC_WFIC"
-                  },
-                  {
-                    "label": []
-                  },
-                  {
-                    "label": []
                   },
                   {
                     "label": []
@@ -592,7 +615,8 @@
                     "station_id": "LIPP-SW1"
                   },
                   {
-                    "label": []
+                    "label": ["PAD", "FIC", "PPI"],
+                    "station_id": "LIPP-FIC"
                   },
                   {
                     "label": []
@@ -620,19 +644,24 @@
                     "station_id": "LIRR-ND1"
                   },
                   {
-                    "label": []
+                    "label": ["ROM", "NE1", "IRNE"],
+                    "station_id": "LIRR-NE1"
                   },
                   {
-                    "label": []
+                    "label": ["ROM", "NE7", "IRNE7"],
+                    "station_id": "LIRR-NE7"
                   },
                   {
-                    "label": []
+                    "label": ["ROM", "TS1", "IRTS"],
+                    "station_id": "LIRR-TS1"
                   },
                   {
-                    "label": []
+                    "label": ["ROM", "US2", "IRUS"],
+                    "station_id": "LIRR-US2"
                   },
                   {
-                    "label": []
+                    "label": ["ROM", "FIC", "IRI"],
+                    "station_id": "LIRR-FIC"
                   }
                 ]
               }
@@ -658,7 +687,8 @@
                     "station_id": "LIBB-ES8"
                   },
                   {
-                    "label": []
+                    "label": ["BRI", "FIC", "INI"],
+                    "station_id": "LIBB-FIC"
                   },
                   {
                     "label": []

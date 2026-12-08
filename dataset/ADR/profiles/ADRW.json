@@ -549,7 +549,8 @@
                     "station_id": "LIPP-SD7"
                   },
                   {
-                    "label": []
+                    "label": ["PAD", "FIC", "PPI"],
+                    "station_id": "LIPP-FIC"
                   },
                   {
                     "label": []
@@ -568,7 +569,8 @@
                     "station_id": "LIRR-ND1"
                   },
                   {
-                    "label": []
+                    "label": ["ROM", "FIC", "IRI"],
+                    "station_id": "LIRR-FIC"
                   },
                   {
                     "label": []
@@ -606,7 +608,8 @@
                     "station_id": "LIBB-ES8"
                   },
                   {
-                    "label": []
+                    "label": ["BRI", "FIC", "INI"],
+                    "station_id": "LIBB-FIC"
                   },
                   {
                     "label": []
