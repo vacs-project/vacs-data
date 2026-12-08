@@ -19,18 +19,19 @@
             "label": []
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["ND", "AFIS"],
-            "station_id": "ESND_AFIS"
-          },
-          {
             "label": ["OS", "N"],
             "station_id": "ESOS_N"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["NK", "AFIS"],
+            "station_id": "ESNK_AFIS"
+          },
+          {
+            "label": ["OS", "F"],
+            "station_id": "ESOS_F"
           },
           {
             "label": []
