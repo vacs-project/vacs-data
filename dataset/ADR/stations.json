@@ -18,11 +18,11 @@
     },
     {
       "id": "ADRIA-EAST-UPPER",
-      "controlled_by": ["ADR_UE_CTR", "ADR_E_CTR", "ADR_CTR"]
+      "controlled_by": ["ADR_UE_CTR", "ADR_U_CTR", "ADR_E_CTR", "ADR_CTR"]
     },
     {
       "id": "ADRIA-WEST-UPPER",
-      "controlled_by": ["ADR_UW_CTR", "ADR_W_CTR", "ADR_CTR"]
+      "controlled_by": ["ADR_UW_CTR", "ADR_U_CTR", "ADR_W_CTR", "ADR_CTR"]
     }
   ]
 }

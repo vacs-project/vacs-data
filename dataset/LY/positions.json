@@ -1,8 +1,8 @@
 {
   "positions": [
     {
-      "id": "KFOR_CTR",
-      "prefixes": ["KFOR", "LYBA_KFR"],
+      "id": "LYBA_KFR_CTR",
+      "prefixes": ["LYBA", "KFOR"],
       "frequency": "133.185",
       "facility_type": "CTR",
       "profile_id": "KFOR"

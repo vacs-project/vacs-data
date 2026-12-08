@@ -21,8 +21,7 @@
             "station_id": "LATI_APP"
           },
           {
-            "label": ["TIR", "CONTROL", "TI"],
-            "station_id": "LATI-ACC"
+            "label": []
           },
           {
             "label": ["LAKU", "INFO", "KUT"],

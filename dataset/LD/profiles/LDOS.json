@@ -103,15 +103,15 @@
             "station_id": "LYBT_APP"
           },
           {
-            "label": []
+            "label": ["BUD", "CTR", "LHC"],
+            "station_id": "LHCC_CTR"
           },
           {
             "label": ["BUD", "EFIC", "LHCZ"],
             "station_id": "LHCC_EFIC"
           },
           {
-            "label": ["BUD", "EL", "LHC"],
-            "station_id": "LHCC_EL"
+            "label": []
           },
           {
             "label": ["BUD", "FIC", "LHCI"],
