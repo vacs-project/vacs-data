@@ -16,14 +16,16 @@
             "station_id": "LATI_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LATI", "APP", "TIR"],
             "station_id": "LATI_APP"
+          },
+          {
+            "label": ["TIR", "CONTROL", "TI"],
+            "station_id": "LATI-ACC"
+          },
+          {
+            "label": ["LAKU", "INFO", "KUT"],
+            "station_id": "LAKU_I_TWR"
           },
           {
             "label": []
@@ -40,6 +42,28 @@
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BEO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": ["LYPG", "APP", "PG"],
+            "station_id": "LYPG_APP"
           },
           {
             "label": []

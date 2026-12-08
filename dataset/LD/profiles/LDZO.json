@@ -64,8 +64,29 @@
                 "station_id": "LJLA-UPPER"
               },
               {
+                "label": ["LJCE", "TWR", "CET"],
+                "station_id": "LJCE_TWR"
+              },
+              {
                 "label": ["LJLJ", "APP", "LJR"],
                 "station_id": "LJLJ_APP"
+              },
+              {
+                "label": ["LJMB", "APP", "MB"],
+                "station_id": "LJMB_APP"
+              },
+              {
+                "label": ["LJPZ", "APP", "PZ"],
+                "station_id": "LJPZ_APP"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
               },
               {
                 "label": []
@@ -95,15 +116,16 @@
                 "station_id": "LQBK_APP"
               },
               {
+                "label": ["LQBK", "TWR", "BKT"],
+                "station_id": "LQBK_TWR"
+              },
+              {
                 "label": ["LQMO", "APP", "MO"],
                 "station_id": "LQMO_APP"
               },
               {
                 "label": ["LQTZ", "APP", "TZ"],
                 "station_id": "LQTZ_APP"
-              },
-              {
-                "label": []
               }
             ]
           }
@@ -151,14 +173,16 @@
                 "station_id": "LYBE_APP"
               },
               {
+                "label": ["LYBT", "APP", "BTA"],
+                "station_id": "LYBT_APP"
+              },
+              {
                 "label": ["LYPG", "APP", "PG"],
                 "station_id": "LYPG_APP"
               },
               {
-                "label": []
-              },
-              {
-                "label": []
+                "label": ["LYTV", "APP", "TV"],
+                "station_id": "LYTV_APP"
               }
             ]
           }
@@ -419,7 +443,8 @@
                     "station_id": "LOVV_W2"
                   },
                   {
-                    "label": []
+                    "label": ["VIE", "S7", "LOSU"],
+                    "station_id": "LOVV_S7"
                   }
                 ]
               }
@@ -459,10 +484,12 @@
                     "station_id": "LHCC_WU"
                   },
                   {
-                    "label": []
+                    "label": ["BUD", "EFIC", "LHCZ"],
+                    "station_id": "LHCC_EFIC"
                   },
                   {
-                    "label": []
+                    "label": ["BUD", "WFIC", "LHCQ"],
+                    "station_id": "LHCC_WFIC"
                   },
                   {
                     "label": []
@@ -529,6 +556,51 @@
                     "station_id": "LIPP-SD7"
                   },
                   {
+                    "label": ["PAD", "CW3", "IPN3"],
+                    "station_id": "LIPP-CW3"
+                  },
+                  {
+                    "label": ["PAD", "CW4", "IPN3"],
+                    "station_id": "LIPP-CW4"
+                  },
+                  {
+                    "label": ["PAD", "CW6", "IPN6"],
+                    "station_id": "LIPP-CW6"
+                  },
+                  {
+                    "label": ["PAD", "CW8", "IPN8"],
+                    "station_id": "LIPP-CW8"
+                  },
+                  {
+                    "label": ["PAD", "NE3", "IPN3"],
+                    "station_id": "LIPP-NE3"
+                  },
+                  {
+                    "label": ["PAD", "NE6", "IPN6"],
+                    "station_id": "LIPP-NE6"
+                  },
+                  {
+                    "label": ["PAD", "NE8", "IPN8"],
+                    "station_id": "LIPP-NE8"
+                  },
+                  {
+                    "label": ["PAD", "SE0", "IPZ0"],
+                    "station_id": "LIPP-SE0"
+                  },
+                  {
+                    "label": ["PAD", "SW1", "IPS1"],
+                    "station_id": "LIPP-SW1"
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
+                    "label": []
+                  },
+                  {
                     "label": []
                   },
                   {
@@ -582,7 +654,8 @@
                     "station_id": "LIBB-ES3"
                   },
                   {
-                    "label": []
+                    "label": ["BRI", "ES8", "ES8"],
+                    "station_id": "LIBB-ES8"
                   },
                   {
                     "label": []

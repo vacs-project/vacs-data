@@ -12,20 +12,8 @@
             "station_id": "LWSK_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LWSK", "APP", "SKA"],
             "station_id": "LWSK_APP"
-          },
-          {
-            "label": []
           },
           {
             "label": []
@@ -39,6 +27,50 @@
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BEO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BEO", "EAST", "BGE"],
+            "station_id": "LYBA-EAST"
+          },
+          {
+            "label": ["LYNI", "APP", "NI"],
+            "station_id": "LYNI_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["KFR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["KFR", "RADAR", "KFR"],
+            "station_id": "KFOR"
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
+            "station_id": "BKPR_APP"
           },
           {
             "label": []

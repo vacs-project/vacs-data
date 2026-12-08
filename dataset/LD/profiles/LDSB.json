@@ -25,8 +25,7 @@
             "station_id": "LDSP_APP"
           },
           {
-            "label": ["LDSP", "DIR", "STF"],
-            "station_id": "LDSP_F_APP"
+            "label": []
           },
           {
             "label": []

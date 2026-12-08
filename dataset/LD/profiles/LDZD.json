@@ -16,14 +16,29 @@
             "station_id": "LDZD_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LDZD", "APP", "ZDR"],
             "station_id": "LDZD_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDSP", "APP", "ST"],
+            "station_id": "LDSP_APP"
+          },
+          {
+            "label": ["LDPL", "APP", "PU"],
+            "station_id": "LDPL_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LDLO", "TWR", "ZOT"],
+            "station_id": "LDLO_TWR"
           },
           {
             "label": []
@@ -37,6 +52,50 @@
           {
             "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": ["ZAG", "SOUTH", "ZGRS"],
+            "station_id": "LDZO-SOUTH"
+          },
+          {
+            "label": ["ZAG", "CENTRAL", "ZGRC"],
+            "station_id": "LDZO-CENTRAL"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SAR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["PAD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PAD", "SD2", "IPS2"],
+            "station_id": "LIPP-SD2"
           },
           {
             "label": []

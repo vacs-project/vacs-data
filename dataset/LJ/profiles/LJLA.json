@@ -279,6 +279,26 @@
               {
                 "label": ["VIE", "W2 (UP)", "LOVW"],
                 "station_id": "LOVV_W2"
+              },
+              {
+                "label": ["VIE", "S7", "LOSU"],
+                "station_id": "LOVV_S7"
+              },
+              {
+                "label": ["VIE", "W7", "LOWU"],
+                "station_id": "LOVV_W7"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
               }
             ]
           }
@@ -302,10 +322,12 @@
                 "station_id": "LHCC_WU"
               },
               {
-                "label": []
+                "label": ["BUD", "SL", "LHCS"],
+                "station_id": "LHCC_SL"
               },
               {
-                "label": []
+                "label": ["BUD", "WFIC", "LHCQ"],
+                "station_id": "LHCC_WFIC"
               },
               {
                 "label": []
@@ -358,6 +380,28 @@
               {
                 "label": ["PAD", "NE8", "IPN8"],
                 "station_id": "LIPP-NE8"
+              },
+              {
+                "label": ["PAD", "CW3", "IPN3"],
+                "station_id": "LIPP-CW3"
+              },
+              {
+                "label": ["PAD", "CW4", "IPN3"],
+                "station_id": "LIPP-CW4"
+              },
+              {
+                "label": ["PAD", "CW6", "IPN6"],
+                "station_id": "LIPP-CW6"
+              },
+              {
+                "label": ["PAD", "CW8", "IPN8"],
+                "station_id": "LIPP-CW8"
+              },
+              {
+                "label": []
+              },
+              {
+                "label": []
               },
               {
                 "label": []

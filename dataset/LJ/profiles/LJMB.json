@@ -12,17 +12,18 @@
             "station_id": "LJMB_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LJMB", "APP", "MB"],
             "station_id": "LJMB_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJLJ", "APP", "LJR"],
+            "station_id": "LJLJ_APP"
           },
           {
             "label": []
@@ -42,6 +43,74 @@
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": ["LDZA", "APP", "ZGR"],
+            "station_id": "LDZA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["VIE"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["VIE", "S1", "LOS1"],
+            "station_id": "LOVV_S1"
+          },
+          {
+            "label": ["VIE", "S2", "LOVS"],
+            "station_id": "LOVV_S2"
+          },
+          {
+            "label": ["LOWG", "APP", "WGR"],
+            "station_id": "LOWG_APP"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BUD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BUD", "SL", "LHCS"],
+            "station_id": "LHCC_SL"
+          },
+          {
+            "label": ["BUD", "WFIC", "LHCQ"],
+            "station_id": "LHCC_WFIC"
+          },
+          {
+            "label": ["BUD", "WL", "LHCW"],
+            "station_id": "LHCC_WL"
           },
           {
             "label": []

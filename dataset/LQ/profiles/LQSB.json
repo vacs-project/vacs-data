@@ -96,8 +96,16 @@
                 "station_id": "LDDU_APP"
               },
               {
+                "label": ["LDDU", "TWR", "DRT"],
+                "station_id": "LDDU_TWR"
+              },
+              {
                 "label": ["LDOS", "APP", "OS"],
                 "station_id": "LDOS_APP"
+              },
+              {
+                "label": ["LDPL", "APP", "PU"],
+                "station_id": "LDPL_APP"
               },
               {
                 "label": ["LDSP", "APP", "ST"],
@@ -110,12 +118,6 @@
               {
                 "label": ["LDZD", "APP", "ZDR"],
                 "station_id": "LDZD_APP"
-              },
-              {
-                "label": []
-              },
-              {
-                "label": []
               },
               {
                 "label": []
@@ -174,7 +176,8 @@
                 "station_id": "LYPG_APP"
               },
               {
-                "label": []
+                "label": ["LYUZ", "TWR", "UZ"],
+                "station_id": "LYUZ_TWR"
               }
             ]
           }

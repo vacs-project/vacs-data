@@ -61,6 +61,27 @@
           }
         ]
       }
+    },
+    {
+      "label": ["SAR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
     }
   ]
 }

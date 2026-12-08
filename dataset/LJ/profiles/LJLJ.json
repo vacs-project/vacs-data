@@ -16,17 +16,19 @@
             "station_id": "LJLJ_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LJLJ", "APP", "LJR"],
             "station_id": "LJLJ_APP"
           },
           {
             "label": []
+          },
+          {
+            "label": ["LJPZ", "APP", "PZ"],
+            "station_id": "LJPZ_APP"
+          },
+          {
+            "label": ["LJMB", "APP", "MB"],
+            "station_id": "LJMB_APP"
           },
           {
             "label": []
@@ -59,6 +61,120 @@
           },
           {
             "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAG", "CENTRAL", "ZGRC"],
+            "station_id": "LDZO-CENTRAL"
+          },
+          {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": ["ZAG", "WEST", "ZGRW"],
+            "station_id": "LDZO-WEST"
+          },
+          {
+            "label": ["LDPL", "APP", "PU"],
+            "station_id": "LDPL_APP"
+          },
+          {
+            "label": ["LDZA", "APP", "ZGR"],
+            "station_id": "LDZA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["VIE"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["VIE", "S1", "LOS1"],
+            "station_id": "LOVV_S1"
+          },
+          {
+            "label": ["VIE", "S2", "LOVS"],
+            "station_id": "LOVV_S2"
+          },
+          {
+            "label": ["VIE", "W2", "LOVW"],
+            "station_id": "LOVV_W2"
+          },
+          {
+            "label": ["LOWG", "APP", "WGR"],
+            "station_id": "LOWG_APP"
+          },
+          {
+            "label": ["LOWK", "APP", "WKR"],
+            "station_id": "LOWK_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["PAD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PAD", "CE0", "IPC0"],
+            "station_id": "LIPP-CE0"
+          },
+          {
+            "label": ["PAD", "CE1", "IPC1"],
+            "station_id": "LIPP-CE1"
+          },
+          {
+            "label": ["PAD", "CE3", "IPN3"],
+            "station_id": "LIPP-CE3"
+          },
+          {
+            "label": ["PAD", "CE4", "IPN3"],
+            "station_id": "LIPP-CE4"
+          },
+          {
+            "label": ["PAD", "CW3", "IPN3"],
+            "station_id": "LIPP-CW3"
+          },
+          {
+            "label": ["PAD", "CW4", "IPN3"],
+            "station_id": "LIPP-CW4"
+          },
+          {
+            "label": ["PAD", "NE2", "IPN2"],
+            "station_id": "LIPP-NE2"
+          },
+          {
+            "label": ["PAD", "NE3", "IPN3"],
+            "station_id": "LIPP-NE3"
           }
         ]
       }

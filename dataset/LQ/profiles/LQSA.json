@@ -16,12 +16,6 @@
             "station_id": "LQSA_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LQSA", "APP", "SJ"],
             "station_id": "LQSA_APP"
           },
@@ -29,7 +23,16 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["LQBK", "APP", "BK"],
+            "station_id": "LQBK_APP"
+          },
+          {
+            "label": ["LQMO", "APP", "MO"],
+            "station_id": "LQMO_APP"
+          },
+          {
+            "label": ["LQTZ", "APP", "TZ"],
+            "station_id": "LQTZ_APP"
           },
           {
             "label": []
@@ -39,7 +42,30 @@
             "station_id": "LQSB-ACC"
           },
           {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
             "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BEO"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": ["LYPG", "APP", "PG"],
+            "station_id": "LYPG_APP"
           },
           {
             "label": []

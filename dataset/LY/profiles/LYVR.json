@@ -12,21 +12,22 @@
             "station_id": "LYVR_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LYVR", "APP", "VR"],
             "station_id": "LYVR_APP"
           },
           {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
             "label": ["LYBE", "APP", "BGR"],
             "station_id": "LYBE_APP"
+          },
+          {
+            "label": ["LYBT", "APP", "BTA"],
+            "station_id": "LYBT_APP"
           },
           {
             "label": []
@@ -43,6 +44,29 @@
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BUC"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BUC", "FIC", "LRCI"],
+            "station_id": "LRBB_FIC"
+          },
+          {
+            "label": ["BUC", "BUMON1", "LRCW"],
+            "station_id": "LR_BUMON1"
+          },
+          {
+            "label": ["LRAR", "APP", "ARA"],
+            "station_id": "LRAR_APP"
           },
           {
             "label": []

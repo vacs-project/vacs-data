@@ -12,15 +12,6 @@
             "station_id": "LDPL_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LDPL", "APP", "PU"],
             "station_id": "LDPL_APP"
           },
@@ -31,15 +22,26 @@
             "label": []
           },
           {
+            "label": ["LDZD", "APP", "ZDR"],
+            "station_id": "LDZD_APP"
+          },
+          {
+            "label": ["LDZA", "APP", "ZGR"],
+            "station_id": "LDZA_APP"
+          },
+          {
             "label": []
           },
           {
-            "label": ["LDLO", "TWR", "ZOT"],
-            "station_id": "LDLO_TWR"
+            "label": []
           },
           {
             "label": ["LDRI", "TWR", "RIT"],
             "station_id": "LDRI_TWR"
+          },
+          {
+            "label": ["LDLO", "TWR", "ZOT"],
+            "station_id": "LDLO_TWR"
           },
           {
             "label": []
@@ -50,6 +52,89 @@
           {
             "label": ["ZAG", "WEST", "ZGRW"],
             "station_id": "LDZO-WEST"
+          },
+          {
+            "label": ["ZAG", "CENTRAL", "ZGRC"],
+            "station_id": "LDZO-CENTRAL"
+          },
+          {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["LJU"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["LJU", "RADAR", "LJ"],
+            "station_id": "LJLA"
+          },
+          {
+            "label": ["LJLJ", "APP", "LJR"],
+            "station_id": "LJLJ_APP"
+          },
+          {
+            "label": ["LJPZ", "APP", "PZ"],
+            "station_id": "LJPZ_APP"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SAR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["PAD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PAD", "CE0", "IPC0"],
+            "station_id": "LIPP-CE0"
+          },
+          {
+            "label": ["PAD", "CE1", "IPC1"],
+            "station_id": "LIPP-CE1"
+          },
+          {
+            "label": ["PAD", "SD2", "IPS2"],
+            "station_id": "LIPP-SD2"
+          },
+          {
+            "label": ["PAD", "SE0", "IPZ0"],
+            "station_id": "LIPP-SE0"
+          },
+          {
+            "label": ["PAD", "SW1", "IPS1"],
+            "station_id": "LIPP-SW1"
           },
           {
             "label": []

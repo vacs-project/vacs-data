@@ -84,7 +84,8 @@
                 "station_id": "LYBA-UPPER-EAST"
               },
               {
-                "label": []
+                "label": ["LYNI", "APP", "NI"],
+                "station_id": "LYNI_APP"
               },
               {
                 "label": []

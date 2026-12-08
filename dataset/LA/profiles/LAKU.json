@@ -48,6 +48,28 @@
           }
         ]
       }
+    },
+    {
+      "label": ["KFR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["KFR", "RADAR", "KFR"],
+            "station_id": "KFOR"
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
+            "station_id": "BKPR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
     }
   ]
 }

@@ -84,15 +84,16 @@
                 "station_id": "LYBA-UPPER-EAST"
               },
               {
+                "label": ["LYKV", "APP", "KV"],
+                "station_id": "LYKV_APP"
+              },
+              {
                 "label": ["LYNI", "APP", "NI"],
                 "station_id": "LYNI_APP"
               },
               {
                 "label": ["LYPG", "APP", "PG"],
                 "station_id": "LYPG_APP"
-              },
-              {
-                "label": []
               },
               {
                 "label": []
@@ -140,11 +141,12 @@
                 "station_id": "LATI-ACC"
               },
               {
-                "label": ["LATI", "APP", "TIR"],
-                "station_id": "LATI_APP"
+                "label": ["LAKU", "INFO", "KUT"],
+                "station_id": "LAKU_I_TWR"
               },
               {
-                "label": []
+                "label": ["LATI", "APP", "TIR"],
+                "station_id": "LATI_APP"
               },
               {
                 "label": []

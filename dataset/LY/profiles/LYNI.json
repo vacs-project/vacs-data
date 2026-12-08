@@ -12,20 +12,22 @@
             "station_id": "LYNI_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LYNI", "APP", "NI"],
             "station_id": "LYNI_APP"
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LYBE", "APP", "BGR"],
+            "station_id": "LYBE_APP"
+          },
+          {
+            "label": ["LYKV", "APP", "KV"],
+            "station_id": "LYKV_APP"
           },
           {
             "label": []
@@ -38,7 +40,75 @@
             "station_id": "LYBA-EAST"
           },
           {
+            "label": ["BEO", "NORTH", "BGN"],
+            "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
             "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["KFR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["KFR", "RADAR", "KFR"],
+            "station_id": "KFOR"
+          },
+          {
+            "label": ["BKPR", "APP", "PR"],
+            "station_id": "BKPR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SKP"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SKP", "CONTROL", "SK"],
+            "station_id": "LWSS-ACC"
+          },
+          {
+            "label": ["LWSK", "APP", "SKA"],
+            "station_id": "LWSK_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SOF"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SOF", "SOF", "SOF"],
+            "station_id": "LBSR-SOF"
+          },
+          {
+            "label": ["LBSF", "APP", "SFA"],
+            "station_id": "LBSF_APP"
           },
           {
             "label": []

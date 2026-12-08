@@ -8,27 +8,33 @@
         "rows": 4,
         "keys": [
           {
-            "label": ["LYBE", "DEL", "BGD"],
-            "station_id": "LYBE_DEL"
-          },
-          {
             "label": ["LYBE", "GND", "BGG"],
             "station_id": "LYBE_GND"
+          },
+          {
+            "label": ["LYBE", "DEL", "BGD"],
+            "station_id": "LYBE_DEL"
           },
           {
             "label": ["LYBE", "TWR", "BGT"],
             "station_id": "LYBE_TWR"
           },
           {
-            "label": []
+            "label": ["LYBE", "DIR", "BGF"],
+            "station_id": "LYBE_F_APP"
           },
           {
             "label": ["LYBE", "APP", "BGR"],
             "station_id": "LYBE_APP"
           },
           {
-            "label": ["LYBE", "DIR", "BGF"],
-            "station_id": "LYBE_F_APP"
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": ["LYBT", "APP", "BTA"],
@@ -39,8 +45,158 @@
             "station_id": "LYVR_APP"
           },
           {
+            "label": ["LYKV", "APP", "KV"],
+            "station_id": "LYKV_APP"
+          },
+          {
+            "label": ["LYNI", "APP", "NI"],
+            "station_id": "LYNI_APP"
+          },
+          {
+            "label": ["LYBT", "TWR", "BTT"],
+            "station_id": "LYBT_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
             "label": ["BEO", "NORTH", "BGN"],
             "station_id": "LYBA-NORTH"
+          },
+          {
+            "label": ["BEO", "EAST", "BGE"],
+            "station_id": "LYBA-EAST"
+          },
+          {
+            "label": ["BEO", "WEST", "BGW"],
+            "station_id": "LYBA-WEST"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAG", "NORTH", "ZGRN"],
+            "station_id": "LDZO-NORTH"
+          },
+          {
+            "label": ["LDOS", "APP", "OS"],
+            "station_id": "LDOS_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SAR"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SAR", "RADAR", "SJJ"],
+            "station_id": "LQSB-ACC"
+          },
+          {
+            "label": ["SAR", "FIC", "LQCI"],
+            "station_id": "LQSB-INFORMATION"
+          },
+          {
+            "label": ["LQTZ", "APP", "TZ"],
+            "station_id": "LQTZ_APP"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BUD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BUD", "CTR", "LHC"],
+            "station_id": "LHCC_CTR"
+          },
+          {
+            "label": ["BUD", "EFIC", "LHCZ"],
+            "station_id": "LHCC_EFIC"
+          },
+          {
+            "label": ["BUD", "EL", "LHC"],
+            "station_id": "LHCC_EL"
+          },
+          {
+            "label": ["BUD", "SL", "LHCS"],
+            "station_id": "LHCC_SL"
+          }
+        ]
+      }
+    },
+    {
+      "label": ["BUC"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["BUC", "FIC", "LRCI"],
+            "station_id": "LRBB_FIC"
+          },
+          {
+            "label": ["BUC", "BUMON1", "LRCW"],
+            "station_id": "LR_BUMON1"
+          },
+          {
+            "label": ["BUC", "LOKOM1", "LRCB"],
+            "station_id": "LR_LOKOM1"
+          },
+          {
+            "label": ["BUC", "NERAG1", "LRCB"],
+            "station_id": "LR_NERAG1"
+          },
+          {
+            "label": ["LRAR", "APP", "ARA"],
+            "station_id": "LRAR_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["SOF"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["SOF", "SOF", "SOF"],
+            "station_id": "LBSR-SOF"
           },
           {
             "label": []

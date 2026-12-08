@@ -12,17 +12,18 @@
             "station_id": "LJPZ_TWR"
           },
           {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
-          },
-          {
             "label": ["LJPZ", "APP", "PZ"],
             "station_id": "LJPZ_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LJLJ", "APP", "LJR"],
+            "station_id": "LJLJ_APP"
           },
           {
             "label": []
@@ -39,6 +40,50 @@
           },
           {
             "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAG"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["ZAG", "WEST", "ZGRW"],
+            "station_id": "LDZO-WEST"
+          },
+          {
+            "label": ["LDPL", "APP", "PU"],
+            "station_id": "LDPL_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["PAD"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          {
+            "label": ["PAD", "CE0", "IPC0"],
+            "station_id": "LIPP-CE0"
+          },
+          {
+            "label": ["PAD", "CE1", "IPC1"],
+            "station_id": "LIPP-CE1"
           },
           {
             "label": []

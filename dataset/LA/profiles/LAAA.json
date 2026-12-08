@@ -88,7 +88,8 @@
                 "station_id": "LYPG_APP"
               },
               {
-                "label": []
+                "label": ["LYPG", "TWR", "PGT"],
+                "station_id": "LYPG_TWR"
               },
               {
                 "label": []
@@ -269,7 +270,8 @@
                 "station_id": "LIBB-ES3"
               },
               {
-                "label": []
+                "label": ["BRI", "ES8", "ES8"],
+                "station_id": "LIBB-ES8"
               },
               {
                 "label": []

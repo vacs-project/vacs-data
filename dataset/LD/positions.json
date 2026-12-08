@@ -75,56 +75,56 @@
       "prefixes": ["LDDU"],
       "frequency": "123.600",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDDU"
     },
     {
       "id": "LDDU_F_APP",
       "prefixes": ["LDDU"],
       "frequency": "134.725",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDDU"
     },
     {
       "id": "LDOS_APP",
       "prefixes": ["LDOS"],
       "frequency": "128.350",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDOS"
     },
     {
       "id": "LDPL_APP",
       "prefixes": ["LDPL"],
       "frequency": "124.600",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDPL"
     },
     {
       "id": "LDSP_APP",
       "prefixes": ["LDSP"],
       "frequency": "120.875",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDSP"
     },
     {
       "id": "LDSP_F_APP",
       "prefixes": ["LDSP"],
       "frequency": "128.675",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDSP"
     },
     {
       "id": "LDZA_APP",
       "prefixes": ["LDZA"],
       "frequency": "118.885",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDZA"
     },
     {
       "id": "LDZD_APP",
       "prefixes": ["LDZD"],
       "frequency": "128.525",
       "facility_type": "APP",
-      "profile_id": "LDZO"
+      "profile_id": "LDZD"
     },
     {
       "id": "LDDU_TWR",

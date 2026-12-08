@@ -25,21 +25,22 @@
             "station_id": "LDPL_APP"
           },
           {
-            "label": []
+            "label": ["LDZD", "APP", "ZDR"],
+            "station_id": "LDZD_APP"
           },
           {
             "label": []
           },
           {
             "label": []
-          },
-          {
-            "label": ["LDPL", "TWR", "PUT"],
-            "station_id": "LDPL_TWR"
           },
           {
             "label": ["LDRI", "TWR", "RIT"],
             "station_id": "LDRI_TWR"
+          },
+          {
+            "label": ["LDPL", "TWR", "PUT"],
+            "station_id": "LDPL_TWR"
           },
           {
             "label": []
