@@ -70,13 +70,16 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["EAG"],
+            "station_id": "ESPF"
           },
           {
-            "label": []
+            "label": ["GRI"],
+            "station_id": "ESCR"
           },
           {
-            "label": []
+            "label": ["COB"],
+            "station_id": "ESDK"
           },
           {
             "label": ["OS", "K"],
@@ -90,7 +93,8 @@
             "station_id": "ESAA_FMP"
           },
           {
-            "label": []
+            "label": ["EFRO", "FMP"],
+            "station_id": "EFRO_FMP"
           },
           {
             "label": []
@@ -116,16 +120,15 @@
             "label": []
           },
           {
-            "label": ["EAG"],
-            "station_id": "ESPF"
+            "label": ["EFIN", "Y"],
+            "station_id": "EFIN_NEMGU"
           },
           {
-            "label": ["GRI"],
-            "station_id": "ESCR"
+            "label": ["EFIN", "H"],
+            "station_id": "EFIN_H"
           },
           {
-            "label": ["COB"],
-            "station_id": "ESDK"
+            "label": []
           }
         ]
       }
