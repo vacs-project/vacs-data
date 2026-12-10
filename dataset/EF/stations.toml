@@ -10,7 +10,7 @@ controlled_by = [
   "EFIN_M_CTR",
   "EFIN_G_CTR",
   "EFIN_F_CTR",
-  "EFIN_D_CTR"
+  "EFIN_D_CTR",
 ]
 
 [[stations]]
@@ -23,7 +23,7 @@ controlled_by = [
   "EFIN_M_CTR",
   "EFIN_G_CTR",
   "EFIN_F_CTR",
-  "EFIN_D_CTR"
+  "EFIN_D_CTR",
 ]
 
 [[stations]]
