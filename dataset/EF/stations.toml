@@ -27,6 +27,10 @@ controlled_by = [
 ]
 
 [[stations]]
+id = "EFRO_FMP"
+controlled_by = ["EFRO_FMP"]
+
+[[stations]]
 id = "EFIN_FMP"
 controlled_by = ["EFIN_FMP"]
 
