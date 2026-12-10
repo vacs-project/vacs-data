@@ -1,3 +1,40 @@
+# FSS
+
+# NEMGU feeder
+[[positions]]
+id = "EFIN_Y_APP"
+prefixes = ["EFIN"]
+frequency = "131.600"
+facility_type = "APP"
+profile_id = "EFIN"
+default_call_sources = ["EFIN_NEMGU"]
+
+[[positions]]
+id = "EFIN_Y_CTR"
+prefixes = ["EFIN"]
+frequency = "131.600"
+facility_type = "CTR"
+profile_id = "EFIN"
+default_call_sources = ["EFIN_NEMGU"]
+
+# NEPIX feeder
+[[positions]]
+id = "EFIN_Z_APP"
+prefixes = ["EFIN"]
+frequency = "131.650"
+facility_type = "APP"
+profile_id = "EFIN"
+default_call_sources = ["EFIN_NEPIX"]
+
+[[positions]]
+id = "EFIN_Z_CTR"
+prefixes = ["EFIN"]
+frequency = "131.650"
+facility_type = "CTR"
+profile_id = "EFIN"
+default_call_sources = ["EFIN_NEPIX"]
+
+
 [[positions]]
 id = "EFIN_FMP"
 prefixes = ["EFIN"]
