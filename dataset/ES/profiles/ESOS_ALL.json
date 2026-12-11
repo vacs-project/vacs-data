@@ -670,15 +670,16 @@
             "station_id": "EFIN_J"
           },
           {
+            "label": ["EFIN", "Y", ""],
+            "station_id": "EFIN_NEMGU"
+          },
+          {
             "label": ["EFET", "AFIS"],
             "station_id": "EFET"
           },
           {
             "label": ["EFKT", "TWR"],
             "station_id": "EFKT_TWR"
-          },
-          {
-            "label": []
           },
           {
             "label": []
@@ -702,14 +703,15 @@
             "station_id": "EFKE_TWR"
           },
           {
+            "label": []
+          },
+          {
+            "label": ["EFRO", "FMP"],
+            "station_id": "EFRO_FMP"
+          },
+          {
             "label": ["EFIN", "FMP"],
             "station_id": "EFIN_FMP"
-          },
-          {
-            "label": []
-          },
-          {
-            "label": []
           },
           {
             "label": []

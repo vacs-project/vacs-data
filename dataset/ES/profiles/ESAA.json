@@ -602,7 +602,12 @@
             "station_id": "ENGM_E_APP"
           },
           {
-            "label": []
+            "label": ["EFRO", "FMP"],
+            "station_id": "EFRO_FMP"
+          },
+          {
+            "label": ["EFIN", "Y"],
+            "station_id": "EFIN_NEMGU"
           },
           {
             "label": ["EFIN", "J"],
@@ -627,9 +632,6 @@
           {
             "label": ["EFIN", "FMP"],
             "station_id": "EFIN_FMP"
-          },
-          {
-            "label": []
           },
           {
             "label": ["EFET", "AFIS"],
