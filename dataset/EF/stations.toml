@@ -1,3 +1,34 @@
+# FSS
+[[stations]]
+id = "EFIN_NEMGU"
+controlled_by = [
+  "EFIN_Y_APP",
+  "EFIN_Y_CTR",
+  "EFIN_H_CTR",
+  "EFIN_V_CTR",
+  "EFIN_M_CTR",
+  "EFIN_G_CTR",
+  "EFIN_F_CTR",
+  "EFIN_D_CTR",
+]
+
+[[stations]]
+id = "EFIN_NEPIX"
+controlled_by = [
+  "EFIN_Z_APP",
+  "EFIN_Z_CTR",
+  "EFIN_H_CTR",
+  "EFIN_V_CTR",
+  "EFIN_M_CTR",
+  "EFIN_G_CTR",
+  "EFIN_F_CTR",
+  "EFIN_D_CTR",
+]
+
+[[stations]]
+id = "EFRO_FMP"
+controlled_by = ["EFRO_FMP"]
+
 [[stations]]
 id = "EFIN_FMP"
 controlled_by = ["EFIN_FMP"]
