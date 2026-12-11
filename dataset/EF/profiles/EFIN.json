@@ -209,6 +209,10 @@
             "station_id": "EFRO_DEL"
           },
           {
+            "label": ["EFRO", "FMP", ""],
+            "station_id": "EFRO_FMP"
+          },
+          {
             "label": []
           },
           {
@@ -219,10 +223,8 @@
             "label": []
           },
           {
-            "label": []
-          },
-          {
-            "label": []
+            "label": ["ESOS K"],
+            "station_id": "ESOS_K"
           },
           {
             "label": ["EFRO", "APP"],
@@ -236,6 +238,9 @@
             "label": []
           },
           {
+            "label": []
+          },
+          {
             "label": ["EFKK"],
             "station_id": "EFKK_TWR"
           },
@@ -243,13 +248,16 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["ESOS YK", "(NEMGU)"],
+            "station_id": "ESOS_YK"
           },
           {
-            "label": []
+            "label": ["NEMGU", "FEED"],
+            "station_id": "EFIN_NEMGU"
           },
           {
-            "label": []
+            "label": ["NEPIX", "FEED", ""],
+            "station_id": "EFIN_NEPIX"
           },
           {
             "label": []
@@ -265,18 +273,17 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["ESOS XK", "(ESNQ)"],
+            "station_id": "ESOS_XK"
           },
           {
             "label": []
           },
           {
-            "label": ["EFOU", "TWR"],
-            "station_id": "EFOU_TWR"
+            "label": []
           },
           {
-            "label": ["EFOU", "APP"],
-            "station_id": "EFOU_COR"
+            "label": []
           },
           {
             "label": []
@@ -292,15 +299,15 @@
             "label": []
           },
           {
+            "label": ["EFOU", "APP"],
+            "station_id": "EFOU_COR"
+          },
+          {
+            "label": ["EFOU", "TWR"],
+            "station_id": "EFOU_TWR"
+          },
+          {
             "label": []
-          },
-          {
-            "label": ["EFKT", "TWR"],
-            "station_id": "EFKT_TWR"
-          },
-          {
-            "label": ["EFKT", "CLD"],
-            "station_id": "EFKT_DEL"
           },
           {
             "label": []
@@ -313,13 +320,16 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["SEC J"],
+            "station_id": "EFIN_J"
           },
           {
-            "label": []
+            "label": ["EFKT", "TWR"],
+            "station_id": "EFKT_TWR"
           },
           {
-            "label": []
+            "label": ["EFKT", "CLD"],
+            "station_id": "EFKT_DEL"
           },
           {
             "label": []
@@ -335,7 +345,8 @@
             "label": []
           },
           {
-            "label": []
+            "label": ["SEC H"],
+            "station_id": "EFIN_H"
           },
           {
             "label": []
@@ -356,10 +367,8 @@
             "label": []
           },
           {
-            "label": []
-          },
-          {
-            "label": []
+            "label": ["EFIN", "FMP"],
+            "station_id": "EFIN_FMP"
           }
         ]
       }

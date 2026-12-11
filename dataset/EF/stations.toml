@@ -4,7 +4,6 @@ id = "EFIN_NEMGU"
 controlled_by = [
   "EFIN_Y_APP",
   "EFIN_Y_CTR",
-  "EFIN_J_CTR",
   "EFIN_H_CTR",
   "EFIN_V_CTR",
   "EFIN_M_CTR",
