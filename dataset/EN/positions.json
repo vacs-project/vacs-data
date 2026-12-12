@@ -764,10 +764,10 @@
       "profile_id": "ENTC"
     },
     {
-      "id": "ENTC_DEL",
+      "id": "ENTC_GND",
       "prefixes": ["ENTC"],
       "frequency": "121.855",
-      "facility_type": "DEL",
+      "facility_type": "GND",
       "profile_id": "ENTC"
     },
     {
