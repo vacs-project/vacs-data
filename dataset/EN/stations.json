@@ -677,9 +677,9 @@
       "controlled_by": ["ENTC_TWR", "ENTC_APP", "ENRC_N_CTR"]
     },
     {
-      "id": "ENTC_DEL",
+      "id": "ENTC_GND",
       "parent_id": "ENTC_TWR",
-      "controlled_by": ["ENTC_DEL"]
+      "controlled_by": ["ENTC_GND"]
     },
     {
       "id": "ENTO_APP",

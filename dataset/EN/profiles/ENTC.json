@@ -9,8 +9,8 @@
         "rows": 7,
         "keys": [
           {
-            "label": ["DEL"],
-            "station_id": "ENTC_DEL"
+            "label": ["GND"],
+            "station_id": "ENTC_GND"
           },
           {
             "label": []
