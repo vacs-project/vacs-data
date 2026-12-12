@@ -470,8 +470,8 @@
             "station_id": "ENKB_TWR"
           },
           {
-            "label": ["TC", "DEL"],
-            "station_id": "ENTC_DEL"
+            "label": ["TC", "GND"],
+            "station_id": "ENTC_GND"
           },
           {
             "label": ["GM", "TWR E"],
