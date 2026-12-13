@@ -3,7 +3,7 @@
     {
       "id": "ORBB_FMP",
       "prefixes": ["ORBB"],
-      "frequency": "199.998",
+      "frequency": "124.400",
       "facility_type": "FMP",
       "profile_id": "OR-FMP",
       "default_call_sources": ["ORBB_FMP"]
@@ -11,7 +11,7 @@
     {
       "id": "ORBB_TMA_FMP",
       "prefixes": ["ORBB"],
-      "frequency": "199.998",
+      "frequency": "122.200",
       "facility_type": "FMP",
       "profile_id": "OR-FMP",
       "default_call_sources": ["ORBB_TMA_FMP"]
@@ -19,7 +19,7 @@
     {
       "id": "ORBI_FMP",
       "prefixes": ["ORBI"],
-      "frequency": "199.998",
+      "frequency": "122.400",
       "facility_type": "FMP",
       "profile_id": "OR-FMP",
       "default_call_sources": ["ORBI_FMP"]
