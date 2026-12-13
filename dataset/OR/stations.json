@@ -2,7 +2,6 @@
   "stations": [
     {
       "id": "ORBB_FMP",
-      "parent_id": "ORBB_N_CTR",
       "controlled_by": ["ORBB_FMP"]
     },
     {
