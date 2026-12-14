@@ -47,6 +47,8 @@ A tabbed profile organizes keys into multiple tabs, each containing a grid of di
 **Optional fields:**
 
 - `view` (string): How the client arranges the radio and phone pages, see [View Modes](#view-modes)
+- `mixed_view_phone_columns` or `mixed_view_radio_columns` (integer): How wide the phone page
+  starts out in the mixed view, see [Mixed view width](#mixed-view-width)
 
 **Structure:**
 
@@ -101,11 +103,13 @@ Geo profiles only support the `"page"` [view mode](#view-modes), so `view` is le
 
 ### Common Profile Fields
 
-| Field  | Type   | Required | Description                                                                                                                                                              |
-| :----- | :----- | :------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `id`   | String | Yes      | Unique profile identifier. Must start with the FIR's country code (e.g., `LOWW`, `LOVV`).                                                                                |
-| `type` | String | Yes      | Profile type. Must be either `"Tabbed"` or `"Geo"`.                                                                                                                      |
-| `view` | String | No       | How the client arranges the radio and phone pages. One of `"page"` (default), `"split"` or `"cycle"`. Geo profiles only support `"page"`. See [View Modes](#view-modes). |
+| Field                      | Type    | Required | Description                                                                                                                                                                                                                                                 |
+| :------------------------- | :------ | :------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`                       | String  | Yes      | Unique profile identifier. Must start with the FIR's country code (e.g., `LOWW`, `LOVV`).                                                                                                                                                                   |
+| `type`                     | String  | Yes      | Profile type. Must be either `"Tabbed"` or `"Geo"`.                                                                                                                                                                                                         |
+| `view`                     | String  | No       | How the client arranges the radio and phone pages. One of `"page"` (default), `"split"` or `"cycle"`. Geo profiles only support `"page"`. See [View Modes](#view-modes).                                                                                    |
+| `mixed_view_phone_columns` | Integer | No       | Tabbed profiles with `view` `"split"` or `"cycle"` only. Number of key columns the phone page is sized for in the mixed view (minimum 1, maximum 255). Cannot be combined with `mixed_view_radio_columns`. See [Mixed view width](#mixed-view-width).       |
+| `mixed_view_radio_columns` | Integer | No       | Tabbed profiles with `view` `"split"` or `"cycle"` only. Number of frequency columns the radio page is sized for in the mixed view (minimum 1, maximum 255). Cannot be combined with `mixed_view_phone_columns`. See [Mixed view width](#mixed-view-width). |
 
 ### View Modes
 
@@ -121,14 +125,60 @@ the profile. `view` decides how the client offers the two:
   cells that cycles through the radio page, the phone page and the mixed view. The highlighted
   cell marks the current one.
 
-With `"split"` and `"cycle"`, the client opens the mixed view when the profile loads. In the mixed
-view the phone page is sized for four key columns by default; the controller can drag the divider
-between the two pages to make it wider or narrower (a double-click resets it), and the radio page
-takes the remaining width. A tab with more key columns than fit scrolls horizontally, so it is
-recommended to keep tabs at four columns or fewer for profiles that use these views.
+With `"split"` and `"cycle"`, the client opens the mixed view when the profile loads.
 
 The mixed view is currently only available with the TrackAudio radio integration. With other
 integrations the profile behaves like `"page"`.
+
+#### Mixed view width
+
+In the mixed view the radio page and the phone page share the main area. By default the phone
+page is sized for four key columns and the radio page takes the remaining width. A tabbed profile
+can change that starting width with one of two fields:
+
+- `mixed_view_phone_columns`: the number of key columns the phone page is sized for. Pick this
+  when your tabs have a fixed width and you want a whole tab visible next to the radio page.
+- `mixed_view_radio_columns`: the number of frequency columns the radio page is sized for, and the
+  phone page takes the rest. Pick this when controllers should see a set number of frequency
+  columns and the keys should adapt to the window size. The phone page always keeps room for at
+  least one key column, so in a narrow window or with a large value the radio page shows fewer
+  frequency columns than set.
+
+Set at most one of the two; a profile with both is rejected. Both take a value from 1 to 255, are
+only allowed on tabbed profiles, and require `view` to be `"split"` or `"cycle"`. A profile that
+sets either field with `"page"` (or no `view`) is rejected.
+
+```jsonc
+{
+  "id": "LOWW",
+  "type": "Tabbed",
+  "view": "split",
+  "mixed_view_phone_columns": 5,
+  "tabs": [
+    /* tabs with five key columns */
+  ],
+}
+```
+
+The field only sets the starting width. Controllers can still drag the divider between the two
+pages to make the phone page wider or narrower. The client remembers a dragged width for each
+profile, also across restarts, and that width wins over the profile's value until the controller
+double-clicks the divider, which returns the phone page to the width from the profile. If a tab
+has more key columns than fit, it scrolls sideways.
+
+A wider phone page leaves less room for frequencies. As a rough guide, this is what the radio page
+shows next to the phone page in the client's default window size (1000 pixels wide) at 100% zoom:
+
+| `mixed_view_phone_columns` | Frequency columns on the radio page (approximate)            |
+| :------------------------- | :----------------------------------------------------------- |
+| 4 (default)                | 3                                                            |
+| 5                          | 2                                                            |
+| 6 or 7                     | 1                                                            |
+| 8 or more                  | 1; the phone page is capped at its maximum width and scrolls |
+
+Larger windows fit more frequency columns. If your tabs are wider than about five key columns,
+consider `mixed_view_radio_columns` instead, so the radio page keeps a usable width and the tabs
+scroll.
 
 ## Shared Profile Components
 
@@ -321,6 +371,11 @@ The following validation rules apply:
 - `station_id` references must exist in the stations configuration
 - Keys and geo buttons carry at most one of `station_id`, `station_ids` and `page`
 - `station_ids` lists 2 to 7 different stations, and each of them must exist in the stations configuration of any FIR
+- `mixed_view_phone_columns` and `mixed_view_radio_columns`:
+  - Must be at least 1 and at most 255
+  - Only allowed on tabbed profiles
+  - Require `view` to be `"split"` or `"cycle"`; a profile with `"page"` or no `view` is rejected
+  - Cannot both be set on the same profile
 
 ## Common Pitfalls
 
