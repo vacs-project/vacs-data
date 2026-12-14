@@ -650,7 +650,7 @@ dependencies = [
 [[package]]
 name = "vacs-protocol"
 version = "0.0.0"
-source = "git+https://github.com/vacs-project/vacs?branch=main#da0e1c762b2f42327b801d9dd8ad74033dec0ba4"
+source = "git+https://github.com/vacs-project/vacs?branch=main#4041884d4eb66d48ec348f5137c922a4f7d95d92"
 dependencies = [
  "serde",
  "serde_json",
@@ -660,7 +660,7 @@ dependencies = [
 [[package]]
 name = "vacs-vatsim"
 version = "0.0.0"
-source = "git+https://github.com/vacs-project/vacs?branch=main#da0e1c762b2f42327b801d9dd8ad74033dec0ba4"
+source = "git+https://github.com/vacs-project/vacs?branch=main#4041884d4eb66d48ec348f5137c922a4f7d95d92"
 dependencies = [
  "regex",
  "serde",
