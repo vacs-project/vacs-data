@@ -2,6 +2,7 @@
   "id": "ESOS_Z",
   "type": "Tabbed",
   "view": "cycle",
+  "mixed_view_phone_columns": 5,
   "tabs": [
     {
       "label": ["ESOS"],
