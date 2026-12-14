@@ -2,7 +2,6 @@
   "stations": [
     {
       "id": "OKAC_FMP",
-      "parent_id": "OKAC_CTR",
       "controlled_by": ["OKAC_FMP"]
     },
     {
