@@ -94,3 +94,12 @@ controlled_by = ["NY_ML_FSS"]
 id = "MERCURY_H"
 parent_id = "MERCURY_L"
 controlled_by = ["NY_MH_FSS"]
+
+# Gander boundary stations with top-down ownership
+[[stations]]
+id = "MERCURY_L_TD"
+controlled_by = ["NY_ML_FSS", "NY_CL_FSS"]
+
+[[stations]]
+id = "MERCURY_H_TD"
+controlled_by = ["NY_MH_FSS", "NY_CH_FSS", "NY_ML_FSS", "NY_CL_FSS"]
