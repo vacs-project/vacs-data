@@ -186,7 +186,7 @@
     },
     {
       "id": "EBBR-N-GND",
-      "controlled_by": ["EBBR_N_GND", "EBBR_S_GND", "EBBR_C_GND"],
+      "controlled_by": ["EBBR_N_GND", "EBBR_C_GND", "EBBR_S_GND"],
       "parent_id": "EBBR-S-TWR"
     },
     {
@@ -196,7 +196,7 @@
     },
     {
       "id": "EBBR-S-GND",
-      "controlled_by": ["EBBR_S_GND", "EBBR_N_GND", "EBBR_C_GND"],
+      "controlled_by": ["EBBR_S_GND", "EBBR_C_GND", "EBBR_N_GND"],
       "parent_id": "EBBR-S-TWR"
     },
     {
