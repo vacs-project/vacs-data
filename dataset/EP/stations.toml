@@ -484,11 +484,19 @@ controlled_by = [
 
 [[stations]]
 id = "EPDE_MCTR"
-controlled_by = ["EPDE_TWR", "EPDE_APP"]
+controlled_by = ["EPDE_TWR", "EPDE_APP", "EPWW_OAT_CTR"]
 
 [[stations]]
 id = "EPDE_MTMA"
-controlled_by = ["EPDE_APP"]
+controlled_by = ["EPDE_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPDE_PAR"
+controlled_by = ["EPDE_P_APP", "EPDE_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPDE_GND"
+controlled_by = ["EPDE_GND", "EPDE_TWR", "EPDE_APP", "EPWW_OAT_CTR"]
 
 [[stations]]
 id = "EPEL"
@@ -710,7 +718,11 @@ controlled_by = ["EPKR_R_TWR", "EPKK_IE_APP", "EPKK_I_APP", "EPWW_I_CTR"]
 
 [[stations]]
 id = "EPKS"
-controlled_by = ["EPKS_TWR"]
+controlled_by = ["EPKS_TWR", "EPKS_P_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPKS_PAR"
+controlled_by = ["EPKS_P_APP", "EPWW_OAT_CTR"]
 
 [[stations]]
 id = "EPKT_DEL"
@@ -1366,6 +1378,157 @@ controlled_by = ["EPZP_R_TWR", "EPPO_I_APP", "EPWW_I_CTR"]
 [[stations]]
 id = "EPZR"
 controlled_by = ["EPZR_R_TWR", "EPKK_I_APP", "EPWW_I_CTR"]
+
 [[stations]]
 id = "EPZW"
 controlled_by = ["EPZW_R_TWR", "EPSY_I_APP", "EPWW_IE_CTR", "EPWW_I_CTR"]
+
+# Military aerodromes and OAT
+
+[[stations]]
+id = "EPWW_OAT"
+controlled_by = ["EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPPW_TWR"
+controlled_by = ["EPPW_TWR", "EPPW_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPPW_APP"
+controlled_by = ["EPPW_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPPW_PAR"
+controlled_by = ["EPPW_P_APP", "EPPW_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPCE_TWR"
+controlled_by = ["EPCE_TWR", "EPCE_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPCE_APP"
+controlled_by = ["EPCE_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPCE_PAR"
+controlled_by = ["EPCE_P_APP", "EPCE_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPDA_TWR"
+controlled_by = ["EPDA_TWR", "EPDA_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPDA_APP"
+controlled_by = ["EPDA_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPIR_TWR"
+controlled_by = ["EPIR_TWR", "EPIR_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPIR_APP"
+controlled_by = ["EPIR_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPIR_PAR"
+controlled_by = ["EPIR_P_APP", "EPIR_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPLK_TWR"
+controlled_by = ["EPLK_TWR", "EPLK_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPLK_APP"
+controlled_by = ["EPLK_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPLK_PAR"
+controlled_by = ["EPLK_P_APP", "EPLK_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPLY_TWR"
+controlled_by = ["EPLY_TWR", "EPLY_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPLY_APP"
+controlled_by = ["EPLY_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPLY_PAR"
+controlled_by = ["EPLY_P_APP", "EPLY_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMB_TWR"
+controlled_by = ["EPMB_TWR", "EPMB_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMB_APP"
+controlled_by = ["EPMB_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMB_PAR"
+controlled_by = ["EPMB_P_APP", "EPMB_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMI_TWR"
+controlled_by = ["EPMI_TWR", "EPMI_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMI_APP"
+controlled_by = ["EPMI_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMI_PAR"
+controlled_by = ["EPMI_P_APP", "EPMI_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMM_TWR"
+controlled_by = ["EPMM_TWR", "EPMM_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMM_APP"
+controlled_by = ["EPMM_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPMM_PAR"
+controlled_by = ["EPMM_P_APP", "EPMM_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPOK_TWR"
+controlled_by = ["EPOK_TWR", "EPOK_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPOK_APP"
+controlled_by = ["EPOK_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPOK_PAR"
+controlled_by = ["EPOK_P_APP", "EPOK_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPPR_TWR"
+controlled_by = ["EPPR_TWR", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPSN_TWR"
+controlled_by = ["EPSN_TWR", "EPSN_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPSN_APP"
+controlled_by = ["EPSN_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPSN_PAR"
+controlled_by = ["EPSN_P_APP", "EPSN_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPTM_TWR"
+controlled_by = ["EPTM_TWR", "EPTM_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPTM_APP"
+controlled_by = ["EPTM_APP", "EPWW_OAT_CTR"]
+
+[[stations]]
+id = "EPTM_PAR"
+controlled_by = ["EPTM_P_APP", "EPTM_APP", "EPWW_OAT_CTR"]

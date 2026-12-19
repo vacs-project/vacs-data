@@ -4,1207 +4,14 @@
   "view": "split",
   "tabs": [
     {
-      "label": ["EPWW 1", ""],
+      "label": ["ACC"],
       "page": {
         "rows": 6,
         "keys": [
           {
-            "label": ["ACC", "KRAJ"],
-            "color": "cadet",
-            "page": {
-              "rows": 6,
-              "keys": [
-                {
-                  "label": ["B", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWB_HIGH"
-                },
-                {
-                  "label": ["G", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWG_HIGH"
-                },
-                {
-                  "label": ["B", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWB_MID"
-                },
-                {
-                  "label": ["G", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWG_MID"
-                },
-                {
-                  "label": ["B", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWB_LOW"
-                },
-                {
-                  "label": ["G", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWG_LOW"
-                },
-                {
-                  "label": ["C", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWC_HIGH"
-                },
-                {
-                  "label": ["J", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWJ_HIGH"
-                },
-                {
-                  "label": ["C", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWC_MID"
-                },
-                {
-                  "label": ["J", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWJ_MID"
-                },
-                {
-                  "label": ["C", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWC_LOW"
-                },
-                {
-                  "label": ["J", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWJ_LOW"
-                },
-                {
-                  "label": ["D", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWD_HIGH"
-                },
-                {
-                  "label": ["N", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWN_HIGH"
-                },
-                {
-                  "label": ["D", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWD_MID"
-                },
-                {
-                  "label": ["N", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWN_MID"
-                },
-                {
-                  "label": ["D", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWD_LOW"
-                },
-                {
-                  "label": ["N", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWN_LOW"
-                },
-                {
-                  "label": ["E", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWE_HIGH"
-                },
-                {
-                  "label": ["R", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWR_HIGH"
-                },
-                {
-                  "label": ["E", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWE_MID"
-                },
-                {
-                  "label": ["R", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWR_MID"
-                },
-                {
-                  "label": ["E", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWE_LOW"
-                },
-                {
-                  "label": ["R", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWR_LOW"
-                },
-                {
-                  "label": ["F", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWF_HIGH"
-                },
-                {
-                  "label": ["T", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWT_HIGH"
-                },
-                {
-                  "label": ["F", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWF_MID"
-                },
-                {
-                  "label": ["T", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWT_MID"
-                },
-                {
-                  "label": ["F", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWF_LOW"
-                },
-                {
-                  "label": ["T", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWT_LOW"
-                },
-                {
-                  "label": ["C", "EPWW"],
-                  "station_id": "EPWW_C"
-                },
-                {
-                  "label": ["D", "EPWW"],
-                  "station_id": "EPWW_D"
-                },
-                {
-                  "label": ["FMP", "EPWW"],
-                  "color": "clay",
-                  "station_id": "EPWW_FMP"
-                },
-                {
-                  "label": ["NFIR", "EPWW"],
-                  "color": "blush",
-                  "station_id": "EPWW_N"
-                },
-                {
-                  "label": ["EFIR", "EPWW"],
-                  "color": "blush",
-                  "station_id": "EPWW_E"
-                },
-                {
-                  "label": ["SFIR", "EPWW"],
-                  "color": "blush",
-                  "station_id": "EPWW_S"
-                },
-                {
-                  "label": ["DBF", "EPWW"],
-                  "station_id": "EPWW_DBF"
-                },
-                {
-                  "label": ["DBT", "EPWW"],
-                  "station_id": "EPWW_DBT"
-                },
-                {
-                  "label": ["DT", "EPWW"],
-                  "station_id": "EPWW_DT"
-                },
-                {
-                  "label": ["DTC", "EPWW"],
-                  "station_id": "EPWW_DTC"
-                },
-                {
-                  "label": ["F", "EPWW"],
-                  "station_id": "EPWW_F"
-                },
-                {
-                  "label": ["FG", "EPWW"],
-                  "station_id": "EPWW_FG"
-                },
-                {
-                  "label": ["G", "EPWW"],
-                  "station_id": "EPWW_G"
-                },
-                {
-                  "label": ["J", "EPWW"],
-                  "station_id": "EPWW_J"
-                },
-                {
-                  "label": ["JR", "EPWW"],
-                  "station_id": "EPWW_JR"
-                },
-                {
-                  "label": ["NE", "EPWW"],
-                  "station_id": "EPWW_NE"
-                },
-                {
-                  "label": ["T", "EPWW"],
-                  "station_id": "EPWW_TM"
-                },
-                {
-                  "label": ["TCJ", "EPWW"],
-                  "station_id": "EPWW_TCJ"
-                }
-              ]
-            }
-          },
-          {
-            "label": ["TWR", "KRAJ"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["GD", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPGD_TWR"
-                },
-                {
-                  "label": ["GD", "GND"],
-                  "color": "umber",
-                  "station_id": "EPGD_GND"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["BY", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPBY_TWR"
-                },
-                {
-                  "label": ["KK", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPKK_TWR"
-                },
-                {
-                  "label": ["KK", "GND"],
-                  "color": "umber",
-                  "station_id": "EPKK_GND"
-                },
-                {
-                  "label": ["KK", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPKK_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LB", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPLB_TWR"
-                },
-                {
-                  "label": ["KT", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPKT_TWR"
-                },
-                {
-                  "label": ["KT", "GND"],
-                  "color": "umber",
-                  "station_id": "EPKT_GND"
-                },
-                {
-                  "label": ["KT", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPKT_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LL", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPLL_TWR"
-                },
-                {
-                  "label": ["MO", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPMO_TWR"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["MO", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPMO_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LL", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPLL_DEL"
-                },
-                {
-                  "label": ["PO", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPPO_TWR"
-                },
-                {
-                  "label": ["PO", "GND"],
-                  "color": "umber",
-                  "station_id": "EPPO_GND"
-                },
-                {
-                  "label": ["PO", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPPO_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["RA", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPRA_TWR"
-                },
-                {
-                  "label": ["RZ", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPRZ_TWR"
-                },
-                {
-                  "label": ["RZ", "GND"],
-                  "color": "umber",
-                  "station_id": "EPRZ_GND"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["SC", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPSC_TWR"
-                },
-                {
-                  "label": ["WA", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPWA_TWR"
-                },
-                {
-                  "label": ["WA", "GND"],
-                  "color": "umber",
-                  "station_id": "EPWA_GND"
-                },
-                {
-                  "label": ["WA", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPWA_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["SY", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPSY_TWR"
-                },
-                {
-                  "label": ["WR", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPWR_TWR"
-                },
-                {
-                  "label": ["WR", "GND"],
-                  "color": "umber",
-                  "station_id": "EPWR_GND"
-                },
-                {
-                  "label": ["WR", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPWR_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["ZG", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPZG_TWR"
-                }
-              ]
-            }
-          },
-          {
-            "label": ["FMP"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["ESAA", "FMP"],
-                  "station_id": "ESAA_FMP"
-                },
-                {
-                  "label": ["EDUU", "FMP"]
-                },
-                {
-                  "label": ["EDWW", "FMP"],
-                  "station_id": "EDWW-FMP"
-                },
-                {
-                  "label": ["EDMM", "FMP"],
-                  "station_id": "EDMM-FMP"
-                },
-                {
-                  "label": ["LKAA", "FMP"]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EPWW", "FMP"],
-                  "color": "clay",
-                  "station_id": "EPWW_FMP"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["UMKK", "TMU"],
-                  "station_id": "UMKK_TMU"
-                },
-                {
-                  "label": ["EYVL", "FMP"]
-                },
-                {
-                  "label": ["UMMV", "FMP"]
-                },
-                {
-                  "label": ["UKR", "FMP"]
-                },
-                {
-                  "label": ["LZBB", "FMP"]
-                }
-              ]
-            }
-          },
-          {
-            "label": ["MALMO", "VILNUS"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["ESMM 9", "+365"],
-                  "station_id": "ESMM_9"
-                },
-                {
-                  "label": ["ESMM 8", "-365"],
-                  "station_id": "ESMM_8"
-                },
-                {
-                  "label": ["ESMM L", "-195"],
-                  "station_id": "ESMM_L"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["ESMM 6", "+365"],
-                  "station_id": "ESMM_6"
-                },
-                {
-                  "label": ["ESMM 7", "-365"],
-                  "station_id": "ESMM_7"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["ESAA", "FMP"],
-                  "color": "clay",
-                  "station_id": "ESAA_FMP"
-                },
-                {
-                  "label": ["EYVL", "FMP"],
-                  "color": "clay"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EYVL U", "+365"],
-                  "station_id": "EYVL-U"
-                },
-                {
-                  "label": ["EYVL M", "335-365"],
-                  "station_id": "EYVL-M"
-                },
-                {
-                  "label": ["EYVL L", "255-335"],
-                  "station_id": "EYVL-L"
-                },
-                {
-                  "label": ["EYVL E", "-255"],
-                  "station_id": "EYVL-E"
-                },
-                {
-                  "label": []
-                }
-              ]
-            }
-          },
-          {
-            "label": ["RHEIN", "BREMEN", "MUNICH"],
-            "color": "cadet",
-            "page": {
-              "rows": 6,
-              "keys": [
-                {
-                  "label": ["EDUU", "OSE22", "+365"],
-                  "station_id": "EDUU-OSE22"
-                },
-                {
-                  "label": ["EDUU", "OSE12", "285-365"],
-                  "station_id": "EDUU-OSE12"
-                },
-                {
-                  "label": ["EDUU", "HVL22", "+365"],
-                  "station_id": "EDUU-HVL22"
-                },
-                {
-                  "label": ["EDUU", "HVL12", "285-365"],
-                  "station_id": "EDUU-HVL12"
-                },
-                {
-                  "label": ["EDUU", "SPE", "+315"],
-                  "station_id": "EDUU-SPE"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EDWW", "MRZ"],
-                  "station_id": "EDWW-MRZ"
-                },
-                {
-                  "label": ["EDWW", "MAR"],
-                  "station_id": "EDWW-MAR"
-                },
-                {
-                  "label": ["EDWW", "FLG"],
-                  "station_id": "EDWW-FLG"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EDMM", "MEI"],
-                  "station_id": "EDMM-MEI"
-                },
-                {
-                  "label": ["EDMM", "SAS", "-165"],
-                  "station_id": "EDMM-SAS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EDDB N", "APP", "-135"],
-                  "station_id": "EDWW-DBAN"
-                },
-                {
-                  "label": ["EDDB N", "DEP", "-165"],
-                  "station_id": "EDWW-DBDN"
-                },
-                {
-                  "label": ["EDDB S", "DEP", "-165"],
-                  "station_id": "EDWW-DBDS"
-                },
-                {
-                  "label": ["EDDB S", "APP", "-135"],
-                  "station_id": "EDWW-DBAS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EDUU", "FMP"],
-                  "color": "clay"
-                },
-                {
-                  "label": ["EDWW", "FMP"],
-                  "color": "clay",
-                  "station_id": "EDWW-FMP"
-                },
-                {
-                  "label": ["EDMM", "FMP"],
-                  "color": "clay",
-                  "station_id": "EDMM-FMP"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                }
-              ]
-            }
-          },
-          {
-            "label": ["KK", "APP"],
-            "color": "snow",
-            "station_id": "EPKK_TMA_W"
-          },
-          {
-            "label": ["APP", "KRAJ"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["PO N", "APP"],
-                  "station_id": "EPPO_TMA_N"
-                },
-                {
-                  "label": ["PO S", "APP"],
-                  "station_id": "EPPO_TMA_S"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK", "APP"],
-                  "station_id": "EPKK_TMA_W"
-                },
-                {
-                  "label": ["KT", "DIR"],
-                  "station_id": "EPKT_DIR"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK E", "APP"],
-                  "station_id": "EPKK_TMA_E"
-                },
-                {
-                  "label": ["KK", "DIR"],
-                  "station_id": "EPKK_DIR"
-                },
-                {
-                  "label": ["GD", "APP"],
-                  "station_id": "EPGD_UTMA"
-                },
-                {
-                  "label": ["GD L", "APP"],
-                  "station_id": "EPGD_LTMA"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK RZ", "APP"],
-                  "station_id": "EPRZ_TMA"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA N", "APP"],
-                  "station_id": "EPWA_TMA_N"
-                },
-                {
-                  "label": ["WA S", "APP"],
-                  "station_id": "EPWA_TMA_S"
-                },
-                {
-                  "label": ["WA", "APP"],
-                  "station_id": "EPWA_TMA"
-                },
-                {
-                  "label": ["WA", "DIR"],
-                  "station_id": "EPWA_DIR"
-                },
-                {
-                  "label": []
-                }
-              ]
-            }
-          },
-          {
-            "label": ["FIS"],
-            "color": "cadet",
-            "page": {
-              "rows": 6,
-              "keys": [
-                {
-                  "label": []
-                },
-                {
-                  "label": ["PO N", "FIS"],
-                  "station_id": "EPPO_FIS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["PO S", "FIS"],
-                  "station_id": "EPPO_FIS_S"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["GD", "FIS"],
-                  "station_id": "EPGD_FIS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA W", "FIS"],
-                  "station_id": "EPWA_FIS_W"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK", "FIS"],
-                  "station_id": "EPKK_FIS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA N", "FIS"],
-                  "station_id": "EPWA_FIS_N"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA C", "FIS"],
-                  "station_id": "EPWA_FIS_C"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["GD E", "FIS"],
-                  "station_id": "EPGD_FIS_E"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA E", "FIS"],
-                  "station_id": "EPWA_FIS_E"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK E", "FIS"],
-                  "station_id": "EPKK_FIS_E"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["", ""]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EPBC", "BABICE", "INFO"],
-                  "station_id": "EPBC"
-                },
-                {
-                  "label": ["EPML", "MIELEC", "INFO"],
-                  "station_id": "EPML"
-                },
-                {
-                  "label": ["EPBK", "BIALY", "STOK"],
-                  "station_id": "EPBK"
-                },
-                {
-                  "label": ["EPBA", "BIELSKO"],
-                  "station_id": "EPBA"
-                },
-                {
-                  "label": ["EPOD", "DAJTKI"],
-                  "station_id": "EPOD"
-                },
-                {
-                  "label": ["EPGL", "GLIWICE"],
-                  "station_id": "EPGL"
-                },
-                {
-                  "label": ["EPGY", "GRADY"],
-                  "station_id": "EPGY"
-                },
-                {
-                  "label": ["EPJA", "JASTA", "RNIA"],
-                  "station_id": "EPJA"
-                },
-                {
-                  "label": ["EPKM", "KATOWICE"],
-                  "station_id": "EPKM"
-                },
-                {
-                  "label": ["EPKI", "KIKITY"],
-                  "station_id": "EPKI"
-                },
-                {
-                  "label": ["EPKR", "KROSNO"],
-                  "station_id": "EPKR"
-                },
-                {
-                  "label": ["EPKA", "MASLOW"],
-                  "station_id": "EPKA"
-                },
-                {
-                  "label": ["EPNT", "NOWY", "TARG"],
-                  "station_id": "EPNT"
-                },
-                {
-                  "label": ["EPKP", "POBIE", "DNIK"],
-                  "station_id": "EPKP"
-                },
-                {
-                  "label": ["EPPZ", "PRZAS", "NYSZ"],
-                  "station_id": "EPPZ"
-                },
-                {
-                  "label": ["EPZP", "PRZYLEP"],
-                  "station_id": "EPZP"
-                },
-                {
-                  "label": ["EPLR", "RADAWIEC"],
-                  "station_id": "EPLR"
-                },
-                {
-                  "label": ["EPZR", "ZAR"],
-                  "station_id": "EPZR"
-                }
-              ]
-            }
-          },
-          {
-            "label": ["", ""]
-          },
-          {
-            "label": ["UMKK", "MINSK", "LVIV"],
-            "color": "cadet",
-            "page": {
-              "rows": 6,
-              "keys": [
-                {
-                  "label": ["UMKK"],
-                  "station_id": "UMKK_ACC"
-                },
-                {
-                  "label": ["UMKK", "APP", "-265"],
-                  "station_id": "UMKK_APP"
-                },
-                {
-                  "label": ["UMKK", "TMU"],
-                  "color": "clay",
-                  "station_id": "UMKK_TMU"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["UKLV"]
-                },
-                {
-                  "label": ["UKLU", "TWR"]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["UKR", "CTR"]
-                },
-                {
-                  "label": ["UKLL", "APP"]
-                },
-                {
-                  "label": ["UMMV", "N"]
-                },
-                {
-                  "label": ["UMMV", "W"]
-                },
-                {
-                  "label": ["UMBB", "TWR"]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["UMMV"]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                }
-              ]
-            }
-          },
-          {
-            "label": ["PRAHA", "BRATI", "SLAVA"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["LKAA", "N", "+305"],
-                  "station_id": "LKAA NU"
-                },
-                {
-                  "label": ["LKAA", "N", "-305"],
-                  "station_id": "LKAA NL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LZBB", "U", "+305"],
-                  "station_id": "LZBB_CENTER_1U"
-                },
-                {
-                  "label": ["LZBB", "", "-305"],
-                  "station_id": "LZBB_CENTER_0L"
-                },
-                {
-                  "label": ["LKAA", "S", "+305"],
-                  "station_id": "LKAA SU"
-                },
-                {
-                  "label": ["LKAA", "S", "-305"],
-                  "station_id": "LKAA SL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LZTT", "TWR", "-135"],
-                  "station_id": "LZTT_TWR"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LKMT", "APP", "-125"],
-                  "station_id": "LKAA MT"
-                },
-                {
-                  "label": ["LKAA", "FMP"],
-                  "color": "clay",
-                  "station_id": "lkaa"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LZBB", "FMP"],
-                  "color": "clay"
-                },
-                {
-                  "label": []
-                }
-              ]
-            }
-          },
-          {
-            "label": ["KK E", "APP"],
-            "color": "snow",
-            "station_id": "EPKK_TMA_E"
-          },
-          {
-            "label": ["GD", "APP"],
-            "color": "snow",
-            "station_id": "EPGD_UTMA"
-          },
-          {
-            "label": ["PO N", "APP"],
-            "color": "snow",
-            "station_id": "EPPO_TMA_N"
-          },
-          {
-            "label": ["PO S", "APP", ""],
-            "color": "snow",
-            "station_id": "EPPO_TMA_S"
-          },
-          {
-            "label": ["WA N", "APP", ""],
-            "color": "snow",
-            "station_id": "EPWA_TMA_N"
-          },
-          {
-            "label": ["WA S", "APP", ""],
-            "color": "snow",
-            "station_id": "EPWA_TMA_S"
-          },
-          {
-            "label": ["KK RZ", "APP", ""],
-            "color": "snow",
-            "station_id": "EPRZ_TMA"
-          },
-          {
             "label": ["B", "H"],
             "color": "lilac",
             "station_id": "EPWWB_HIGH"
-          },
-          {
-            "label": ["D", "H"],
-            "color": "lilac",
-            "station_id": "EPWWD_HIGH"
           },
           {
             "label": ["B", "M"],
@@ -1212,14 +19,19 @@
             "station_id": "EPWWB_MID"
           },
           {
-            "label": ["D", "M"],
-            "color": "lagoon",
-            "station_id": "EPWWD_MID"
-          },
-          {
             "label": ["B", "L"],
             "color": "mint",
             "station_id": "EPWWB_LOW"
+          },
+          {
+            "label": ["D", "H"],
+            "color": "lilac",
+            "station_id": "EPWWD_HIGH"
+          },
+          {
+            "label": ["D", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWD_MID"
           },
           {
             "label": ["D", "L"],
@@ -1232,24 +44,24 @@
             "station_id": "EPWWF_HIGH"
           },
           {
-            "label": ["T", "H"],
-            "color": "lilac",
-            "station_id": "EPWWT_HIGH"
-          },
-          {
             "label": ["F", "M"],
             "color": "lagoon",
             "station_id": "EPWWF_MID"
           },
           {
-            "label": ["T", "M"],
-            "color": "lagoon",
-            "station_id": "EPWWT_MID"
-          },
-          {
             "label": ["F", "L"],
             "color": "mint",
             "station_id": "EPWWF_LOW"
+          },
+          {
+            "label": ["T", "H"],
+            "color": "lilac",
+            "station_id": "EPWWT_HIGH"
+          },
+          {
+            "label": ["T", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWT_MID"
           },
           {
             "label": ["T", "L"],
@@ -1262,24 +74,24 @@
             "station_id": "EPWWG_HIGH"
           },
           {
-            "label": ["C", "H"],
-            "color": "lilac",
-            "station_id": "EPWWC_HIGH"
-          },
-          {
             "label": ["G", "M"],
             "color": "lagoon",
             "station_id": "EPWWG_MID"
           },
           {
-            "label": ["C", "M"],
-            "color": "lagoon",
-            "station_id": "EPWWC_MID"
-          },
-          {
             "label": ["G", "L"],
             "color": "mint",
             "station_id": "EPWWG_LOW"
+          },
+          {
+            "label": ["C", "H"],
+            "color": "lilac",
+            "station_id": "EPWWC_HIGH"
+          },
+          {
+            "label": ["C", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWC_MID"
           },
           {
             "label": ["C", "L"],
@@ -1292,24 +104,24 @@
             "station_id": "EPWWN_HIGH"
           },
           {
-            "label": ["J", "H"],
-            "color": "lilac",
-            "station_id": "EPWWJ_HIGH"
-          },
-          {
             "label": ["N", "M"],
             "color": "lagoon",
             "station_id": "EPWWN_MID"
           },
           {
-            "label": ["J", "M"],
-            "color": "lagoon",
-            "station_id": "EPWWJ_MID"
-          },
-          {
             "label": ["N", "L"],
             "color": "mint",
             "station_id": "EPWWN_LOW"
+          },
+          {
+            "label": ["J", "H"],
+            "color": "lilac",
+            "station_id": "EPWWJ_HIGH"
+          },
+          {
+            "label": ["J", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWJ_MID"
           },
           {
             "label": ["J", "L"],
@@ -1322,19 +134,9 @@
             "station_id": "EPWWE_HIGH"
           },
           {
-            "label": ["R", "H"],
-            "color": "lilac",
-            "station_id": "EPWWR_HIGH"
-          },
-          {
             "label": ["E", "M"],
             "color": "lagoon",
             "station_id": "EPWWE_MID"
-          },
-          {
-            "label": ["R", "M"],
-            "color": "lagoon",
-            "station_id": "EPWWR_MID"
           },
           {
             "label": ["E", "L"],
@@ -1342,863 +144,127 @@
             "station_id": "EPWWE_LOW"
           },
           {
+            "label": ["R", "H"],
+            "color": "lilac",
+            "station_id": "EPWWR_HIGH"
+          },
+          {
+            "label": ["R", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWR_MID"
+          },
+          {
             "label": ["R", "L"],
             "color": "mint",
             "station_id": "EPWWR_LOW"
+          },
+          {
+            "label": ["FMP"],
+            "color": "clay",
+            "station_id": "EPWW_FMP"
+          },
+          {
+            "label": ["ALL", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_ALL"
+          },
+          {
+            "label": ["ALH", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_ALH"
+          },
+          {
+            "label": ["NFIR", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_N"
+          },
+          {
+            "label": ["EFIR", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_E"
+          },
+          {
+            "label": ["SFIR", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_S"
           }
         ]
       }
     },
     {
-      "label": ["EPWW 2"],
+      "label": ["POZYCJE"],
       "page": {
-        "rows": 6,
+        "rows": 5,
         "keys": [
           {
-            "label": ["ACC", "KRAJ"],
-            "color": "cadet",
-            "page": {
-              "rows": 6,
-              "keys": [
-                {
-                  "label": ["B", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWB_HIGH"
-                },
-                {
-                  "label": ["G", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWG_HIGH"
-                },
-                {
-                  "label": ["B", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWB_MID"
-                },
-                {
-                  "label": ["G", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWG_MID"
-                },
-                {
-                  "label": ["B", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWB_LOW"
-                },
-                {
-                  "label": ["G", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWG_LOW"
-                },
-                {
-                  "label": ["C", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWC_HIGH"
-                },
-                {
-                  "label": ["J", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWJ_HIGH"
-                },
-                {
-                  "label": ["C", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWC_MID"
-                },
-                {
-                  "label": ["J", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWJ_MID"
-                },
-                {
-                  "label": ["C", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWC_LOW"
-                },
-                {
-                  "label": ["J", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWJ_LOW"
-                },
-                {
-                  "label": ["D", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWD_HIGH"
-                },
-                {
-                  "label": ["N", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWN_HIGH"
-                },
-                {
-                  "label": ["D", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWD_MID"
-                },
-                {
-                  "label": ["N", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWN_MID"
-                },
-                {
-                  "label": ["D", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWD_LOW"
-                },
-                {
-                  "label": ["N", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWN_LOW"
-                },
-                {
-                  "label": ["E", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWE_HIGH"
-                },
-                {
-                  "label": ["R", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWR_HIGH"
-                },
-                {
-                  "label": ["E", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWE_MID"
-                },
-                {
-                  "label": ["R", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWR_MID"
-                },
-                {
-                  "label": ["E", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWE_LOW"
-                },
-                {
-                  "label": ["R", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWR_LOW"
-                },
-                {
-                  "label": ["F", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWF_HIGH"
-                },
-                {
-                  "label": ["T", "H"],
-                  "color": "lilac",
-                  "station_id": "EPWWT_HIGH"
-                },
-                {
-                  "label": ["F", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWF_MID"
-                },
-                {
-                  "label": ["T", "M"],
-                  "color": "lagoon",
-                  "station_id": "EPWWT_MID"
-                },
-                {
-                  "label": ["F", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWF_LOW"
-                },
-                {
-                  "label": ["T", "L"],
-                  "color": "mint",
-                  "station_id": "EPWWT_LOW"
-                },
-                {
-                  "label": ["C", "EPWW"],
-                  "station_id": "EPWW_C"
-                },
-                {
-                  "label": ["D", "EPWW"],
-                  "station_id": "EPWW_D"
-                },
-                {
-                  "label": ["FMP", "EPWW"],
-                  "color": "clay",
-                  "station_id": "EPWW_FMP"
-                },
-                {
-                  "label": ["NFIR", "EPWW"],
-                  "color": "blush",
-                  "station_id": "EPWW_N"
-                },
-                {
-                  "label": ["EFIR", "EPWW"],
-                  "color": "blush",
-                  "station_id": "EPWW_E"
-                },
-                {
-                  "label": ["SFIR", "EPWW"],
-                  "color": "blush",
-                  "station_id": "EPWW_S"
-                },
-                {
-                  "label": ["DBF", "EPWW"],
-                  "station_id": "EPWW_DBF"
-                },
-                {
-                  "label": ["DBT", "EPWW"],
-                  "station_id": "EPWW_DBT"
-                },
-                {
-                  "label": ["DT", "EPWW"],
-                  "station_id": "EPWW_DT"
-                },
-                {
-                  "label": ["DTC", "EPWW"],
-                  "station_id": "EPWW_DTC"
-                },
-                {
-                  "label": ["F", "EPWW"],
-                  "station_id": "EPWW_F"
-                },
-                {
-                  "label": ["FG", "EPWW"],
-                  "station_id": "EPWW_FG"
-                },
-                {
-                  "label": ["G", "EPWW"],
-                  "station_id": "EPWW_G"
-                },
-                {
-                  "label": ["J", "EPWW"],
-                  "station_id": "EPWW_J"
-                },
-                {
-                  "label": ["JR", "EPWW"],
-                  "station_id": "EPWW_JR"
-                },
-                {
-                  "label": ["NE", "EPWW"],
-                  "station_id": "EPWW_NE"
-                },
-                {
-                  "label": ["T", "EPWW"],
-                  "station_id": "EPWW_TM"
-                },
-                {
-                  "label": ["TCJ", "EPWW"],
-                  "station_id": "EPWW_TCJ"
-                }
-              ]
-            }
+            "label": ["C", "EPWW"],
+            "station_id": "EPWW_C"
           },
           {
-            "label": ["APP", "KRAJ"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["PO N", "APP"],
-                  "station_id": "EPPO_TMA_N"
-                },
-                {
-                  "label": ["PO S", "APP"],
-                  "station_id": "EPPO_TMA_S"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK", "APP"],
-                  "station_id": "EPKK_TMA_W"
-                },
-                {
-                  "label": ["KT", "DIR"],
-                  "station_id": "EPKT_DIR"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK E", "APP"],
-                  "station_id": "EPKK_TMA_E"
-                },
-                {
-                  "label": ["KK", "DIR"],
-                  "station_id": "EPKK_DIR"
-                },
-                {
-                  "label": ["GD", "APP"],
-                  "station_id": "EPGD_UTMA"
-                },
-                {
-                  "label": ["GD L", "APP"],
-                  "station_id": "EPGD_LTMA"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK RZ", "APP"],
-                  "station_id": "EPRZ_TMA"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA N", "APP"],
-                  "station_id": "EPWA_TMA_N"
-                },
-                {
-                  "label": ["WA S", "APP"],
-                  "station_id": "EPWA_TMA_S"
-                },
-                {
-                  "label": ["WA", "APP"],
-                  "station_id": "EPWA_TMA"
-                },
-                {
-                  "label": ["WA", "DIR"],
-                  "station_id": "EPWA_DIR"
-                },
-                {
-                  "label": []
-                }
-              ]
-            }
+            "label": ["D", "EPWW"],
+            "station_id": "EPWW_D"
           },
           {
-            "label": ["TWR", "KRAJ"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["GD", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPGD_TWR"
-                },
-                {
-                  "label": ["GD", "GND"],
-                  "color": "umber",
-                  "station_id": "EPGD_GND"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["BY", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPBY_TWR"
-                },
-                {
-                  "label": ["KK", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPKK_TWR"
-                },
-                {
-                  "label": ["KK", "GND"],
-                  "color": "umber",
-                  "station_id": "EPKK_GND"
-                },
-                {
-                  "label": ["KK", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPKK_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LB", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPLB_TWR"
-                },
-                {
-                  "label": ["KT", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPKT_TWR"
-                },
-                {
-                  "label": ["KT", "GND"],
-                  "color": "umber",
-                  "station_id": "EPKT_GND"
-                },
-                {
-                  "label": ["KT", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPKT_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LL", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPLL_TWR"
-                },
-                {
-                  "label": ["MO", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPMO_TWR"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["MO", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPMO_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["LL", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPLL_DEL"
-                },
-                {
-                  "label": ["PO", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPPO_TWR"
-                },
-                {
-                  "label": ["PO", "GND"],
-                  "color": "umber",
-                  "station_id": "EPPO_GND"
-                },
-                {
-                  "label": ["PO", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPPO_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["RA", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPRA_TWR"
-                },
-                {
-                  "label": ["RZ", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPRZ_TWR"
-                },
-                {
-                  "label": ["RZ", "GND"],
-                  "color": "umber",
-                  "station_id": "EPRZ_GND"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["SC", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPSC_TWR"
-                },
-                {
-                  "label": ["WA", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPWA_TWR"
-                },
-                {
-                  "label": ["WA", "GND"],
-                  "color": "umber",
-                  "station_id": "EPWA_GND"
-                },
-                {
-                  "label": ["WA", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPWA_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["SY", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPSY_TWR"
-                },
-                {
-                  "label": ["WR", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPWR_TWR"
-                },
-                {
-                  "label": ["WR", "GND"],
-                  "color": "umber",
-                  "station_id": "EPWR_GND"
-                },
-                {
-                  "label": ["WR", "DEL"],
-                  "color": "taupe",
-                  "station_id": "EPWR_DEL"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["ZG", "TWR"],
-                  "color": "steel",
-                  "station_id": "EPZG_TWR"
-                }
-              ]
-            }
+            "label": ["DBF", "EPWW"],
+            "station_id": "EPWW_DBF"
           },
           {
-            "label": ["FMP"],
-            "color": "cadet",
-            "page": {
-              "rows": 5,
-              "keys": [
-                {
-                  "label": ["ESAA", "FMP"],
-                  "station_id": "ESAA_FMP"
-                },
-                {
-                  "label": ["EDUU", "FMP"]
-                },
-                {
-                  "label": ["EDWW", "FMP"],
-                  "station_id": "EDWW-FMP"
-                },
-                {
-                  "label": ["EDMM", "FMP"],
-                  "station_id": "EDMM-FMP"
-                },
-                {
-                  "label": ["LKAA", "FMP"]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EPWW", "FMP"],
-                  "color": "clay",
-                  "station_id": "EPWW_FMP"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["UMKK", "TMU"],
-                  "station_id": "UMKK_TMU"
-                },
-                {
-                  "label": ["EYVL", "FMP"]
-                },
-                {
-                  "label": ["UMMV", "FMP"]
-                },
-                {
-                  "label": ["UKR", "FMP"]
-                },
-                {
-                  "label": ["LZBB", "FMP"]
-                }
-              ]
-            }
+            "label": ["DBT", "EPWW"],
+            "station_id": "EPWW_DBT"
           },
           {
-            "label": ["FIS"],
-            "color": "cadet",
-            "page": {
-              "rows": 6,
-              "keys": [
-                {
-                  "label": []
-                },
-                {
-                  "label": ["PO N", "FIS"],
-                  "station_id": "EPPO_FIS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["PO S", "FIS"],
-                  "station_id": "EPPO_FIS_S"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["GD", "FIS"],
-                  "station_id": "EPGD_FIS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA W", "FIS"],
-                  "station_id": "EPWA_FIS_W"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK", "FIS"],
-                  "station_id": "EPKK_FIS"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA N", "FIS"],
-                  "station_id": "EPWA_FIS_N"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA C", "FIS"],
-                  "station_id": "EPWA_FIS_C"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["GD E", "FIS"],
-                  "station_id": "EPGD_FIS_E"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["WA E", "FIS"],
-                  "station_id": "EPWA_FIS_E"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["KK E", "FIS"],
-                  "station_id": "EPKK_FIS_E"
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["", ""]
-                },
-                {
-                  "label": []
-                },
-                {
-                  "label": ["EPBC", "BABICE", "INFO"],
-                  "station_id": "EPBC"
-                },
-                {
-                  "label": ["EPML", "MIELEC", "INFO"],
-                  "station_id": "EPML"
-                },
-                {
-                  "label": ["EPBK", "BIALY", "STOK"],
-                  "station_id": "EPBK"
-                },
-                {
-                  "label": ["EPBA", "BIELSKO"],
-                  "station_id": "EPBA"
-                },
-                {
-                  "label": ["EPOD", "DAJTKI"],
-                  "station_id": "EPOD"
-                },
-                {
-                  "label": ["EPGL", "GLIWICE"],
-                  "station_id": "EPGL"
-                },
-                {
-                  "label": ["EPGY", "GRADY"],
-                  "station_id": "EPGY"
-                },
-                {
-                  "label": ["EPJA", "JASTA", "RNIA"],
-                  "station_id": "EPJA"
-                },
-                {
-                  "label": ["EPKM", "KATOWICE"],
-                  "station_id": "EPKM"
-                },
-                {
-                  "label": ["EPKI", "KIKITY"],
-                  "station_id": "EPKI"
-                },
-                {
-                  "label": ["EPKR", "KROSNO"],
-                  "station_id": "EPKR"
-                },
-                {
-                  "label": ["EPKA", "MASLOW"],
-                  "station_id": "EPKA"
-                },
-                {
-                  "label": ["EPNT", "NOWY", "TARG"],
-                  "station_id": "EPNT"
-                },
-                {
-                  "label": ["EPKP", "POBIE", "DNIK"],
-                  "station_id": "EPKP"
-                },
-                {
-                  "label": ["EPPZ", "PRZAS", "NYSZ"],
-                  "station_id": "EPPZ"
-                },
-                {
-                  "label": ["EPZP", "PRZYLEP"],
-                  "station_id": "EPZP"
-                },
-                {
-                  "label": ["EPLR", "RADAWIEC"],
-                  "station_id": "EPLR"
-                },
-                {
-                  "label": ["EPZR", "ZAR"],
-                  "station_id": "EPZR"
-                }
-              ]
-            }
-          },
-          {
-            "label": []
-          },
-          {
-            "label": ["EPWW", "ALH"],
-            "color": "blush",
-            "station_id": "EPWW_ALH"
-          },
-          {
-            "label": ["EPWW", "ALL"],
-            "color": "blush",
-            "station_id": "EPWW_ALL"
-          },
-          {
-            "label": ["EPWW", "EFIR"],
-            "color": "blush",
-            "station_id": "EPWW_E"
-          },
-          {
-            "label": ["EPWW", "NFIR"],
+            "label": ["NFIR", "EPWW"],
             "color": "blush",
             "station_id": "EPWW_N"
           },
           {
-            "label": ["EPWW", "SFIR"],
+            "label": ["DT", "EPWW"],
+            "station_id": "EPWW_DT"
+          },
+          {
+            "label": ["DTC", "EPWW"],
+            "station_id": "EPWW_DTC"
+          },
+          {
+            "label": ["F", "EPWW"],
+            "station_id": "EPWW_F"
+          },
+          {
+            "label": ["FG", "EPWW"],
+            "station_id": "EPWW_FG"
+          },
+          {
+            "label": ["EFIR", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_E"
+          },
+          {
+            "label": ["G", "EPWW"],
+            "station_id": "EPWW_G"
+          },
+          {
+            "label": ["J", "EPWW"],
+            "station_id": "EPWW_J"
+          },
+          {
+            "label": ["JR", "EPWW"],
+            "station_id": "EPWW_JR"
+          },
+          {
+            "label": ["NE", "EPWW"],
+            "station_id": "EPWW_NE"
+          },
+          {
+            "label": ["SFIR", "EPWW"],
             "color": "blush",
             "station_id": "EPWW_S"
           },
           {
-            "label": []
-          },
-          {
-            "label": ["EPWW", "C"],
-            "station_id": "EPWW_C"
-          },
-          {
-            "label": ["EPWW", "D"],
-            "station_id": "EPWW_D"
-          },
-          {
-            "label": ["EPWW", "DBF"],
-            "station_id": "EPWW_DBF"
-          },
-          {
-            "label": ["EPWW", "DBT"],
-            "station_id": "EPWW_DBT"
-          },
-          {
-            "label": ["EPWW", "DT"],
-            "station_id": "EPWW_DT"
-          },
-          {
-            "label": ["EPWW", "DTC"],
-            "station_id": "EPWW_DTC"
-          },
-          {
-            "label": ["EPWW", "F"],
-            "station_id": "EPWW_F"
-          },
-          {
-            "label": ["EPWW", "FG"],
-            "station_id": "EPWW_FG"
-          },
-          {
-            "label": ["EPWW", "G"],
-            "station_id": "EPWW_G"
-          },
-          {
-            "label": ["EPWW", "J"],
-            "station_id": "EPWW_J"
-          },
-          {
-            "label": ["EPWW", "JR"],
-            "station_id": "EPWW_JR"
-          },
-          {
-            "label": ["EPWW", "NE"],
-            "station_id": "EPWW_NE"
-          },
-          {
-            "label": ["EPWW", "T"],
+            "label": ["T", "EPWW"],
             "station_id": "EPWW_TM"
           },
           {
-            "label": ["EPWW", "TCJ"],
+            "label": ["TCJ", "EPWW"],
             "station_id": "EPWW_TCJ"
           },
           {
@@ -2211,6 +277,40 @@
             "label": []
           },
           {
+            "label": ["ALL", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_ALL"
+          },
+          {
+            "label": ["ALH", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_ALH"
+          },
+          {
+            "label": ["FMP"],
+            "color": "clay",
+            "station_id": "EPWW_FMP"
+          },
+          {
+            "label": ["OAT", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_OAT"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["APP"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": []
+          },
+          {
             "label": []
           },
           {
@@ -2219,29 +319,37 @@
             "station_id": "EPPO_TMA_N"
           },
           {
-            "label": ["PO", "TWR"],
-            "color": "steel",
-            "station_id": "EPPO_TWR"
-          },
-          {
             "label": ["PO S", "APP"],
             "color": "snow",
             "station_id": "EPPO_TMA_S"
           },
           {
-            "label": ["WR", "TWR"],
-            "color": "steel",
-            "station_id": "EPWR_TWR"
+            "label": []
           },
           {
-            "label": ["KK", "APP"],
-            "color": "snow",
-            "station_id": "EPKK_TMA_W"
+            "label": []
           },
           {
-            "label": ["KT", "TWR"],
+            "label": ["SC", "TWR"],
             "color": "steel",
-            "station_id": "EPKT_TWR"
+            "station_id": "EPSC_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ZG", "TWR"],
+            "color": "steel",
+            "station_id": "EPZG_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
           },
           {
             "label": ["GD", "APP"],
@@ -2249,27 +357,35 @@
             "station_id": "EPGD_UTMA"
           },
           {
-            "label": ["GD L", "APP"],
-            "color": "snow",
-            "station_id": "EPGD_LTMA"
-          },
-          {
-            "label": ["GD", "TWR"],
+            "label": ["BY", "TWR"],
             "color": "steel",
-            "station_id": "EPGD_TWR"
+            "station_id": "EPBY_TWR"
           },
           {
             "label": []
           },
           {
-            "label": ["KK E", "APP"],
-            "color": "snow",
-            "station_id": "EPKK_TMA_E"
+            "label": ["LL", "TWR"],
+            "color": "steel",
+            "station_id": "EPLL_TWR"
           },
           {
-            "label": ["KK", "TWR"],
-            "color": "steel",
-            "station_id": "EPKK_TWR"
+            "label": ["KT", "DIR"],
+            "color": "snow",
+            "station_id": "EPKT_DIR"
+          },
+          {
+            "label": ["KK", "APP"],
+            "color": "snow",
+            "station_id": "EPKK_TMA_W"
+          },
+          {
+            "label": ["GD L", "APP"],
+            "color": "snow",
+            "station_id": "EPGD_LTMA"
+          },
+          {
+            "label": []
           },
           {
             "label": ["WA N", "APP"],
@@ -2277,19 +393,59 @@
             "station_id": "EPWA_TMA_N"
           },
           {
-            "label": ["WA", "APP"],
-            "color": "snow",
-            "station_id": "EPWA_TMA"
-          },
-          {
             "label": ["WA S", "APP"],
             "color": "snow",
             "station_id": "EPWA_TMA_S"
           },
           {
-            "label": ["WA ", "TWR"],
+            "label": ["KK", "DIR"],
+            "color": "snow",
+            "station_id": "EPKK_DIR"
+          },
+          {
+            "label": ["KK E", "APP"],
+            "color": "snow",
+            "station_id": "EPKK_TMA_E"
+          },
+          {
+            "label": ["SY", "TWR"],
             "color": "steel",
-            "station_id": "EPWA_TWR"
+            "station_id": "EPSY_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["WA", "APP"],
+            "color": "snow",
+            "station_id": "EPWA_TMA"
+          },
+          {
+            "label": ["RA", "TWR"],
+            "color": "steel",
+            "station_id": "EPRA_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["WA", "DIR"],
+            "color": "snow",
+            "station_id": "EPWA_DIR"
+          },
+          {
+            "label": ["LB", "TWR"],
+            "color": "steel",
+            "station_id": "EPLB_TWR"
           },
           {
             "label": ["KK RZ", "APP"],
@@ -2297,41 +453,558 @@
             "station_id": "EPRZ_TMA"
           },
           {
-            "label": ["RZ", "TWR"],
-            "color": "steel",
-            "station_id": "EPRZ_TWR"
+            "label": []
           }
         ]
       }
     },
     {
-      "label": ["OTHER"],
+      "label": ["TWR"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["SC", "TWR"],
+            "color": "steel",
+            "station_id": "EPSC_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LL", "TWR"],
+            "color": "steel",
+            "station_id": "EPLL_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LL", "DEL"],
+            "color": "taupe",
+            "station_id": "EPLL_DEL"
+          },
+          {
+            "label": ["GD", "TWR"],
+            "color": "steel",
+            "station_id": "EPGD_TWR"
+          },
+          {
+            "label": ["GD", "GND"],
+            "color": "umber",
+            "station_id": "EPGD_GND"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["RA", "TWR"],
+            "color": "steel",
+            "station_id": "EPRA_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["BY", "TWR"],
+            "color": "steel",
+            "station_id": "EPBY_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["LB", "TWR"],
+            "color": "steel",
+            "station_id": "EPLB_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["SY", "TWR"],
+            "color": "steel",
+            "station_id": "EPSY_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["WR", "TWR"],
+            "color": "steel",
+            "station_id": "EPWR_TWR"
+          },
+          {
+            "label": ["WR", "GND"],
+            "color": "umber",
+            "station_id": "EPWR_GND"
+          },
+          {
+            "label": ["WR", "DEL"],
+            "color": "taupe",
+            "station_id": "EPWR_DEL"
+          },
+          {
+            "label": ["PO", "TWR"],
+            "color": "steel",
+            "station_id": "EPPO_TWR"
+          },
+          {
+            "label": ["PO", "GND"],
+            "color": "umber",
+            "station_id": "EPPO_GND"
+          },
+          {
+            "label": ["PO", "DEL"],
+            "color": "taupe",
+            "station_id": "EPPO_DEL"
+          },
+          {
+            "label": ["KT", "TWR"],
+            "color": "steel",
+            "station_id": "EPKT_TWR"
+          },
+          {
+            "label": ["KT", "GND"],
+            "color": "umber",
+            "station_id": "EPKT_GND"
+          },
+          {
+            "label": ["KT", "DEL"],
+            "color": "taupe",
+            "station_id": "EPKT_DEL"
+          },
+          {
+            "label": ["ZG", "TWR"],
+            "color": "steel",
+            "station_id": "EPZG_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["KK", "TWR"],
+            "color": "steel",
+            "station_id": "EPKK_TWR"
+          },
+          {
+            "label": ["KK", "GND"],
+            "color": "umber",
+            "station_id": "EPKK_GND"
+          },
+          {
+            "label": ["KK", "DEL"],
+            "color": "taupe",
+            "station_id": "EPKK_DEL"
+          },
+          {
+            "label": ["WA", "TWR"],
+            "color": "steel",
+            "station_id": "EPWA_TWR"
+          },
+          {
+            "label": ["WA", "GND"],
+            "color": "umber",
+            "station_id": "EPWA_GND"
+          },
+          {
+            "label": ["WA", "DEL"],
+            "color": "taupe",
+            "station_id": "EPWA_DEL"
+          },
+          {
+            "label": ["RZ", "TWR"],
+            "color": "steel",
+            "station_id": "EPRZ_TWR"
+          },
+          {
+            "label": ["RZ", "GND"],
+            "color": "umber",
+            "station_id": "EPRZ_GND"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["MO", "TWR"],
+            "color": "steel",
+            "station_id": "EPMO_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["MO", "DEL"],
+            "color": "taupe",
+            "station_id": "EPMO_DEL"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["MIL"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["SN", "TWR"],
+            "color": "blush",
+            "station_id": "EPSN_TWR"
+          },
+          {
+            "label": ["SN", "APP"],
+            "color": "blush",
+            "station_id": "EPSN_APP"
+          },
+          {
+            "label": ["SN", "PAR"],
+            "color": "blush",
+            "station_id": "EPSN_PAR"
+          },
+          {
+            "label": ["KS", "TWR"],
+            "color": "blush",
+            "station_id": "EPKS"
+          },
+          {
+            "label": ["KS", "PAR"],
+            "color": "blush",
+            "station_id": "EPKS_PAR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["MI", "TWR"],
+            "color": "blush",
+            "station_id": "EPMI_TWR"
+          },
+          {
+            "label": ["MI", "APP"],
+            "color": "blush",
+            "station_id": "EPMI_APP"
+          },
+          {
+            "label": ["MI", "PAR"],
+            "color": "blush",
+            "station_id": "EPMI_PAR"
+          },
+          {
+            "label": ["PW", "TWR"],
+            "color": "blush",
+            "station_id": "EPPW_TWR"
+          },
+          {
+            "label": ["PW", "APP"],
+            "color": "blush",
+            "station_id": "EPPW_APP"
+          },
+          {
+            "label": ["PW", "PAR"],
+            "color": "blush",
+            "station_id": "EPPW_PAR"
+          },
+          {
+            "label": ["DA", "TWR"],
+            "color": "blush",
+            "station_id": "EPDA_TWR"
+          },
+          {
+            "label": ["DA", "APP"],
+            "color": "blush",
+            "station_id": "EPDA_APP"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["IR", "TWR"],
+            "color": "blush",
+            "station_id": "EPIR_TWR"
+          },
+          {
+            "label": ["IR", "APP"],
+            "color": "blush",
+            "station_id": "EPIR_APP"
+          },
+          {
+            "label": ["IR", "PAR"],
+            "color": "blush",
+            "station_id": "EPIR_PAR"
+          },
+          {
+            "label": ["CE", "TWR"],
+            "color": "blush",
+            "station_id": "EPCE_TWR"
+          },
+          {
+            "label": ["CE", "APP"],
+            "color": "blush",
+            "station_id": "EPCE_APP"
+          },
+          {
+            "label": ["CE", "PAR"],
+            "color": "blush",
+            "station_id": "EPCE_PAR"
+          },
+          {
+            "label": ["LY", "TWR"],
+            "color": "blush",
+            "station_id": "EPLY_TWR"
+          },
+          {
+            "label": ["LY", "APP"],
+            "color": "blush",
+            "station_id": "EPLY_APP"
+          },
+          {
+            "label": ["LY", "PAR"],
+            "color": "blush",
+            "station_id": "EPLY_PAR"
+          },
+          {
+            "label": ["OK", "TWR"],
+            "color": "blush",
+            "station_id": "EPOK_TWR"
+          },
+          {
+            "label": ["OK", "APP"],
+            "color": "blush",
+            "station_id": "EPOK_APP"
+          },
+          {
+            "label": ["OK", "PAR"],
+            "color": "blush",
+            "station_id": "EPOK_PAR"
+          },
+          {
+            "label": ["LK", "TWR"],
+            "color": "blush",
+            "station_id": "EPLK_TWR"
+          },
+          {
+            "label": ["LK", "APP"],
+            "color": "blush",
+            "station_id": "EPLK_APP"
+          },
+          {
+            "label": ["LK", "PAR"],
+            "color": "blush",
+            "station_id": "EPLK_PAR"
+          },
+          {
+            "label": ["PR", "TWR"],
+            "color": "blush",
+            "station_id": "EPPR_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["TM", "TWR"],
+            "color": "blush",
+            "station_id": "EPTM_TWR"
+          },
+          {
+            "label": ["TM", "APP"],
+            "color": "blush",
+            "station_id": "EPTM_APP"
+          },
+          {
+            "label": ["TM", "PAR"],
+            "color": "blush",
+            "station_id": "EPTM_PAR"
+          },
+          {
+            "label": ["MB", "TWR"],
+            "color": "blush",
+            "station_id": "EPMB_TWR"
+          },
+          {
+            "label": ["MB", "APP"],
+            "color": "blush",
+            "station_id": "EPMB_APP"
+          },
+          {
+            "label": ["MB", "PAR"],
+            "color": "blush",
+            "station_id": "EPMB_PAR"
+          },
+          {
+            "label": ["MM", "TWR"],
+            "color": "blush",
+            "station_id": "EPMM_TWR"
+          },
+          {
+            "label": ["MM", "APP"],
+            "color": "blush",
+            "station_id": "EPMM_APP"
+          },
+          {
+            "label": ["MM", "PAR"],
+            "color": "blush",
+            "station_id": "EPMM_PAR"
+          },
+          {
+            "label": ["OAT", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_OAT"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["DE", "TWR"],
+            "color": "blush",
+            "station_id": "EPDE_MCTR"
+          },
+          {
+            "label": ["DE", "APP"],
+            "color": "blush",
+            "station_id": "EPDE_MTMA"
+          },
+          {
+            "label": ["DE", "PAR"],
+            "color": "blush",
+            "station_id": "EPDE_PAR"
+          }
+        ]
+      }
+    },
+    {
+      "label": ["FIS"],
+      "page": {
+        "rows": 5,
+        "keys": [
+          {
+            "label": ["GD", "FIS"],
+            "color": "azure",
+            "station_id": "EPGD_FIS"
+          },
+          {
+            "label": ["PO N", "FIS"],
+            "color": "azure",
+            "station_id": "EPPO_FIS"
+          },
+          {
+            "label": ["PO S", "FIS"],
+            "color": "azure",
+            "station_id": "EPPO_FIS_S"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["GD E", "FIS"],
+            "color": "azure",
+            "station_id": "EPGD_FIS_E"
+          },
+          {
+            "label": ["WA W", "FIS"],
+            "color": "azure",
+            "station_id": "EPWA_FIS_W"
+          },
+          {
+            "label": ["KK", "FIS"],
+            "color": "azure",
+            "station_id": "EPKK_FIS"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["WA N", "FIS"],
+            "color": "azure",
+            "station_id": "EPWA_FIS_N"
+          },
+          {
+            "label": ["WA C", "FIS"],
+            "color": "azure",
+            "station_id": "EPWA_FIS_C"
+          },
+          {
+            "label": ["WA E", "FIS"],
+            "color": "azure",
+            "station_id": "EPWA_FIS_E"
+          },
+          {
+            "label": ["KK E", "FIS"],
+            "color": "azure",
+            "station_id": "EPKK_FIS_E"
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ZAGR"],
       "page": {
         "rows": 6,
         "keys": [
           {
             "label": ["EDUU", "OSE2", "+365"],
-            "color": "taupe",
+            "color": "lavender",
             "station_id": "EDUU-OSE22"
           },
           {
             "label": ["EDUU", "OSE1", "285-365"],
-            "color": "taupe",
+            "color": "lavender",
             "station_id": "EDUU-OSE12"
           },
           {
             "label": ["EDUU", "HVL2", "+365"],
-            "color": "taupe",
+            "color": "lavender",
             "station_id": "EDUU-HVL22"
           },
           {
             "label": ["EDUU", "HVL1", "285-365"],
-            "color": "taupe",
+            "color": "lavender",
             "station_id": "EDUU-HVL12"
           },
           {
             "label": ["EDUU", "SPE1", "+315"],
-            "color": "taupe",
+            "color": "lavender",
             "station_id": "EDUU-SPE"
           },
           {
@@ -2342,21 +1015,26 @@
               "keys": [
                 {
                   "label": ["ESAA", "FMP"],
-                  "station_id": "ESAA_FMP"
+                  "station_id": "ESAA_FMP",
+                  "color": "clay"
                 },
                 {
-                  "label": ["EDUU", "FMP"]
+                  "label": ["EDUU", "FMP"],
+                  "color": "clay"
                 },
                 {
                   "label": ["EDWW", "FMP"],
-                  "station_id": "EDWW-FMP"
+                  "station_id": "EDWW-FMP",
+                  "color": "clay"
                 },
                 {
                   "label": ["EDMM", "FMP"],
-                  "station_id": "EDMM-FMP"
+                  "station_id": "EDMM-FMP",
+                  "color": "clay"
                 },
                 {
-                  "label": ["LKAA", "FMP"]
+                  "label": ["LKAA", "FMP"],
+                  "color": "clay"
                 },
                 {
                   "label": []
@@ -2377,36 +1055,41 @@
                 },
                 {
                   "label": ["UMKK", "TMU"],
-                  "station_id": "UMKK_TMU"
+                  "station_id": "UMKK_TMU",
+                  "color": "lavender"
                 },
                 {
-                  "label": ["EYVL", "FMP"]
+                  "label": ["EYVL", "FMP"],
+                  "color": "clay"
                 },
                 {
-                  "label": ["UMMV", "FMP"]
+                  "label": ["UMMV", "FMP"],
+                  "color": "clay"
                 },
                 {
-                  "label": ["UKR", "FMP"]
+                  "label": ["UKR", "FMP"],
+                  "color": "clay"
                 },
                 {
-                  "label": ["LZBB", "FMP"]
+                  "label": ["LZBB", "FMP"],
+                  "color": "clay"
                 }
               ]
             }
           },
           {
             "label": ["EDWW", "MRZ"],
-            "color": "steel",
+            "color": "lavender",
             "station_id": "EDWW-MRZ"
           },
           {
             "label": ["EDWW", "MAR"],
-            "color": "steel",
+            "color": "lavender",
             "station_id": "EDWW-MAR"
           },
           {
             "label": ["EDWW", "FLG"],
-            "color": "steel",
+            "color": "lavender",
             "station_id": "EDWW-FLG"
           },
           {
@@ -2417,11 +1100,13 @@
               "keys": [
                 {
                   "label": ["EDDB", "N APP", "-135"],
-                  "station_id": "EDWW-DBAN"
+                  "station_id": "EDWW-DBAN",
+                  "color": "lavender"
                 },
                 {
                   "label": ["EDDB", "S APP", "-135"],
-                  "station_id": "EDWW-DBAS"
+                  "station_id": "EDWW-DBAS",
+                  "color": "lavender"
                 },
                 {
                   "label": []
@@ -2437,11 +1122,13 @@
                 },
                 {
                   "label": ["EDDB", "N DEP", "-165"],
-                  "station_id": "EDWW-DBDN"
+                  "station_id": "EDWW-DBDN",
+                  "color": "lavender"
                 },
                 {
                   "label": ["EDDB", "S DEP", "-165"],
-                  "station_id": "EDWW-DBDS"
+                  "station_id": "EDWW-DBDS",
+                  "color": "lavender"
                 },
                 {
                   "label": []
@@ -2460,12 +1147,12 @@
           },
           {
             "label": ["EDMM", "MEI", ""],
-            "color": "lagoon",
+            "color": "lavender",
             "station_id": "EDMM-MEI"
           },
           {
             "label": ["EDMM", "SAS", "-165"],
-            "color": "lagoon",
+            "color": "lavender",
             "station_id": "EDMM-SAS"
           },
           {
@@ -2482,27 +1169,27 @@
           },
           {
             "label": ["LKAA N", "", "+305"],
-            "color": "blush",
+            "color": "lavender",
             "station_id": "LKAA NU"
           },
           {
             "label": ["LKAA N", "", "-305"],
-            "color": "blush",
+            "color": "lavender",
             "station_id": "LKAA NL"
           },
           {
             "label": ["ESMM 9", "", "+365"],
-            "color": "lilac",
+            "color": "lavender",
             "station_id": "ESMM_9"
           },
           {
             "label": ["ESMM 8", "", "-365"],
-            "color": "lilac",
+            "color": "lavender",
             "station_id": "ESMM_8"
           },
           {
             "label": ["ESMM L", "", "-195"],
-            "color": "lilac",
+            "color": "lavender",
             "station_id": "ESMM_L"
           },
           {
@@ -2510,22 +1197,22 @@
           },
           {
             "label": ["LKAA S", "", "+305"],
-            "color": "blush",
+            "color": "lavender",
             "station_id": "LKAA SU"
           },
           {
             "label": ["LKAA S", "", "-305"],
-            "color": "blush",
+            "color": "lavender",
             "station_id": "LKAA SL"
           },
           {
             "label": ["ESMM 6", "", "+365"],
-            "color": "lilac",
+            "color": "lavender",
             "station_id": "ESMM_6"
           },
           {
             "label": ["ESMM 7", "", "-365"],
-            "color": "lilac",
+            "color": "lavender",
             "station_id": "ESMM_7"
           },
           {
@@ -2536,7 +1223,7 @@
           },
           {
             "label": ["LKMT", "APP", "-125"],
-            "color": "blush",
+            "color": "lavender",
             "station_id": "LKAA MT"
           },
           {
@@ -2563,56 +1250,62 @@
           },
           {
             "label": ["LZTT", "TWR", "-135"],
-            "color": "clay",
+            "color": "lavender",
             "station_id": "LZTT_TWR"
           },
           {
             "label": ["EYVL U", "", "+365"],
-            "color": "mint",
+            "color": "lavender",
             "station_id": "EYVL-U"
           },
           {
             "label": ["EYVL M", "", "335-365"],
-            "color": "mint",
+            "color": "lavender",
             "station_id": "EYVL-M"
           },
           {
             "label": ["EYVL L", "", "255-335"],
-            "color": "mint",
+            "color": "lavender",
             "station_id": "EYVL-L"
           },
           {
             "label": ["EYVL E", "", "-255"],
-            "color": "mint",
+            "color": "lavender",
             "station_id": "EYVL-E"
           },
           {
             "label": ["LZBB U", "", "+305"],
-            "color": "clay",
+            "color": "lavender",
             "station_id": "LZBB_CENTER_1U"
           },
           {
             "label": ["LZBB", "", "-305"],
-            "color": "clay",
+            "color": "lavender",
             "station_id": "LZBB_CENTER_0L"
           },
           {
-            "label": ["UMMV N"]
+            "label": ["UMMV N"],
+            "color": "lavender"
           },
           {
-            "label": ["UMMV W"]
+            "label": ["UMMV W"],
+            "color": "lavender"
           },
           {
-            "label": ["UMMV"]
+            "label": ["UMMV"],
+            "color": "lavender"
           },
           {
-            "label": [""]
+            "label": [""],
+            "color": "lavender"
           },
           {
-            "label": ["UKR"]
+            "label": ["UKR"],
+            "color": "lavender"
           },
           {
-            "label": ["UKLV"]
+            "label": ["UKLV"],
+            "color": "lavender"
           }
         ]
       }
