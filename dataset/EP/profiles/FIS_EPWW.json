@@ -4,75 +4,45 @@
   "view": "split",
   "tabs": [
     {
-      "label": [
-        "POZNAN"
-      ],
+      "label": ["POZNAN"],
       "page": {
         "rows": 6,
         "keys": [
           {
-            "label": [
-              "PO N",
-              "FIS"
-            ],
+            "label": ["PO N", "FIS"],
             "color": "lagoon",
             "station_id": "EPPO_FIS"
           },
           {
-            "label": [
-              "EPMY",
-              "GIZYN"
-            ],
+            "label": ["EPMY", "GIZYN"],
             "station_id": "EPMY"
           },
           {
-            "label": [
-              "EPPB",
-              "BEDNARY"
-            ],
+            "label": ["EPPB", "BEDNARY"],
             "station_id": "EPPB"
           },
           {
-            "label": [
-              "EPPG",
-              "KAKOLEWO"
-            ],
+            "label": ["EPPG", "KAKOLEWO"],
             "station_id": "EPPG"
           },
           {
-            "label": [
-              "EPPI",
-              "PILA"
-            ],
+            "label": ["EPPI", "PILA"],
             "station_id": "EPPI"
           },
           {
-            "label": [
-              "EPPK",
-              "KOBYL",
-              "NICA"
-            ],
+            "label": ["EPPK", "KOBYL", "NICA"],
             "station_id": "EPPK"
           },
           {
-            "label": [
-              "EPSD",
-              "SZCZECIN"
-            ],
+            "label": ["EPSD", "SZCZECIN"],
             "station_id": "EPSD"
           },
           {
-            "label": [
-              "EPZE",
-              "ZERNIKI"
-            ],
+            "label": ["EPZE", "ZERNIKI"],
             "station_id": "EPZE"
           },
           {
-            "label": [
-              "EPZP",
-              "PRZYLEP"
-            ],
+            "label": ["EPZP", "PRZYLEP"],
             "station_id": "EPZP"
           },
           {
@@ -85,84 +55,48 @@
             "label": []
           },
           {
-            "label": [
-              "PO S",
-              "FIS"
-            ],
+            "label": ["PO S", "FIS"],
             "color": "lagoon",
             "station_id": "EPPO_FIS_S"
           },
           {
-            "label": [
-              "EPJG",
-              "JELENIA",
-              "GORA"
-            ],
+            "label": ["EPJG", "JELENIA", "GORA"],
             "station_id": "EPJG"
           },
           {
-            "label": [
-              "EPJS",
-              "JEZOW"
-            ],
+            "label": ["EPJS", "JEZOW"],
             "station_id": "EPJS"
           },
           {
-            "label": [
-              "EPKN",
-              "KAMIEN"
-            ],
+            "label": ["EPKN", "KAMIEN"],
             "station_id": "EPKN"
           },
           {
-            "label": [
-              "EPLS",
-              "LESZNO"
-            ],
+            "label": ["EPLS", "LESZNO"],
             "station_id": "EPLS"
           },
           {
-            "label": [
-              "EPLU",
-              "LUBIN"
-            ],
+            "label": ["EPLU", "LUBIN"],
             "station_id": "EPLU"
           },
           {
-            "label": [
-              "EPMR",
-              "MIROSLA",
-              "WICE"
-            ],
+            "label": ["EPMR", "MIROSLA", "WICE"],
             "station_id": "EPMR"
           },
           {
-            "label": [
-              "EPOM",
-              "MICHAL",
-              "KOW"
-            ],
+            "label": ["EPOM", "MICHAL", "KOW"],
             "station_id": "EPOM"
           },
           {
-            "label": [
-              "EPOP",
-              "OPOLE"
-            ],
+            "label": ["EPOP", "OPOLE"],
             "station_id": "EPOP"
           },
           {
-            "label": [
-              "EPSS",
-              "SWIDNICA"
-            ],
+            "label": ["EPSS", "SWIDNICA"],
             "station_id": "EPSS"
           },
           {
-            "label": [
-              "EPWS",
-              "SZYMANOW"
-            ],
+            "label": ["EPWS", "SZYMANOW"],
             "station_id": "EPWS"
           },
           {
@@ -172,116 +106,69 @@
       }
     },
     {
-      "label": [
-        "GDANSK"
-      ],
+      "label": ["GDANSK"],
       "page": {
         "rows": 6,
         "keys": [
           {
-            "label": [
-              "GD",
-              "FIS"
-            ],
+            "label": ["GD", "FIS"],
             "color": "lagoon",
             "station_id": "EPGD_FIS"
           },
           {
-            "label": [
-              "EPBO",
-              "BORSK"
-            ],
+            "label": ["EPBO", "BORSK"],
             "station_id": "EPBO"
           },
           {
-            "label": [
-              "EPGI",
-              "LISIE",
-              "KATY"
-            ],
+            "label": ["EPGI", "LISIE", "KATY"],
             "station_id": "EPGI"
           },
           {
-            "label": [
-              "EPIN",
-              "INOWRO",
-              "CLAW"
-            ],
+            "label": ["EPIN", "INOWRO", "CLAW"],
             "station_id": "EPIN"
           },
           {
-            "label": [
-              "EPKG",
-              "BAGICZ"
-            ],
+            "label": ["EPKG", "BAGICZ"],
             "station_id": "EPKG"
           },
           {
-            "label": [
-              "EPKO",
-              "KORNE"
-            ],
+            "label": ["EPKO", "KORNE"],
             "station_id": "EPKO"
           },
           {
-            "label": [
-              "EPLI",
-              "LINOWIEC"
-            ],
+            "label": ["EPLI", "LINOWIEC"],
             "station_id": "EPLI"
           },
           {
-            "label": [
-              "EPSK",
-              "KREPA"
-            ],
+            "label": ["EPSK", "KREPA"],
             "station_id": "EPSK"
           },
           {
-            "label": [
-              "EPTO",
-              "TORUN"
-            ],
+            "label": ["EPTO", "TORUN"],
             "station_id": "EPTO"
           },
           {
-            "label": [
-              "EPWK",
-              "KRUSZYN"
-            ],
+            "label": ["EPWK", "KRUSZYN"],
             "station_id": "EPWK"
           },
           {
-            "label": [
-              "EPWT",
-              "WATOROWO"
-            ],
+            "label": ["EPWT", "WATOROWO"],
             "station_id": "EPWT"
           },
           {
             "label": []
           },
           {
-            "label": [
-              "GD E",
-              "FIS"
-            ],
+            "label": ["GD E", "FIS"],
             "color": "lagoon",
             "station_id": "EPGD_FIS_E"
           },
           {
-            "label": [
-              "EPEL",
-              "ELBLAG"
-            ],
+            "label": ["EPEL", "ELBLAG"],
             "station_id": "EPEL"
           },
           {
-            "label": [
-              "EPJA",
-              "JASTA",
-              "RNIA"
-            ],
+            "label": ["EPJA", "JASTA", "RNIA"],
             "station_id": "EPJA"
           },
           {
@@ -297,122 +184,73 @@
       }
     },
     {
-      "label": [
-        "WARSZAWA"
-      ],
+      "label": ["WARSZAWA"],
       "page": {
         "rows": 6,
         "keys": [
           {
-            "label": [
-              "WA N",
-              "FIS"
-            ],
+            "label": ["WA N", "FIS"],
             "color": "lagoon",
             "station_id": "EPWA_FIS_N"
           },
           {
-            "label": [
-              "EPBK",
-              "BIALY",
-              "STOK"
-            ],
+            "label": ["EPBK", "BIALY", "STOK"],
             "station_id": "EPBK"
           },
           {
-            "label": [
-              "EPGE",
-              "GIZE"
-            ],
+            "label": ["EPGE", "GIZE"],
             "station_id": "EPGE"
           },
           {
-            "label": [
-              "EPGY",
-              "GRADY"
-            ],
+            "label": ["EPGY", "GRADY"],
             "station_id": "EPGY"
           },
           {
-            "label": [
-              "EPKE",
-              "KETRZYN"
-            ],
+            "label": ["EPKE", "KETRZYN"],
             "station_id": "EPKE"
           },
           {
-            "label": [
-              "EPKI",
-              "KIKITY"
-            ],
+            "label": ["EPKI", "KIKITY"],
             "station_id": "EPKI"
           },
           {
-            "label": [
-              "EPOD",
-              "DAJTKI"
-            ],
+            "label": ["EPOD", "DAJTKI"],
             "station_id": "EPOD"
           },
           {
-            "label": [
-              "EPPZ",
-              "PRZAS",
-              "NYSZ"
-            ],
+            "label": ["EPPZ", "PRZAS", "NYSZ"],
             "station_id": "EPPZ"
           },
           {
-            "label": [
-              "EPRD",
-              "RADZIEJE"
-            ],
+            "label": ["EPRD", "RADZIEJE"],
             "station_id": "EPRD"
           },
           {
-            "label": [
-              "EPSU",
-              "SUWALKI"
-            ],
+            "label": ["EPSU", "SUWALKI"],
             "station_id": "EPSU"
           },
           {
-            "label": [
-              "EPZW",
-              "ZAWISZYN"
-            ],
+            "label": ["EPZW", "ZAWISZYN"],
             "station_id": "EPZW"
           },
           {
             "label": []
           },
           {
-            "label": [
-              "WA W",
-              "FIS"
-            ],
+            "label": ["WA W", "FIS"],
             "color": "lagoon",
             "station_id": "EPWA_FIS_W"
           },
           {
-            "label": [
-              "EPMX",
-              "MILEWO"
-            ],
+            "label": ["EPMX", "MILEWO"],
             "station_id": "EPMX"
           },
           {
-            "label": [
-              "EPPL",
-              "PLOCK"
-            ],
+            "label": ["EPPL", "PLOCK"],
             "station_id": "EPPL"
           },
           {
-            "label": [
-              "EPPT",
-              "PIOTRKOW"
-            ],
+            "label": ["EPPT", "PIOTRKOW"],
             "station_id": "EPPT"
           },
           {
@@ -422,33 +260,20 @@
             "label": []
           },
           {
-            "label": [
-              "WA C",
-              "FIS"
-            ],
+            "label": ["WA C", "FIS"],
             "color": "lagoon",
             "station_id": "EPWA_FIS_C"
           },
           {
-            "label": [
-              "EPBC",
-              "BABICE",
-              "INFO"
-            ],
+            "label": ["EPBC", "BABICE", "INFO"],
             "station_id": "EPBC"
           },
           {
-            "label": [
-              "EPNC",
-              "CHRCYNNO"
-            ],
+            "label": ["EPNC", "CHRCYNNO"],
             "station_id": "EPNC"
           },
           {
-            "label": [
-              "EPRP",
-              "PIASTOW"
-            ],
+            "label": ["EPRP", "PIASTOW"],
             "station_id": "EPRP"
           },
           {
@@ -458,40 +283,24 @@
             "label": []
           },
           {
-            "label": [
-              "WA E",
-              "FIS"
-            ],
+            "label": ["WA E", "FIS"],
             "color": "lagoon",
             "station_id": "EPWA_FIS_E"
           },
           {
-            "label": [
-              "EPCD",
-              "DEPUL",
-              "TYCZE"
-            ],
+            "label": ["EPCD", "DEPUL", "TYCZE"],
             "station_id": "EPCD"
           },
           {
-            "label": [
-              "EPLR",
-              "RADAWIEC"
-            ],
+            "label": ["EPLR", "RADAWIEC"],
             "station_id": "EPLR"
           },
           {
-            "label": [
-              "EPSL",
-              "SWIDNIK"
-            ],
+            "label": ["EPSL", "SWIDNIK"],
             "station_id": "EPSL"
           },
           {
-            "label": [
-              "EPZA",
-              "ZAMOSC"
-            ],
+            "label": ["EPZA", "ZAMOSC"],
             "station_id": "EPZA"
           },
           {
@@ -501,148 +310,86 @@
       }
     },
     {
-      "label": [
-        "KRAKOW"
-      ],
+      "label": ["KRAKOW"],
       "page": {
         "rows": 6,
         "keys": [
           {
-            "label": [
-              "KK",
-              "FIS"
-            ],
+            "label": ["KK", "FIS"],
             "color": "lagoon",
             "station_id": "EPKK_FIS"
           },
           {
-            "label": [
-              "EPBA",
-              "BIELSKO"
-            ],
+            "label": ["EPBA", "BIELSKO"],
             "station_id": "EPBA"
           },
           {
-            "label": [
-              "EPGL",
-              "GLIWICE"
-            ],
+            "label": ["EPGL", "GLIWICE"],
             "station_id": "EPGL"
           },
           {
-            "label": [
-              "EPKC",
-              "CZYZYNY"
-            ],
+            "label": ["EPKC", "CZYZYNY"],
             "station_id": "EPKC"
           },
           {
-            "label": [
-              "EPKM",
-              "KATOWICE"
-            ],
+            "label": ["EPKM", "KATOWICE"],
             "station_id": "EPKM"
           },
           {
-            "label": [
-              "EPKP",
-              "POBIE",
-              "DNIK"
-            ],
+            "label": ["EPKP", "POBIE", "DNIK"],
             "station_id": "EPKP"
           },
           {
-            "label": [
-              "EPKW",
-              "KANIOW"
-            ],
+            "label": ["EPKW", "KANIOW"],
             "station_id": "EPKW"
           },
           {
-            "label": [
-              "EPNL",
-              "LOSOSINA"
-            ],
+            "label": ["EPNL", "LOSOSINA"],
             "station_id": "EPNL"
           },
           {
-            "label": [
-              "EPNT",
-              "NOWY",
-              "TARG"
-            ],
+            "label": ["EPNT", "NOWY", "TARG"],
             "station_id": "EPNT"
           },
           {
-            "label": [
-              "EPRG",
-              "RYBNIK"
-            ],
+            "label": ["EPRG", "RYBNIK"],
             "station_id": "EPRG"
           },
           {
-            "label": [
-              "EPRU",
-              "RUDNIKI"
-            ],
+            "label": ["EPRU", "RUDNIKI"],
             "station_id": "EPRU"
           },
           {
-            "label": [
-              "EPZR",
-              "ZAR"
-            ],
+            "label": ["EPZR", "ZAR"],
             "station_id": "EPZR"
           },
           {
-            "label": [
-              "KK E",
-              "FIS"
-            ],
+            "label": ["KK E", "FIS"],
             "color": "lagoon",
             "station_id": "EPKK_FIS_E"
           },
           {
-            "label": [
-              "EPAR",
-              "ARLAMOW"
-            ],
+            "label": ["EPAR", "ARLAMOW"],
             "station_id": "EPAR"
           },
           {
-            "label": [
-              "EPKA",
-              "MASLOW"
-            ],
+            "label": ["EPKA", "MASLOW"],
             "station_id": "EPKA"
           },
           {
-            "label": [
-              "EPKR",
-              "KROSNO"
-            ],
+            "label": ["EPKR", "KROSNO"],
             "station_id": "EPKR"
           },
           {
-            "label": [
-              "EPML",
-              "MIELEC",
-              "INFO"
-            ],
+            "label": ["EPML", "MIELEC", "INFO"],
             "station_id": "EPML"
           },
           {
-            "label": [
-              "EPRJ",
-              "JASIONKA"
-            ],
+            "label": ["EPRJ", "JASIONKA"],
             "station_id": "EPRJ"
           },
           {
-            "label": [
-              "EPST",
-              "TURBIA"
-            ],
+            "label": ["EPST", "TURBIA"],
             "station_id": "EPST"
           },
           {
