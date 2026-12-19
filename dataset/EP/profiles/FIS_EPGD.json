@@ -1,0 +1,789 @@
+{
+  "id": "FIS_EPGD",
+  "type": "Tabbed",
+  "view": "split",
+  "mixed_view_phone_columns": 5,
+  "tabs": [
+    {
+      "label": ["GDANSK"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["ESMM 8", "-365"],
+            "color": "lavender",
+            "station_id": "ESMM_8"
+          },
+          {
+            "label": ["GD", "FIS"],
+            "color": "azure",
+            "station_id": "EPGD_FIS"
+          },
+          {
+            "label": ["GD E", "FIS"],
+            "color": "azure",
+            "station_id": "EPGD_FIS_E"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ESMM L", "-195"],
+            "color": "lavender",
+            "station_id": "ESMM_L"
+          },
+          {
+            "label": ["PO N", "FIS"],
+            "color": "azure",
+            "station_id": "EPPO_FIS"
+          },
+          {
+            "label": ["WA N", "FIS"],
+            "color": "azure",
+            "station_id": "EPWA_FIS_N"
+          },
+          {
+            "label": ["WA W", "FIS"],
+            "color": "azure",
+            "station_id": "EPWA_FIS_W"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["ESMM 7", "-365"],
+            "color": "lavender",
+            "station_id": "ESMM_7"
+          },
+          {
+            "label": ["GD", "APP"],
+            "color": "snow",
+            "station_id": "EPGD_UTMA"
+          },
+          {
+            "label": ["GD L", "APP"],
+            "color": "snow",
+            "station_id": "EPGD_LTMA"
+          },
+          {
+            "label": ["PO N", "APP"],
+            "color": "snow",
+            "station_id": "EPPO_TMA_N"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["UMKK", "APP", "-265"],
+            "color": "lavender",
+            "station_id": "UMKK_APP"
+          },
+          {
+            "label": ["GD", "TWR"],
+            "color": "steel",
+            "station_id": "EPGD_TWR"
+          },
+          {
+            "label": ["BY", "TWR"],
+            "color": "steel",
+            "station_id": "EPBY_TWR"
+          },
+          {
+            "label": ["SY", "TWR"],
+            "color": "steel",
+            "station_id": "EPSY_TWR"
+          },
+          {
+            "label": ["SC", "TWR"],
+            "color": "steel",
+            "station_id": "EPSC_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["UMKK", "ACC"],
+            "color": "lavender",
+            "station_id": "UMKK_ACC"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["OAT", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_OAT"
+          }
+        ]
+      }
+    },
+    {
+      "label": ["LOTNISKA"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["GD", "FIS"],
+            "color": "azure",
+            "station_id": "EPGD_FIS"
+          },
+          {
+            "label": ["EPSK", "KREPA"],
+            "station_id": "EPSK"
+          },
+          {
+            "label": ["EPKG", "BAGICZ"],
+            "station_id": "EPKG"
+          },
+          {
+            "label": ["EPKO", "KORNE"],
+            "station_id": "EPKO"
+          },
+          {
+            "label": ["EPBO", "BORSK"],
+            "station_id": "EPBO"
+          },
+          {
+            "label": ["EPLI", "LINOWIEC"],
+            "station_id": "EPLI"
+          },
+          {
+            "label": ["EPGI", "LISIE", "KATY"],
+            "station_id": "EPGI"
+          },
+          {
+            "label": ["EPWT", "WATOROWO"],
+            "station_id": "EPWT"
+          },
+          {
+            "label": ["EPTO", "TORUN"],
+            "station_id": "EPTO"
+          },
+          {
+            "label": ["EPIN", "INOWRO", "CLAW"],
+            "station_id": "EPIN"
+          },
+          {
+            "label": ["EPWK", "KRUSZYN"],
+            "station_id": "EPWK"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["GD E", "FIS"],
+            "color": "azure",
+            "station_id": "EPGD_FIS_E"
+          },
+          {
+            "label": ["EPJA", "JASTA", "RNIA"],
+            "station_id": "EPJA"
+          },
+          {
+            "label": ["EPEL", "ELBLAG"],
+            "station_id": "EPEL"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          }
+        ]
+      }
+    },
+    {
+      "label": ["ACC"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["B", "H"],
+            "color": "lilac",
+            "station_id": "EPWWB_HIGH"
+          },
+          {
+            "label": ["B", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWB_MID"
+          },
+          {
+            "label": ["B", "L"],
+            "color": "mint",
+            "station_id": "EPWWB_LOW"
+          },
+          {
+            "label": ["D", "H"],
+            "color": "lilac",
+            "station_id": "EPWWD_HIGH"
+          },
+          {
+            "label": ["D", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWD_MID"
+          },
+          {
+            "label": ["D", "L"],
+            "color": "mint",
+            "station_id": "EPWWD_LOW"
+          },
+          {
+            "label": ["F", "H"],
+            "color": "lilac",
+            "station_id": "EPWWF_HIGH"
+          },
+          {
+            "label": ["F", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWF_MID"
+          },
+          {
+            "label": ["F", "L"],
+            "color": "mint",
+            "station_id": "EPWWF_LOW"
+          },
+          {
+            "label": ["T", "H"],
+            "color": "lilac",
+            "station_id": "EPWWT_HIGH"
+          },
+          {
+            "label": ["T", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWT_MID"
+          },
+          {
+            "label": ["T", "L"],
+            "color": "mint",
+            "station_id": "EPWWT_LOW"
+          },
+          {
+            "label": ["G", "H"],
+            "color": "lilac",
+            "station_id": "EPWWG_HIGH"
+          },
+          {
+            "label": ["G", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWG_MID"
+          },
+          {
+            "label": ["G", "L"],
+            "color": "mint",
+            "station_id": "EPWWG_LOW"
+          },
+          {
+            "label": ["C", "H"],
+            "color": "lilac",
+            "station_id": "EPWWC_HIGH"
+          },
+          {
+            "label": ["C", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWC_MID"
+          },
+          {
+            "label": ["C", "L"],
+            "color": "mint",
+            "station_id": "EPWWC_LOW"
+          },
+          {
+            "label": ["N", "H"],
+            "color": "lilac",
+            "station_id": "EPWWN_HIGH"
+          },
+          {
+            "label": ["N", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWN_MID"
+          },
+          {
+            "label": ["N", "L"],
+            "color": "mint",
+            "station_id": "EPWWN_LOW"
+          },
+          {
+            "label": ["J", "H"],
+            "color": "lilac",
+            "station_id": "EPWWJ_HIGH"
+          },
+          {
+            "label": ["J", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWJ_MID"
+          },
+          {
+            "label": ["J", "L"],
+            "color": "mint",
+            "station_id": "EPWWJ_LOW"
+          },
+          {
+            "label": ["E", "H"],
+            "color": "lilac",
+            "station_id": "EPWWE_HIGH"
+          },
+          {
+            "label": ["E", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWE_MID"
+          },
+          {
+            "label": ["E", "L"],
+            "color": "mint",
+            "station_id": "EPWWE_LOW"
+          },
+          {
+            "label": ["R", "H"],
+            "color": "lilac",
+            "station_id": "EPWWR_HIGH"
+          },
+          {
+            "label": ["R", "M"],
+            "color": "lagoon",
+            "station_id": "EPWWR_MID"
+          },
+          {
+            "label": ["R", "L"],
+            "color": "mint",
+            "station_id": "EPWWR_LOW"
+          }
+        ]
+      }
+    },
+    {
+      "label": ["APP"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["WA", "APP"],
+            "color": "snow",
+            "station_id": "EPWA_TMA"
+          },
+          {
+            "label": ["WA N", "APP"],
+            "color": "snow",
+            "station_id": "EPWA_TMA_N"
+          },
+          {
+            "label": ["WA S", "APP"],
+            "color": "snow",
+            "station_id": "EPWA_TMA_S"
+          },
+          {
+            "label": ["WA", "DIR"],
+            "color": "snow",
+            "station_id": "EPWA_DIR"
+          },
+          {
+            "label": ["LL", "TWR"],
+            "color": "steel",
+            "station_id": "EPLL_TWR"
+          },
+          {
+            "label": ["RA", "TWR"],
+            "color": "steel",
+            "station_id": "EPRA_TWR"
+          },
+          {
+            "label": ["KK", "APP"],
+            "color": "snow",
+            "station_id": "EPKK_TMA_W"
+          },
+          {
+            "label": ["KK E", "APP"],
+            "color": "snow",
+            "station_id": "EPKK_TMA_E"
+          },
+          {
+            "label": ["KK", "DIR"],
+            "color": "snow",
+            "station_id": "EPKK_DIR"
+          },
+          {
+            "label": ["KT", "DIR"],
+            "color": "snow",
+            "station_id": "EPKT_DIR"
+          },
+          {
+            "label": ["KK RZ", "APP"],
+            "color": "snow",
+            "station_id": "EPRZ_TMA"
+          },
+          {
+            "label": ["LB", "TWR"],
+            "color": "steel",
+            "station_id": "EPLB_TWR"
+          },
+          {
+            "label": ["PO N", "APP"],
+            "color": "snow",
+            "station_id": "EPPO_TMA_N"
+          },
+          {
+            "label": ["PO S", "APP"],
+            "color": "snow",
+            "station_id": "EPPO_TMA_S"
+          },
+          {
+            "label": ["ZG", "TWR"],
+            "color": "steel",
+            "station_id": "EPZG_TWR"
+          },
+          {
+            "label": ["SC", "TWR"],
+            "color": "steel",
+            "station_id": "EPSC_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["GD", "APP"],
+            "color": "snow",
+            "station_id": "EPGD_UTMA"
+          },
+          {
+            "label": ["GD L", "APP"],
+            "color": "snow",
+            "station_id": "EPGD_LTMA"
+          },
+          {
+            "label": ["BY", "TWR"],
+            "color": "steel",
+            "station_id": "EPBY_TWR"
+          },
+          {
+            "label": ["SY", "TWR"],
+            "color": "steel",
+            "station_id": "EPSY_TWR"
+          },
+          {
+            "label": []
+          },
+          {
+            "label": []
+          },
+          {
+            "label": ["WA", "TWR"],
+            "color": "steel",
+            "station_id": "EPWA_TWR"
+          },
+          {
+            "label": ["KK", "TWR"],
+            "color": "steel",
+            "station_id": "EPKK_TWR"
+          },
+          {
+            "label": ["KT", "TWR"],
+            "color": "steel",
+            "station_id": "EPKT_TWR"
+          },
+          {
+            "label": ["PO", "TWR"],
+            "color": "steel",
+            "station_id": "EPPO_TWR"
+          },
+          {
+            "label": ["WR", "TWR"],
+            "color": "steel",
+            "station_id": "EPWR_TWR"
+          },
+          {
+            "label": ["GD", "TWR"],
+            "color": "steel",
+            "station_id": "EPGD_TWR"
+          }
+        ]
+      }
+    },
+    {
+      "label": ["MIL"],
+      "page": {
+        "rows": 6,
+        "keys": [
+          {
+            "label": ["SN", "TWR"],
+            "color": "blush",
+            "station_id": "EPSN_TWR"
+          },
+          {
+            "label": ["SN", "APP"],
+            "color": "blush",
+            "station_id": "EPSN_APP"
+          },
+          {
+            "label": ["MI", "TWR"],
+            "color": "blush",
+            "station_id": "EPMI_TWR"
+          },
+          {
+            "label": ["MI", "APP"],
+            "color": "blush",
+            "station_id": "EPMI_APP"
+          },
+          {
+            "label": ["DA", "TWR"],
+            "color": "blush",
+            "station_id": "EPDA_TWR"
+          },
+          {
+            "label": ["DA", "APP"],
+            "color": "blush",
+            "station_id": "EPDA_APP"
+          },
+          {
+            "label": ["CE", "TWR"],
+            "color": "blush",
+            "station_id": "EPCE_TWR"
+          },
+          {
+            "label": ["CE", "APP"],
+            "color": "blush",
+            "station_id": "EPCE_APP"
+          },
+          {
+            "label": ["OK", "TWR"],
+            "color": "blush",
+            "station_id": "EPOK_TWR"
+          },
+          {
+            "label": ["OK", "APP"],
+            "color": "blush",
+            "station_id": "EPOK_APP"
+          },
+          {
+            "label": ["MB", "TWR"],
+            "color": "blush",
+            "station_id": "EPMB_TWR"
+          },
+          {
+            "label": ["MB", "APP"],
+            "color": "blush",
+            "station_id": "EPMB_APP"
+          },
+          {
+            "label": ["KS", "TWR"],
+            "color": "blush",
+            "station_id": "EPKS"
+          },
+          {
+            "label": ["KS", "PAR"],
+            "color": "blush",
+            "station_id": "EPKS_PAR"
+          },
+          {
+            "label": ["PW", "TWR"],
+            "color": "blush",
+            "station_id": "EPPW_TWR"
+          },
+          {
+            "label": ["PW", "APP"],
+            "color": "blush",
+            "station_id": "EPPW_APP"
+          },
+          {
+            "label": ["IR", "TWR"],
+            "color": "blush",
+            "station_id": "EPIR_TWR"
+          },
+          {
+            "label": ["IR", "APP"],
+            "color": "blush",
+            "station_id": "EPIR_APP"
+          },
+          {
+            "label": ["LY", "TWR"],
+            "color": "blush",
+            "station_id": "EPLY_TWR"
+          },
+          {
+            "label": ["LY", "APP"],
+            "color": "blush",
+            "station_id": "EPLY_APP"
+          },
+          {
+            "label": ["LK", "TWR"],
+            "color": "blush",
+            "station_id": "EPLK_TWR"
+          },
+          {
+            "label": ["LK", "APP"],
+            "color": "blush",
+            "station_id": "EPLK_APP"
+          },
+          {
+            "label": ["TM", "TWR"],
+            "color": "blush",
+            "station_id": "EPTM_TWR"
+          },
+          {
+            "label": ["TM", "APP"],
+            "color": "blush",
+            "station_id": "EPTM_APP"
+          },
+          {
+            "label": ["MM", "TWR"],
+            "color": "blush",
+            "station_id": "EPMM_TWR"
+          },
+          {
+            "label": ["MM", "APP"],
+            "color": "blush",
+            "station_id": "EPMM_APP"
+          },
+          {
+            "label": ["DE", "TWR"],
+            "color": "blush",
+            "station_id": "EPDE_MCTR"
+          },
+          {
+            "label": ["DE", "APP"],
+            "color": "blush",
+            "station_id": "EPDE_MTMA"
+          },
+          {
+            "label": ["PR", "TWR"],
+            "color": "blush",
+            "station_id": "EPPR_TWR"
+          },
+          {
+            "label": ["OAT", "EPWW"],
+            "color": "blush",
+            "station_id": "EPWW_OAT"
+          }
+        ]
+      }
+    },
+    {
+      "label": ["DIR"],
+      "page": {
+        "rows": 6,
+        "client_page": {
+          "include": [
+            "EP*",
+            "EDMM*G*CTR",
+            "EDMM*H*CTR",
+            "EDMM*M*CTR",
+            "EDWW_CTR",
+            "EDWW*B*CTR",
+            "EDWW*F*CTR",
+            "EDWW*M*CTR",
+            "EDUU*H*CTR",
+            "EDUU*O*CTR",
+            "EDUU*OH*CTR",
+            "EDUU*SPE*CTR",
+            "EDUU*SAL*CTR",
+            "EDAH*TWR",
+            "EDDB*N*APP",
+            "EDDB*S*APP",
+            "EDDB*DEP",
+            "EDDC*S*APP",
+            "EDDP*TRS*APP",
+            "EKDK_CTR",
+            "EKDK*A*CTR",
+            "EKDK*C*CTR",
+            "ESAA*CTR",
+            "ESMM*2*CTR",
+            "ESMM*5*CTR",
+            "ESMM*6*CTR",
+            "ESMM*7*CTR",
+            "ESMM*8*CTR",
+            "ESMM*9*CTR",
+            "ESMM*K*CTR",
+            "EY*CTR",
+            "EYKA_I*_APP",
+            "LK*CTR",
+            "LKPR*APP",
+            "LKMT*APP",
+            "LZBB*CTR",
+            "LZTT*TWR",
+            "UKLV*CTR",
+            "UKLL*APP",
+            "UKLU*TWR",
+            "UKR*CTR",
+            "UMKK*CTR",
+            "UMMV*CTR",
+            "UMBB*TWR"
+          ],
+          "exclude": ["LKAA*S*CTR", "LKAA*W*CTR", "UMMV*S*CTR", "EDMM_NDG_CTR"],
+          "grouping": "Fir",
+          "priority": [
+            "EPWW*",
+            "EP*_APP",
+            "EP*_TWR",
+            "ED*",
+            "*_FMP",
+            "*_CTR",
+            "*_APP",
+            "*_TWR",
+            "*_GND"
+          ]
+        }
+      }
+    }
+  ]
+}
