@@ -2,6 +2,7 @@
   "id": "ACC_EPWW",
   "type": "Tabbed",
   "view": "split",
+  "mixed_view_phone_columns": 8,
   "tabs": [
     {
       "label": ["EPWW 1", ""],
