@@ -2,6 +2,7 @@
   "id": "TWR_EPWW",
   "type": "Tabbed",
   "view": "split",
+  "mixed_view_phone_columns": 8,
   "tabs": [
     {
       "label": ["NORTH"],
