@@ -845,12 +845,12 @@
           {
             "label": ["EDDB", "DBDN", "-165"],
             "color": "snow",
-            "station_id": "EDWW-DBANT"
+            "station_id": "EDWW-DBDN"
           },
           {
             "label": ["EDDB", "DBDS", "-165"],
             "color": "snow",
-            "station_id": "EDWW-DBAST"
+            "station_id": "EDWW-DBDS"
           },
           {
             "label": ["EDDB", "DBAS", "-135"],
