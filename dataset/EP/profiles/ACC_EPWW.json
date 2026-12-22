@@ -1259,12 +1259,7 @@
             "UMMV*CTR",
             "UMBB*TWR"
           ],
-          "exclude": [
-            "LKAA*S*CTR",
-            "LKAA*W*CTR",
-            "UMMV*S*CTR",
-            "EDMM_NDG_CTR"
-          ],
+          "exclude": ["LKAA*S*CTR", "LKAA*W*CTR", "UMMV*S*CTR", "EDMM_NDG_CTR"],
           "grouping": "Fir",
           "priority": [
             "EPWW*",
