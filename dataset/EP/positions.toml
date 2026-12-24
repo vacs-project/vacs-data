@@ -155,23 +155,23 @@ profile_id = "ACC_EPWW"
 [[positions]]
 id = "EPDE_APP"
 prefixes = ["EPDE"]
-frequency = "128.250"
+frequency = "128.255"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "MIL_EPDE"
 
 [[positions]]
 id = "EPGD_APP"
 prefixes = ["EPGD"]
 frequency = "127.280"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPGD"
 
 [[positions]]
 id = "EPGD_I_APP"
 prefixes = ["EPGD"]
 frequency = "127.275"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPGD_IE_APP"
@@ -185,28 +185,28 @@ id = "EPGD_L_APP"
 prefixes = ["EPGD"]
 frequency = "133.660"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPGD"
 
 [[positions]]
 id = "EPKK_APP"
 prefixes = ["EPKK"]
 frequency = "121.075"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKK_E_APP"
 prefixes = ["EPKK"]
 frequency = "126.975"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKK_I_APP"
 prefixes = ["EPKK"]
 frequency = "119.275"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPKK_IE_APP"
@@ -220,35 +220,35 @@ id = "EPKK_KK_APP"
 prefixes = ["EPKK"]
 frequency = "126.530"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKK_KT_APP"
 prefixes = ["EPKK"]
 frequency = "135.405"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKK_RZ_APP"
 prefixes = ["EPKK"]
 frequency = "133.030"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKS_P_APP"
 prefixes = ["EPKS"]
-frequency = "120.750"
+frequency = "120.755"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "MIL_EPKS"
 
 [[positions]]
 id = "EPPO_I_APP"
 prefixes = ["EPPO"]
 frequency = "126.300"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "FIS_EPPO"
 
 [[positions]]
 id = "EPPO_IS_APP"
@@ -262,42 +262,42 @@ id = "EPPO_N_APP"
 prefixes = ["EPPO"]
 frequency = "128.925"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPPO"
 
 [[positions]]
 id = "EPPO_S_APP"
 prefixes = ["EPPO"]
 frequency = "123.040"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPPO"
 
 [[positions]]
 id = "EPSY_I_APP"
 prefixes = ["EPSY"]
 frequency = "118.775"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPWA_APP"
 prefixes = ["EPWA"]
 frequency = "128.805"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPWA"
 
 [[positions]]
 id = "EPWA_F_APP"
 prefixes = ["EPWA"]
 frequency = "129.380"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPWA"
 
 [[positions]]
 id = "EPWA_I_APP"
 prefixes = ["EPWA"]
 frequency = "123.975"
 facility_type = "APP"
-profile_id = "ACC_EPWW"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPWA_IE_APP"
@@ -318,361 +318,977 @@ id = "EPWA_N_APP"
 prefixes = ["EPWA"]
 frequency = "125.055"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPWA"
 
 [[positions]]
 id = "EPWA_S_APP"
 prefixes = ["EPWA"]
 frequency = "135.930"
 facility_type = "APP"
-profile_id = "APP_EPWW"
+profile_id = "TMA_EPWA"
+
+[[positions]]
+id = "EPAR_R_TWR"
+prefixes = ["EPAR"]
+frequency = "119.030"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPBA_R_TWR"
 prefixes = ["EPBA"]
 frequency = "118.330"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPBC_I_TWR"
 prefixes = ["EPBC"]
 frequency = "119.180"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPBK_R_TWR"
 prefixes = ["EPBK"]
 frequency = "123.205"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPBO_R_TWR"
+prefixes = ["EPBO"]
+frequency = "121.990"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPBY_TWR"
 prefixes = ["EPBY"]
 frequency = "131.005"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPBY"
+
+[[positions]]
+id = "EPCD_R_TWR"
+prefixes = ["EPCD"]
+frequency = "119.580"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPDE_TWR"
 prefixes = ["EPDE"]
-frequency = "122.750"
+frequency = "122.755"
 facility_type = "TWR"
-profile_id = "ACC_EPWW"
+profile_id = "MIL_EPDE"
+
+[[positions]]
+id = "EPEL_R_TWR"
+prefixes = ["EPEL"]
+frequency = "122.305"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPGD_TWR"
 prefixes = ["EPGD"]
 frequency = "118.105"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPGD"
+
+[[positions]]
+id = "EPGE_R_TWR"
+prefixes = ["EPGE"]
+frequency = "118.055"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPGI_R_TWR"
+prefixes = ["EPGI"]
+frequency = "119.885"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPGL_R_TWR"
 prefixes = ["EPGL"]
 frequency = "118.260"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPGY_R_TWR"
 prefixes = ["EPGY"]
 frequency = "126.855"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPIN_R_TWR"
+prefixes = ["EPIN"]
+frequency = "120.810"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPJA_R_TWR"
 prefixes = ["EPJA"]
 frequency = "122.830"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPGD"
+
+[[positions]]
+id = "EPJG_R_TWR"
+prefixes = ["EPJG"]
+frequency = "122.905"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPJS_R_TWR"
+prefixes = ["EPJS"]
+frequency = "121.405"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
 
 [[positions]]
 id = "EPKA_R_TWR"
 prefixes = ["EPKA"]
 frequency = "118.080"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPKC_R_TWR"
+prefixes = ["EPKC"]
+frequency = "135.180"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPKE_R_TWR"
+prefixes = ["EPKE"]
+frequency = "119.580"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPKG_R_TWR"
+prefixes = ["EPKG"]
+frequency = "118.830"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPKI_R_TWR"
 prefixes = ["EPKI"]
 frequency = "119.405"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPKK_TWR"
 prefixes = ["EPKK"]
 frequency = "123.255"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKM_R_TWR"
 prefixes = ["EPKM"]
 frequency = "120.080"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPKN_R_TWR"
+prefixes = ["EPKN"]
+frequency = "120.305"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPKO_R_TWR"
+prefixes = ["EPKO"]
+frequency = "121.180"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPKP_R_TWR"
 prefixes = ["EPKP"]
 frequency = "118.605"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPKR_R_TWR"
 prefixes = ["EPKR"]
 frequency = "119.555"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPKS_TWR"
 prefixes = ["EPKS"]
-frequency = "121.025"
+frequency = "121.030"
 facility_type = "TWR"
-profile_id = "ACC_EPWW"
+profile_id = "MIL_EPKS"
 
 [[positions]]
 id = "EPKT_TWR"
 prefixes = ["EPKT"]
 frequency = "129.255"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
+
+[[positions]]
+id = "EPKW_R_TWR"
+prefixes = ["EPKW"]
+frequency = "127.730"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPLB_TWR"
 prefixes = ["EPLB"]
 frequency = "136.430"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPLB"
+
+[[positions]]
+id = "EPLI_R_TWR"
+prefixes = ["EPLI"]
+frequency = "118.055"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPLL_TWR"
 prefixes = ["EPLL"]
 frequency = "124.230"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPLL"
 
 [[positions]]
 id = "EPLR_R_TWR"
 prefixes = ["EPLR"]
 frequency = "121.390"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPLS_R_TWR"
+prefixes = ["EPLS"]
+frequency = "120.085"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPLU_R_TWR"
+prefixes = ["EPLU"]
+frequency = "119.535"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
 
 [[positions]]
 id = "EPML_I_TWR"
 prefixes = ["EPML"]
 frequency = "119.105"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPMO_TWR"
 prefixes = ["EPMO"]
 frequency = "123.930"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPWA"
+
+[[positions]]
+id = "EPMR_R_TWR"
+prefixes = ["EPMR"]
+frequency = "122.605"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPMX_R_TWR"
+prefixes = ["EPMX"]
+frequency = "124.415"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPMY_R_TWR"
+prefixes = ["EPMY"]
+frequency = "118.285"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPNC_R_TWR"
+prefixes = ["EPNC"]
+frequency = "125.940"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPNL_R_TWR"
+prefixes = ["EPNL"]
+frequency = "127.940"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPNT_R_TWR"
 prefixes = ["EPNT"]
 frequency = "122.305"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPOD_R_TWR"
 prefixes = ["EPOD"]
 frequency = "124.480"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPOM_R_TWR"
+prefixes = ["EPOM"]
+frequency = "127.960"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPOP_R_TWR"
+prefixes = ["EPOP"]
+frequency = "122.360"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPPB_R_TWR"
+prefixes = ["EPPB"]
+frequency = "120.415"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPPG_R_TWR"
+prefixes = ["EPPG"]
+frequency = "119.935"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPPI_R_TWR"
+prefixes = ["EPPI"]
+frequency = "122.405"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPPK_R_TWR"
+prefixes = ["EPPK"]
+frequency = "122.905"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPPL_R_TWR"
+prefixes = ["EPPL"]
+frequency = "122.805"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPPO_TWR"
 prefixes = ["EPPO"]
 frequency = "119.980"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPPO"
+
+[[positions]]
+id = "EPPT_R_TWR"
+prefixes = ["EPPT"]
+frequency = "119.305"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPPZ_R_TWR"
 prefixes = ["EPPZ"]
 frequency = "122.600"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPRA_TWR"
 prefixes = ["EPRA"]
 frequency = "118.430"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPRA"
+
+[[positions]]
+id = "EPRD_R_TWR"
+prefixes = ["EPRD"]
+frequency = "118.090"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPRG_R_TWR"
+prefixes = ["EPRG"]
+frequency = "122.405"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPRJ_R_TWR"
+prefixes = ["EPRJ"]
+frequency = "122.455"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPRP_R_TWR"
+prefixes = ["EPRP"]
+frequency = "122.905"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPRU_R_TWR"
+prefixes = ["EPRU"]
+frequency = "121.315"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
 
 [[positions]]
 id = "EPRZ_TWR"
 prefixes = ["EPRZ"]
 frequency = "126.805"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPSC_TWR"
 prefixes = ["EPSC"]
 frequency = "121.255"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPSC"
+
+[[positions]]
+id = "EPSD_R_TWR"
+prefixes = ["EPSD"]
+frequency = "125.335"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPSK_R_TWR"
+prefixes = ["EPSK"]
+frequency = "118.255"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
+
+[[positions]]
+id = "EPSL_R_TWR"
+prefixes = ["EPSL"]
+frequency = "122.600"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPSS_R_TWR"
+prefixes = ["EPSS"]
+frequency = "120.140"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPST_R_TWR"
+prefixes = ["EPST"]
+frequency = "118.480"
+facility_type = "TWR"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPSU_R_TWR"
+prefixes = ["EPSU"]
+frequency = "122.805"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPSY_TWR"
 prefixes = ["EPSY"]
 frequency = "118.030"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPSY"
+
+[[positions]]
+id = "EPTO_R_TWR"
+prefixes = ["EPTO"]
+frequency = "120.660"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPWA_TWR"
 prefixes = ["EPWA"]
 frequency = "118.305"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPWA"
+
+[[positions]]
+id = "EPWK_R_TWR"
+prefixes = ["EPWK"]
+frequency = "122.405"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
 
 [[positions]]
 id = "EPWR_TWR"
 prefixes = ["EPWR"]
 frequency = "120.255"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPPO"
+
+[[positions]]
+id = "EPWS_R_TWR"
+prefixes = ["EPWS"]
+frequency = "124.115"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
+
+[[positions]]
+id = "EPWT_R_TWR"
+prefixes = ["EPWT"]
+frequency = "118.730"
+facility_type = "TWR"
+profile_id = "FIS_EPGD"
+
+[[positions]]
+id = "EPZA_R_TWR"
+prefixes = ["EPZA"]
+frequency = "122.540"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
+
+[[positions]]
+id = "EPZE_R_TWR"
+prefixes = ["EPZE"]
+frequency = "122.205"
+facility_type = "TWR"
+profile_id = "FIS_EPPO"
 
 [[positions]]
 id = "EPZG_TWR"
 prefixes = ["EPZG"]
 frequency = "118.755"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPZG"
 
 [[positions]]
 id = "EPZP_R_TWR"
 prefixes = ["EPZP"]
 frequency = "130.780"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPPO"
 
 [[positions]]
 id = "EPZR_R_TWR"
 prefixes = ["EPZR"]
 frequency = "122.805"
 facility_type = "TWR"
-profile_id = "TWR_EPWW"
+profile_id = "FIS_EPKK"
+
+[[positions]]
+id = "EPZW_R_TWR"
+prefixes = ["EPZW"]
+frequency = "120.060"
+facility_type = "TWR"
+profile_id = "FIS_EPWA"
 
 [[positions]]
 id = "EPGD_GND"
 prefixes = ["EPGD"]
 frequency = "131.330"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPGD"
 
 [[positions]]
 id = "EPKK_GND"
 prefixes = ["EPKK"]
 frequency = "118.105"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKT_GND"
 prefixes = ["EPKT"]
 frequency = "121.805"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPPO_GND"
 prefixes = ["EPPO"]
 frequency = "124.140"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPPO"
 
 [[positions]]
 id = "EPRA_M_GND"
 prefixes = ["EPRA"]
 frequency = "121.750"
 facility_type = "GND"
-profile_id = "ACC_EPWW"
+profile_id = "TWR_EPRA"
 
 [[positions]]
 id = "EPRZ_GND"
 prefixes = ["EPRZ"]
 frequency = "121.805"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPWA_GND"
 prefixes = ["EPWA"]
 frequency = "121.905"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPWA"
 
 [[positions]]
 id = "EPWR_GND"
 prefixes = ["EPWR"]
 frequency = "121.805"
 facility_type = "GND"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPPO"
 
 [[positions]]
 id = "EPKK_DEL"
 prefixes = ["EPKK"]
 frequency = "121.980"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPKT_DEL"
 prefixes = ["EPKT"]
 frequency = "124.080"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPKK"
 
 [[positions]]
 id = "EPLL_DEL"
 prefixes = ["EPLL"]
 frequency = "120.005"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TWR_EPLL"
 
 [[positions]]
 id = "EPMO_DEL"
 prefixes = ["EPMO"]
 frequency = "119.680"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPWA"
 
 [[positions]]
 id = "EPPO_DEL"
 prefixes = ["EPPO"]
 frequency = "121.805"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPPO"
 
 [[positions]]
 id = "EPWA_DEL"
 prefixes = ["EPWA"]
 frequency = "121.605"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPWA"
 
 [[positions]]
 id = "EPWR_DEL"
 prefixes = ["EPWR"]
 frequency = "124.565"
 facility_type = "DEL"
-profile_id = "TWR_EPWW"
+profile_id = "TMA_EPPO"
+
+[[positions]]
+id = "EPWW_OAT_CTR"
+prefixes = ["EPWW"]
+frequency = "130.830"
+facility_type = "CTR"
+profile_id = "ACC_EPWW"
+
+[[positions]]
+id = "EPPW_TWR"
+prefixes = ["EPPW"]
+frequency = "119.005"
+facility_type = "TWR"
+profile_id = "MIL_EPPW"
+
+[[positions]]
+id = "EPPW_APP"
+prefixes = ["EPPW"]
+frequency = "129.680"
+facility_type = "APP"
+profile_id = "MIL_EPPW"
+
+[[positions]]
+id = "EPPW_P_APP"
+prefixes = ["EPPW"]
+frequency = "132.430"
+facility_type = "APP"
+profile_id = "MIL_EPPW"
+
+[[positions]]
+id = "EPDE_P_APP"
+prefixes = ["EPDE"]
+frequency = "118.830"
+facility_type = "APP"
+profile_id = "MIL_EPDE"
+
+[[positions]]
+id = "EPDE_GND"
+prefixes = ["EPDE"]
+frequency = "120.840"
+facility_type = "GND"
+profile_id = "MIL_EPDE"
+
+[[positions]]
+id = "EPCE_TWR"
+prefixes = ["EPCE"]
+frequency = "126.755"
+facility_type = "TWR"
+profile_id = "MIL_EPCE"
+
+[[positions]]
+id = "EPCE_APP"
+prefixes = ["EPCE"]
+frequency = "132.430"
+facility_type = "APP"
+profile_id = "MIL_EPCE"
+
+[[positions]]
+id = "EPCE_P_APP"
+prefixes = ["EPCE"]
+frequency = "121.180"
+facility_type = "APP"
+profile_id = "MIL_EPCE"
+
+[[positions]]
+id = "EPDA_TWR"
+prefixes = ["EPDA"]
+frequency = "129.505"
+facility_type = "TWR"
+profile_id = "MIL_EPDA"
+
+[[positions]]
+id = "EPDA_APP"
+prefixes = ["EPDA"]
+frequency = "133.005"
+facility_type = "APP"
+profile_id = "MIL_EPDA"
+
+[[positions]]
+id = "EPIR_TWR"
+prefixes = ["EPIR"]
+frequency = "120.030"
+facility_type = "TWR"
+profile_id = "MIL_EPIR"
+
+[[positions]]
+id = "EPIR_APP"
+prefixes = ["EPIR"]
+frequency = "119.290"
+facility_type = "APP"
+profile_id = "MIL_EPIR"
+
+[[positions]]
+id = "EPIR_P_APP"
+prefixes = ["EPIR"]
+frequency = "133.005"
+facility_type = "APP"
+profile_id = "MIL_EPIR"
+
+[[positions]]
+id = "EPLK_TWR"
+prefixes = ["EPLK"]
+frequency = "133.080"
+facility_type = "TWR"
+profile_id = "MIL_EPLK"
+
+[[positions]]
+id = "EPLK_APP"
+prefixes = ["EPLK"]
+frequency = "125.355"
+facility_type = "APP"
+profile_id = "MIL_EPLK"
+
+[[positions]]
+id = "EPLK_P_APP"
+prefixes = ["EPLK"]
+frequency = "118.930"
+facility_type = "APP"
+profile_id = "MIL_EPLK"
+
+[[positions]]
+id = "EPLY_TWR"
+prefixes = ["EPLY"]
+frequency = "128.210"
+facility_type = "TWR"
+profile_id = "MIL_EPLY"
+
+[[positions]]
+id = "EPLY_APP"
+prefixes = ["EPLY"]
+frequency = "119.755"
+facility_type = "APP"
+profile_id = "MIL_EPLY"
+
+[[positions]]
+id = "EPLY_P_APP"
+prefixes = ["EPLY"]
+frequency = "123.580"
+facility_type = "APP"
+profile_id = "MIL_EPLY"
+
+[[positions]]
+id = "EPMB_TWR"
+prefixes = ["EPMB"]
+frequency = "123.005"
+facility_type = "TWR"
+profile_id = "MIL_EPMB"
+
+[[positions]]
+id = "EPMB_APP"
+prefixes = ["EPMB"]
+frequency = "125.205"
+facility_type = "APP"
+profile_id = "MIL_EPMB"
+
+[[positions]]
+id = "EPMB_P_APP"
+prefixes = ["EPMB"]
+frequency = "118.180"
+facility_type = "APP"
+profile_id = "MIL_EPMB"
+
+[[positions]]
+id = "EPMI_TWR"
+prefixes = ["EPMI"]
+frequency = "128.480"
+facility_type = "TWR"
+profile_id = "MIL_EPMI"
+
+[[positions]]
+id = "EPMI_APP"
+prefixes = ["EPMI"]
+frequency = "126.580"
+facility_type = "APP"
+profile_id = "MIL_EPMI"
+
+[[positions]]
+id = "EPMI_P_APP"
+prefixes = ["EPMI"]
+frequency = "118.580"
+facility_type = "APP"
+profile_id = "MIL_EPMI"
+
+[[positions]]
+id = "EPMM_TWR"
+prefixes = ["EPMM"]
+frequency = "135.430"
+facility_type = "TWR"
+profile_id = "MIL_EPMM"
+
+[[positions]]
+id = "EPMM_APP"
+prefixes = ["EPMM"]
+frequency = "120.780"
+facility_type = "APP"
+profile_id = "MIL_EPMM"
+
+[[positions]]
+id = "EPMM_P_APP"
+prefixes = ["EPMM"]
+frequency = "126.915"
+facility_type = "APP"
+profile_id = "MIL_EPMM"
+
+[[positions]]
+id = "EPOK_TWR"
+prefixes = ["EPOK"]
+frequency = "119.855"
+facility_type = "TWR"
+profile_id = "MIL_EPOK"
+
+[[positions]]
+id = "EPOK_APP"
+prefixes = ["EPOK"]
+frequency = "134.005"
+facility_type = "APP"
+profile_id = "MIL_EPOK"
+
+[[positions]]
+id = "EPOK_P_APP"
+prefixes = ["EPOK"]
+frequency = "120.755"
+facility_type = "APP"
+profile_id = "MIL_EPOK"
+
+[[positions]]
+id = "EPPR_TWR"
+prefixes = ["EPPR"]
+frequency = "126.505"
+facility_type = "TWR"
+profile_id = "MIL_EPPR"
+
+[[positions]]
+id = "EPSN_TWR"
+prefixes = ["EPSN"]
+frequency = "127.505"
+facility_type = "TWR"
+profile_id = "MIL_EPSN"
+
+[[positions]]
+id = "EPSN_APP"
+prefixes = ["EPSN"]
+frequency = "125.180"
+facility_type = "APP"
+profile_id = "MIL_EPSN"
+
+[[positions]]
+id = "EPSN_P_APP"
+prefixes = ["EPSN"]
+frequency = "119.660"
+facility_type = "APP"
+profile_id = "MIL_EPSN"
+
+[[positions]]
+id = "EPTM_TWR"
+prefixes = ["EPTM"]
+frequency = "125.030"
+facility_type = "TWR"
+profile_id = "MIL_EPTM"
+
+[[positions]]
+id = "EPTM_APP"
+prefixes = ["EPTM"]
+frequency = "130.255"
+facility_type = "APP"
+profile_id = "MIL_EPTM"
+
+[[positions]]
+id = "EPTM_P_APP"
+prefixes = ["EPTM"]
+frequency = "120.755"
+facility_type = "APP"
+profile_id = "MIL_EPTM"
