@@ -645,7 +645,7 @@
     {
       "id": "EDDL_W_GND",
       "prefixes": ["EDDL"],
-      "frequency": "121.680",
+      "frequency": "121.965",
       "facility_type": "GND",
       "profile_id": "EDGG_TWR",
       "default_call_sources": ["EDGG-DLGW"]
