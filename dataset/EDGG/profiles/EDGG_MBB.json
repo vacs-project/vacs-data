@@ -139,9 +139,9 @@
             "station_id": "EDGG-RUD"
           },
           {
-            "label": ["NOR"],
+            "label": ["DKA"],
             "color": "umber",
-            "station_id": "EDGG-NOR"
+            "station_id": "EDGG-DKA"
           },
           {
             "label": ["EDDK", "TWR"],
@@ -196,11 +196,11 @@
             "label": ["EDGG", "TAU"],
             "color": "mint",
             "station_id": "EDGG-TAU"
-          },
+          },          
           {
-            "label": ["HMM"],
+            "label": ["NOR"],
             "color": "umber",
-            "station_id": "EDGG-HMM"
+            "station_id": "EDGG-NOR"
           },
           {
             "label": ["EDDG", "TWR"],
@@ -228,9 +228,9 @@
             "station_id": "EDGG-SIG"
           },
           {
-            "label": ["PADL"],
+            "label": ["HMM"],
             "color": "umber",
-            "station_id": "EDGG-PADL"
+            "station_id": "EDGG-HMM"
           },
           {
             "label": ["EDLP", "TWR"],
@@ -258,7 +258,9 @@
             "station_id": "EDGG-GIN"
           },
           {
-            "label": [""]
+            "label": ["PADL"],
+            "color": "umber",
+            "station_id": "EDGG-PADL"
           },
           {
             "label": ["EDLW", "TWR"],
