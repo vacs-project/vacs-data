@@ -14,10 +14,10 @@ Report security bugs in third-party modules to the person or team maintaining th
 
 If you do not receive an acknowledgement of your report within a reasonable timeframe (keep in mind this is a private project, so please give us at least 7 business days of response time), you can escalate the issue by messaging the project maintainers directly via the contact methods available on their public GitHub profiles.
 
-You may also send an email to our security email address at [`security@vacs.network`](mailto:security@vacs.network). The corresponding OpenPGP key is available at [https://vacs.network/pgp-key.txt](https://vacs.network/pgp-security.txt) and has the following fingerprint:
+You may also send an email to our security email address at [`security@vacs.network`](mailto:security@vacs.network). The corresponding OpenPGP key is available at [https://vacs.network/pgp-security.txt](https://vacs.network/pgp-security.txt) and has the following fingerprint:
 
 ```
-2627 292B 3D6E 8ADB 5D1F 3A98 4C5A 94B4 64A9 D4C8
+C56C E128 86E8 F68E 7B10 1B40 FAF9 CD1E 1938 D9DA
 ```
 
 You can find additional details in our [security.txt](https://vacs.network/.well-known/security.txt) file.
