@@ -1,0 +1,60 @@
+{
+  "id": "EGPD",
+  "type": "Tabbed",
+  "tabs": [
+    {
+      "label": "EGPD",
+      "page": {
+        "rows": 5,
+        "keys": [
+          { "label": ["GMC"], "station_id": "EGPD_GND" },
+          { "label": ["AIR"], "station_id": "EGPD_TWR" },
+          { "label": ["FIN"], "station_id": "EGPD_F_APP" },
+          { "label": ["INT"], "station_id": "EGPD_APP" },
+          { "label": ["HELS"], "station_id": "EGPD_H_APP" },
+          { "label": [] },
+          { "label": [] },
+          { "label": [] },
+          { "label": [] },
+          { "label": [] },
+          { "label": ["ScAC", "S"], "station_id": "SCO_S_CTR" },
+          { "label": ["TAY"], "station_id": "EG-Tay" },
+          { "label": ["SCOT", "FISO"], "station_id": "EGPX_I_CTR" },
+          { "label": ["MIL", "N"], "station_id": "EGVV_N_CTR" },
+          { "label": ["QS", "APP"], "station_id": "EGQS_APP" },
+          { "label": ["ScAC", "N"], "station_id": "SCO_N_CTR" },
+          { "label": [] },
+          { "label": [] },
+          { "label": [] },
+          { "label": ["QL", "TWR"], "station_id": "EGQL_TWR" },
+          { "label": ["PA", "APP"], "station_id": "EGPA_A_APP" },
+          { "label": ["PE", "RAD"], "station_id": "EGPE_APP" },
+          { "label": [] },
+          { "label": [] },
+          { "label": ["PN", "APP"], "station_id": "EGPN_A_APP" },
+          { "label": ["PB", "RAD"], "station_id": "EGPB_APP" },
+          { "label": ["PC", "APP"], "station_id": "EGPC_A_APP" },
+          { "label": [] },
+          { "label": ["PH", "INT"], "station_id": "EGPH_APP" },
+          { "label": ["PT", "AGO"], "station_id": "EGPT_R_TWR" }
+        ]
+      }
+    },
+    {
+      "label": ["SUP", "Flow"],
+      "page": {
+        "rows": 4,
+        "keys": [
+          { "label": ["UK", "FMP"], "station_id": "UK_FMP" },
+          { "label": ["UK", "FMP", "2"], "station_id": "UK_A_FMP" },
+          { "label": ["UK", "FMP", "3"], "station_id": "UK_B_FMP" },
+          { "label": ["SCL", "FMP"], "station_id": "SCL_FMP" },
+          { "label": ["ScAC", "GS"], "station_id": "SCO_GS_CTR" },
+          { "label": ["SCL", "GS"], "station_id": "SCL_GS_CTR" },
+          { "label": [] },
+          { "label": [] }
+        ]
+      }
+    }
+  ]
+}
