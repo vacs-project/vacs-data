@@ -1919,14 +1919,6 @@ profile_id = "EG-Swanwick_Military"
 default_call_sources = ["EGVV_N_CTR"]
 
 [[positions]]
-id = "EGVV_Q_CTR"
-prefixes = ["EGVV"]
-frequency = "134.300"
-facility_type = "CTR"
-profile_id = "EG-Swanwick_Military"
-default_call_sources = ["EGVV_Q_CTR"]
-
-[[positions]]
 id = "EGVV_W_CTR"
 prefixes = ["EGVV"]
 frequency = "127.450"
