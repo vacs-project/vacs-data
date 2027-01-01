@@ -17,7 +17,7 @@
     {
       "id": "CZQM_1_CTR",
       "prefixes": ["CZQM"],
-      "frequency": "123.800",
+      "frequency": "123.900",
       "facility_type": "CTR",
       "profile_id": "CZQM",
       "default_call_sources": ["CZQM-1-CTR"]
@@ -104,7 +104,7 @@
     {
       "id": "CZQM_DG_CTR",
       "prefixes": ["CZQM"],
-      "frequency": "123.900",
+      "frequency": "123.800",
       "facility_type": "CTR",
       "profile_id": "CZQM",
       "default_call_sources": ["CZQM-DG"]
@@ -127,7 +127,7 @@
     {
       "id": "CZQX_1_CTR",
       "prefixes": ["CZQX"],
-      "frequency": "132.300",
+      "frequency": "132.340",
       "facility_type": "CTR",
       "profile_id": "CZQM",
       "default_call_sources": ["CZQX-1-CTR"]
@@ -175,7 +175,7 @@
     {
       "id": "CZQX_7_CTR",
       "prefixes": ["CZQX"],
-      "frequency": "132.500",
+      "frequency": "135.200",
       "facility_type": "CTR",
       "profile_id": "CZQM",
       "default_call_sources": ["CZQX-7-CTR"]
