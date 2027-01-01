@@ -1263,7 +1263,7 @@ id = "EGPD_APP"
 prefixes = ["EGPD"]
 frequency = "119.055"
 facility_type = "APP"
-profile_id = "EG-Scottish"
+profile_id = "EGPD"
 default_call_sources = ["EGPD_APP"]
 
 [[positions]]
@@ -1271,7 +1271,7 @@ id = "EGPD_F_APP"
 prefixes = ["EGPD"]
 frequency = "128.305"
 facility_type = "APP"
-profile_id = "EG-Scottish"
+profile_id = "EGPD"
 default_call_sources = ["EGPD_F_APP"]
 
 [[positions]]
@@ -1279,7 +1279,7 @@ id = "EGPD_H_APP"
 prefixes = ["EGPD"]
 frequency = "134.100"
 facility_type = "APP"
-profile_id = "EG-Scottish"
+profile_id = "EGPD"
 default_call_sources = ["EGPD_H_APP"]
 
 [[positions]]
@@ -1287,7 +1287,7 @@ id = "EGPD_TWR"
 prefixes = ["EGPD"]
 frequency = "118.105"
 facility_type = "TWR"
-profile_id = "EG-Scottish"
+profile_id = "EGPD"
 default_call_sources = ["EGPD_TWR"]
 
 [[positions]]
@@ -1295,7 +1295,7 @@ id = "EGPD_GND"
 prefixes = ["EGPD"]
 frequency = "121.705"
 facility_type = "GND"
-profile_id = "EG-Scottish"
+profile_id = "EGPD"
 default_call_sources = ["EGPD_GND"]
 
 [[positions]]
