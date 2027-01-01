@@ -43,16 +43,14 @@
     {
       "label": ["SUP", "Flow"],
       "page": {
-        "rows": 4,
+        "rows": 3,
         "keys": [
           { "label": ["UK", "FMP"], "station_id": "UK_FMP" },
           { "label": ["UK", "FMP", "2"], "station_id": "UK_A_FMP" },
           { "label": ["UK", "FMP", "3"], "station_id": "UK_B_FMP" },
           { "label": ["SCL", "FMP"], "station_id": "SCL_FMP" },
           { "label": ["ScAC", "GS"], "station_id": "SCO_GS_CTR" },
-          { "label": ["SCL", "GS"], "station_id": "SCL_GS_CTR" },
-          { "label": [] },
-          { "label": [] }
+          { "label": ["SCL", "GS"], "station_id": "SCL_GS_CTR" }
         ]
       }
     }
