@@ -49,7 +49,8 @@
             "station_id": "LIRR-ES0"
           },
           {
-            "label": [""]
+            "label": ["ROMA", "US1", "GND-185"],
+            "station_id": "LIRR-US1"
           },
           {
             "label": ["ES8"],
