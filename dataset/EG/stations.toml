@@ -855,6 +855,11 @@ parent_id = "EGVV_CTR"
 controlled_by = ["EGVV_W_CTR"]
 
 [[stations]]
+id = "EGVV_Q_CTR"
+parent_id = "EGVV_N_CTR"
+controlled_by = ["EGVV_Q_CTR"]
+
+[[stations]]
 id = "EGVV_F_CTR"
 parent_id = "EGVV_E_CTR"
 controlled_by = ["EGVV_F_CTR"]
@@ -1708,7 +1713,7 @@ controlled_by = ["EGQL_GND"]
 
 [[stations]]
 id = "EGQS_APP"
-parent_id = "EGVV_N_CTR"
+parent_id = "EGVV_Q_CTR"
 controlled_by = ["EGQS_APP", "EGQS_P_APP"]
 
 [[stations]]
